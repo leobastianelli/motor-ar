@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T12:47:24.420Z",
+  "generatedAt": "2026-11-29T13:37:24.898Z",
   "events": [
     {
       "id": "tcm-2026-1",
@@ -236909,6 +236909,126 @@
           ]
         },
         {
+          "id": "tn-2026-12-c2-serie1",
+          "kind": "serie",
+          "name": "Serie 1 Clase 2",
+          "start": "2026-11-29T09:55:00-03:00",
+          "timeKnown": true,
+          "timeStatus": "confirmed",
+          "timeSources": [
+            {
+              "name": "Speedhive (cronometraje)",
+              "url": "https://speedhive.mylaps.com/events/3793867",
+              "start": "2026-11-29T09:55:00-03:00"
+            }
+          ],
+          "durationMin": 35,
+          "results": [
+            {
+              "pos": 1,
+              "number": "177",
+              "driver": "Tomas Vitar",
+              "team": "",
+              "gap": "8:19.460"
+            },
+            {
+              "pos": 2,
+              "number": "29",
+              "driver": "Horacio Evolo",
+              "team": "",
+              "gap": "+4.845"
+            },
+            {
+              "pos": 3,
+              "number": "89",
+              "driver": "Valentino Quattrocchi",
+              "team": "",
+              "gap": "+5.003"
+            },
+            {
+              "pos": 4,
+              "number": "151",
+              "driver": "Exequiel Bastidas",
+              "team": "",
+              "gap": "+5.062"
+            },
+            {
+              "pos": 5,
+              "number": "150",
+              "driver": "Juan Martin Eluchans",
+              "team": "",
+              "gap": "+5.835"
+            },
+            {
+              "pos": 6,
+              "number": "25",
+              "driver": "Santiago Robledo",
+              "team": "",
+              "gap": "+8.393"
+            },
+            {
+              "pos": 7,
+              "number": "201",
+              "driver": "Gomez Fredes Fernando",
+              "team": "",
+              "gap": "+9.435"
+            },
+            {
+              "pos": 8,
+              "number": "221",
+              "driver": "Thiago Ferrari",
+              "team": "",
+              "gap": "+10.274"
+            },
+            {
+              "pos": 9,
+              "number": "84",
+              "driver": "Gaston Martinez Minetti",
+              "team": "",
+              "gap": "+11.146"
+            },
+            {
+              "pos": 10,
+              "number": "98",
+              "driver": "Braian Reinoso",
+              "team": "",
+              "gap": "+14.044"
+            },
+            {
+              "pos": 11,
+              "number": "22",
+              "driver": "Perez Sebastián",
+              "team": "",
+              "gap": "+15.095"
+            },
+            {
+              "pos": 12,
+              "number": "93",
+              "driver": "Martin Mura",
+              "team": "",
+              "gap": "+27.347"
+            },
+            {
+              "pos": 13,
+              "number": "71",
+              "driver": "Maximo Donzino",
+              "team": "",
+              "gap": "+37.361"
+            },
+            {
+              "pos": 14,
+              "number": "119",
+              "driver": "Nahuel Della Santina",
+              "team": "",
+              "gap": "+3 vueltas"
+            }
+          ],
+          "resultsSource": {
+            "name": "Speedhive · cronometraje (provisorio)",
+            "url": "https://speedhive.mylaps.com/sessions/13141304"
+          }
+        },
+        {
           "id": "tn-2026-12-c2",
           "kind": "final",
           "name": "Final Clase 2",
@@ -244351,14 +244471,15 @@
     },
     "speedhiveTn": {
       "filledResults": 0,
-      "realTimes": 7,
-      "addedSessions": 0,
+      "realTimes": 0,
+      "addedSessions": 1,
       "errors": []
     }
   },
   "failures": [
     "F1: No se pudo descargar https://api.jolpi.ca/ergast/f1/2026/8/driverstandings.json?limit=40: HTTP 429 (sin content-type)",
     "F2: Sección no encontrada: Race calendar",
+    "TN APAT: el calendario de APAT no trajo ninguna fecha (llegó HTML «One moment, please...», 12107 caracteres)",
     "Cronogramas (SoloTC: No se pudo descargar https://www.solotc.com.ar/wp-json/wp/v2/posts?categories=25,26,27,28,29,1180&search=cronograma&after=2025-12-01T00:00:00&per_page=100&page=1&_fields=id,date,link,title,content: HTTP 403 (application/json))",
     "F1 oficial: GP de Las Vegas · Práctica 1: la tabla oficial tiene filas pero ninguna coincide con el formato esperado",
     "Se conservaron resultados de 6 sesiones que las fuentes dejaron de traer"
