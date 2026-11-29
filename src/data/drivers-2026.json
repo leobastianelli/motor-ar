@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T14:25:57.415Z",
+  "generatedAt": "2026-11-29T17:29:31.094Z",
   "drivers": [
     {
       "key": "adrian canavesio",
@@ -98,7 +98,7 @@
         "tn": "Ford Focus"
       },
       "firstSeen": "2026-02-07",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-11-29",
       "formerSlugs": [
         "perca-z-adria-n"
       ]
@@ -175,7 +175,7 @@
         "tc-pista-pick-up": "Chevrolet"
       },
       "firstSeen": "2026-02-07",
-      "lastSeen": "2026-11-28"
+      "lastSeen": "2026-11-29"
     },
     {
       "key": "agustin carbo",
@@ -612,7 +612,7 @@
         "tn": "Honda Civic"
       },
       "firstSeen": "2026-02-07",
-      "lastSeen": "2026-11-28"
+      "lastSeen": "2026-11-29"
     },
     {
       "key": "alfonso grassi",
@@ -1128,7 +1128,7 @@
         "tc-pista": "Chevrolet"
       },
       "firstSeen": "2026-02-07",
-      "lastSeen": "2026-11-28"
+      "lastSeen": "2026-11-29"
     },
     {
       "key": "bautista della santina",
@@ -3381,7 +3381,7 @@
         "tc-pick-up": "Toyota"
       },
       "firstSeen": "2026-02-07",
-      "lastSeen": "2026-11-28"
+      "lastSeen": "2026-11-29"
     },
     {
       "key": "chapur facundo",
@@ -3404,7 +3404,7 @@
         "tc": "Torino"
       },
       "firstSeen": "2026-02-07",
-      "lastSeen": "2026-11-28"
+      "lastSeen": "2026-11-29"
     },
     {
       "key": "facundo garcia",
@@ -6074,7 +6074,7 @@
         "tc": "Chevrolet"
       },
       "firstSeen": "2026-02-07",
-      "lastSeen": "2026-11-28"
+      "lastSeen": "2026-11-29"
     },
     {
       "key": "jeremias scialchi",
@@ -6401,7 +6401,7 @@
         "tn": "Chevrolet Cruze"
       },
       "firstSeen": "2026-02-07",
-      "lastSeen": "2026-11-28"
+      "lastSeen": "2026-11-29"
     },
     {
       "key": "joel lance",
@@ -6770,7 +6770,7 @@
         "tc": "Mercedes-Benz"
       },
       "firstSeen": "2026-02-07",
-      "lastSeen": "2026-11-28"
+      "lastSeen": "2026-11-29"
     },
     {
       "key": "jose margara",
@@ -7931,7 +7931,7 @@
         "tcr-sa": "Honda Racing"
       },
       "firstSeen": "2026-02-07",
-      "lastSeen": "2026-11-28"
+      "lastSeen": "2026-11-29"
     },
     {
       "key": "julio olmedo",
@@ -8333,7 +8333,7 @@
         "tn": "Honda Civic"
       },
       "firstSeen": "2026-02-07",
-      "lastSeen": "2026-11-28"
+      "lastSeen": "2026-11-29"
     },
     {
       "key": "leonel pernia",
@@ -8644,7 +8644,7 @@
         "nuevo-car-show": "Fiat Mobi"
       },
       "firstSeen": "2026-02-07",
-      "lastSeen": "2026-11-28"
+      "lastSeen": "2026-11-29"
     },
     {
       "key": "lucas valle",
@@ -13700,7 +13700,7 @@
         "tn": "Ford Focus"
       },
       "firstSeen": "2026-02-07",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-11-29",
       "formerSlugs": [
         "thiago-marta-nez"
       ]
