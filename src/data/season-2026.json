@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T17:29:29.253Z",
+  "generatedAt": "2026-11-29T18:15:39.016Z",
   "events": [
     {
       "id": "tcm-2026-1",
@@ -236639,7 +236639,236 @@
           "name": "Carrera",
           "start": "2026-11-29T16:00:00Z",
           "timeKnown": true,
-          "durationMin": 120
+          "durationMin": 120,
+          "results": [
+            {
+              "pos": 1,
+              "positionText": "1",
+              "number": "12",
+              "driver": "Andrea Kimi Antonelli",
+              "code": "ANT",
+              "team": "Mercedes",
+              "gap": "1:23:58.209",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "positionText": "2",
+              "number": "63",
+              "driver": "George Russell",
+              "code": "RUS",
+              "team": "Mercedes",
+              "gap": "+31.476",
+              "points": 18
+            },
+            {
+              "pos": 3,
+              "positionText": "3",
+              "number": "81",
+              "driver": "Oscar Piastri",
+              "code": "PIA",
+              "team": "McLaren",
+              "gap": "+33.017",
+              "points": 15
+            },
+            {
+              "pos": 4,
+              "positionText": "4",
+              "number": "3",
+              "driver": "Max Verstappen",
+              "code": "VER",
+              "team": "Red Bull Racing",
+              "gap": "+34.254",
+              "points": 12
+            },
+            {
+              "pos": 5,
+              "positionText": "5",
+              "number": "1",
+              "driver": "Lando Norris",
+              "code": "NOR",
+              "team": "McLaren",
+              "gap": "+39.131",
+              "points": 10
+            },
+            {
+              "pos": 6,
+              "positionText": "6",
+              "number": "44",
+              "driver": "Lewis Hamilton",
+              "code": "HAM",
+              "team": "Ferrari",
+              "gap": "+57.518",
+              "points": 8
+            },
+            {
+              "pos": 7,
+              "positionText": "7",
+              "number": "16",
+              "driver": "Charles Leclerc",
+              "code": "LEC",
+              "team": "Ferrari",
+              "gap": "+58.001",
+              "points": 6
+            },
+            {
+              "pos": 8,
+              "positionText": "8",
+              "number": "6",
+              "driver": "Isack Hadjar",
+              "code": "HAD",
+              "team": "Red Bull Racing",
+              "gap": "+59.323",
+              "points": 4
+            },
+            {
+              "pos": 9,
+              "positionText": "9",
+              "number": "30",
+              "driver": "Liam Lawson",
+              "code": "LAW",
+              "team": "Racing Bulls",
+              "gap": "+1 vuelta",
+              "points": 2
+            },
+            {
+              "pos": 10,
+              "positionText": "10",
+              "number": "5",
+              "driver": "Gabriel Bortoleto",
+              "code": "BOR",
+              "team": "Audi",
+              "gap": "+1 vuelta",
+              "points": 1
+            },
+            {
+              "pos": 11,
+              "positionText": "11",
+              "number": "87",
+              "driver": "Oliver Bearman",
+              "code": "BEA",
+              "team": "Haas F1 Team",
+              "gap": "+1 vuelta",
+              "points": 0
+            },
+            {
+              "pos": 12,
+              "positionText": "12",
+              "number": "27",
+              "driver": "Nico Hülkenberg",
+              "code": "HUL",
+              "team": "Audi",
+              "gap": "+1 vuelta",
+              "points": 0
+            },
+            {
+              "pos": 13,
+              "positionText": "13",
+              "number": "43",
+              "driver": "Franco Colapinto",
+              "code": "COL",
+              "team": "Alpine",
+              "gap": "+1 vuelta",
+              "points": 0
+            },
+            {
+              "pos": 14,
+              "positionText": "14",
+              "number": "10",
+              "driver": "Pierre Gasly",
+              "code": "GAS",
+              "team": "Alpine",
+              "gap": "+1 vuelta",
+              "points": 0
+            },
+            {
+              "pos": 15,
+              "positionText": "15",
+              "number": "55",
+              "driver": "Carlos Sainz",
+              "code": "SAI",
+              "team": "Williams",
+              "gap": "+1 vuelta",
+              "points": 0
+            },
+            {
+              "pos": 16,
+              "positionText": "16",
+              "number": "51",
+              "driver": "Rafael Camara",
+              "code": "CAM",
+              "team": "Haas F1 Team",
+              "gap": "+1 vuelta",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "positionText": "17",
+              "number": "23",
+              "driver": "Alexander Albon",
+              "code": "ALB",
+              "team": "Williams",
+              "gap": "+2 vueltas",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "positionText": "18",
+              "number": "11",
+              "driver": "Sergio Pérez",
+              "code": "PER",
+              "team": "Cadillac",
+              "gap": "+2 vueltas",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "positionText": "19",
+              "number": "77",
+              "driver": "Valtteri Bottas",
+              "code": "BOT",
+              "team": "Cadillac",
+              "gap": "+3 vueltas",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "positionText": "NC",
+              "number": "14",
+              "driver": "Fernando Alonso",
+              "code": "ALO",
+              "team": "Aston Martin",
+              "gap": "",
+              "points": 0,
+              "status": "Abandonó"
+            },
+            {
+              "pos": 21,
+              "positionText": "NC",
+              "number": "18",
+              "driver": "Lance Stroll",
+              "code": "STR",
+              "team": "Aston Martin",
+              "gap": "",
+              "points": 0,
+              "status": "Abandonó"
+            },
+            {
+              "pos": 22,
+              "positionText": "NC",
+              "number": "41",
+              "driver": "Arvid Lindblad",
+              "code": "LIN",
+              "team": "Racing Bulls",
+              "gap": "",
+              "points": 0,
+              "status": "Abandonó"
+            }
+          ],
+          "resultsSource": {
+            "name": "Fórmula 1 (oficial)",
+            "url": "https://www.formula1.com/en/results/2026/races/1301/qatar/race-result"
+          }
         }
       ],
       "source": "Jolpica-F1"
@@ -238626,14 +238855,6 @@
           ]
         },
         {
-          "id": "tn-2026-12-c3",
-          "kind": "final",
-          "name": "Final Clase 3",
-          "start": "2026-11-29T12:00:00-03:00",
-          "timeKnown": false,
-          "durationMin": 35
-        },
-        {
           "id": "tn-2026-12-c2",
           "kind": "final",
           "name": "Final Clase 2",
@@ -238842,6 +239063,217 @@
           "resultsSource": {
             "name": "Speedhive · cronometraje (provisorio)",
             "url": "https://speedhive.mylaps.com/sessions/13142180"
+          }
+        },
+        {
+          "id": "tn-2026-12-c3",
+          "kind": "final",
+          "name": "Final Clase 3",
+          "start": "2026-11-29T13:30:00-03:00",
+          "timeKnown": true,
+          "durationMin": 35,
+          "timeStatus": "confirmed",
+          "timeSources": [
+            {
+              "name": "Speedhive (cronometraje)",
+              "url": "https://speedhive.mylaps.com/events/3793867",
+              "start": "2026-11-29T13:30:00-03:00"
+            }
+          ],
+          "results": [
+            {
+              "pos": 1,
+              "number": "1",
+              "driver": "Julian Santero",
+              "team": "",
+              "gap": "35:44.485"
+            },
+            {
+              "pos": 2,
+              "number": "99",
+              "driver": "Bautista Damiani",
+              "team": "",
+              "gap": "+0.941"
+            },
+            {
+              "pos": 3,
+              "number": "79",
+              "driver": "Facundo Chapur",
+              "team": "",
+              "gap": "+4.540"
+            },
+            {
+              "pos": 4,
+              "number": "231",
+              "driver": "Jose Manuel Urcera",
+              "team": "",
+              "gap": "+9.292"
+            },
+            {
+              "pos": 5,
+              "number": "86",
+              "driver": "Agustin Canapino",
+              "team": "",
+              "gap": "+10.669"
+            },
+            {
+              "pos": 6,
+              "number": "8",
+              "driver": "Joel Gassmann",
+              "team": "",
+              "gap": "+11.358"
+            },
+            {
+              "pos": 7,
+              "number": "152",
+              "driver": "Thiago Martinez",
+              "team": "",
+              "gap": "+12.078"
+            },
+            {
+              "pos": 8,
+              "number": "88",
+              "driver": "Facundo Marques",
+              "team": "",
+              "gap": "+12.777"
+            },
+            {
+              "pos": 9,
+              "number": "19",
+              "driver": "Lucas Vicino",
+              "team": "",
+              "gap": "+14.276"
+            },
+            {
+              "pos": 10,
+              "number": "83",
+              "driver": "Facundo Ardusso",
+              "team": "",
+              "gap": "+16.562"
+            },
+            {
+              "pos": 11,
+              "number": "18",
+              "driver": "Leonel Larrauri",
+              "team": "",
+              "gap": "+20.111"
+            },
+            {
+              "pos": 12,
+              "number": "238",
+              "driver": "Ever Franetovich",
+              "team": "",
+              "gap": "+23.544"
+            },
+            {
+              "pos": 13,
+              "number": "177",
+              "driver": "Leandro Gonzalez",
+              "team": "",
+              "gap": "+28.788"
+            },
+            {
+              "pos": 14,
+              "number": "123",
+              "driver": "Mauricio Lambiris",
+              "team": "",
+              "gap": "+1:06.049"
+            },
+            {
+              "pos": 15,
+              "number": "46",
+              "driver": "Miguel Ciaurro",
+              "team": "",
+              "gap": "+1 vuelta"
+            },
+            {
+              "pos": 16,
+              "number": "89",
+              "driver": "Jeremias Olmedo",
+              "team": "",
+              "gap": "+4 vueltas"
+            },
+            {
+              "pos": 17,
+              "number": "66",
+              "driver": "Adrian Percaz",
+              "team": "",
+              "gap": "+7 vueltas"
+            },
+            {
+              "pos": 18,
+              "number": "144",
+              "driver": "Leonel Pernia",
+              "team": "",
+              "gap": "+8 vueltas"
+            },
+            {
+              "pos": 19,
+              "number": "96",
+              "driver": "Juan Cruz Benvenuti",
+              "team": "",
+              "gap": "+9 vueltas"
+            },
+            {
+              "pos": 20,
+              "number": "169",
+              "driver": "Braian Quevedo",
+              "team": "",
+              "gap": "+16 vueltas"
+            },
+            {
+              "pos": 21,
+              "number": "16",
+              "driver": "Matias Munoz Marchesi",
+              "team": "",
+              "gap": "+19 vueltas"
+            },
+            {
+              "pos": 22,
+              "number": "7",
+              "driver": "Alfonso Domenech",
+              "team": "",
+              "gap": ""
+            },
+            {
+              "pos": 23,
+              "number": "24",
+              "driver": "Sebastian Gomez",
+              "team": "",
+              "gap": ""
+            },
+            {
+              "pos": 24,
+              "number": "11",
+              "driver": "Jonatan Castellano",
+              "team": "",
+              "gap": ""
+            },
+            {
+              "pos": 25,
+              "number": "2",
+              "driver": "Jorge Barrio",
+              "team": "",
+              "gap": ""
+            },
+            {
+              "pos": 26,
+              "number": "72",
+              "driver": "Lucas Tedeschi",
+              "team": "",
+              "gap": ""
+            },
+            {
+              "pos": 27,
+              "number": "9",
+              "driver": "Fabian Yannantuoni",
+              "team": "",
+              "gap": ""
+            }
+          ],
+          "resultsSource": {
+            "name": "Speedhive · cronometraje (provisorio)",
+            "url": "https://speedhive.mylaps.com/sessions/13142420"
           }
         }
       ],
@@ -245736,23 +246168,6 @@
         }
       }
     },
-    "nuevoCarShow": {
-      "events": 10,
-      "pdfs": 0,
-      "calendarioEstatico": false,
-      "rounds": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9
-      ],
-      "errors": []
-    },
     "rallyArgentino": {
       "events": 9,
       "filledResults": 7,
@@ -245890,11 +246305,10 @@
       "sessionsWithResults": 59
     },
     "f1Official": {
-      "requests": 2,
+      "requests": 1,
       "sessionsWithResults": 0,
       "errors": [
-        "GP de Las Vegas · Práctica 1: la tabla oficial tiene filas pero ninguna coincide con el formato esperado",
-        "GP de Qatar · Carrera: la tabla oficial tiene filas pero ninguna coincide con el formato esperado"
+        "GP de Las Vegas · Práctica 1: la tabla oficial tiene filas pero ninguna coincide con el formato esperado"
       ]
     },
     "f1Youtube": {
@@ -246271,17 +246685,18 @@
       "skipped": "sin YOUTUBE_API_KEY"
     },
     "speedhiveTn": {
-      "filledResults": 1,
-      "realTimes": 12,
+      "filledResults": 2,
+      "realTimes": 13,
       "addedSessions": 0,
       "errors": []
     }
   },
   "failures": [
-    "F1: No se pudo descargar https://api.jolpi.ca/ergast/f1/2026/14/driverstandings.json?limit=40: HTTP 429 (sin content-type)",
+    "F1: No se pudo descargar https://api.jolpi.ca/ergast/f1/2026/7/driverstandings.json?limit=40: HTTP 429 (text/html; charset=UTF-8)",
     "F2: Sección no encontrada: Race calendar",
+    "Nuevo Car Show: Unexpected token '<', \"<html><hea\"... is not valid JSON",
     "OpenF1: No se pudo descargar https://api.openf1.org/v1/sessions?year=2026: HTTP 401 (application/octet-stream, application/json) (se conservan los resultados anteriores)",
-    "F1 oficial: GP de Las Vegas · Práctica 1: la tabla oficial tiene filas pero ninguna coincide con el formato esperado; GP de Qatar · Carrera: la tabla oficial tiene filas pero ninguna coincide con el formato esperado",
+    "F1 oficial: GP de Las Vegas · Práctica 1: la tabla oficial tiene filas pero ninguna coincide con el formato esperado",
     "Se conservaron resultados de 6 sesiones que las fuentes dejaron de traer"
   ]
 }
