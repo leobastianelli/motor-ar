@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T17:29:31.094Z",
+  "generatedAt": "2026-11-30T01:01:19.930Z",
   "drivers": [
     {
       "key": "adrian canavesio",
@@ -3853,6 +3853,29 @@
       "lastSeen": "2026-11-08"
     },
     {
+      "key": "fernando fredes gomez",
+      "keys": [
+        "fernando fredes gomez"
+      ],
+      "slug": "fernando-gomez-fredes",
+      "name": "Fernando Gómez Fredes",
+      "aliases": [],
+      "series": [
+        "tn"
+      ],
+      "numbers": {
+        "tn": "201"
+      },
+      "teams": {
+        "tn": "Toyota Yaris"
+      },
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-29",
+      "formerSlugs": [
+        "gomez-fredes-fernando"
+      ]
+    },
+    {
       "key": "fernando muller",
       "keys": [
         "fernando muller"
@@ -4935,26 +4958,6 @@
       },
       "firstSeen": "2026-03-07",
       "lastSeen": "2026-10-04"
-    },
-    {
-      "key": "fernando fredes gomez",
-      "keys": [
-        "fernando fredes gomez"
-      ],
-      "slug": "gomez-fredes-fernando",
-      "name": "Gomez Fredes Fernando",
-      "aliases": [],
-      "series": [
-        "tn"
-      ],
-      "numbers": {
-        "tn": "201"
-      },
-      "teams": {
-        "tn": "Toyota Yaris"
-      },
-      "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-29"
     },
     {
       "key": "antolin gonzalo",
