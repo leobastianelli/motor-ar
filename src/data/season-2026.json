@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T18:15:39.016Z",
+  "generatedAt": "2026-11-30T21:52:40.339Z",
   "events": [
     {
       "id": "tcm-2026-1",
@@ -235437,8 +235437,8 @@
             }
           ],
           "resultsSource": {
-            "name": "FIA Formula 2 · clasificación oficial",
-            "url": "https://www.fiaformula2.com/en/racing/2026/lusail"
+            "name": "FIA · clasificación oficial",
+            "url": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/qualifying-classification"
           }
         },
         {
@@ -235462,7 +235462,7 @@
               "number": "2",
               "driver": "Joshua Dürksen",
               "team": "Invicta Racing",
-              "gap": "+10.96",
+              "gap": "+10.960",
               "points": 8
             },
             {
@@ -235502,7 +235502,7 @@
               "number": "9",
               "driver": "Gabriele Minì",
               "team": "MP Motorsport",
-              "gap": "+18.79",
+              "gap": "+18.790",
               "points": 2
             },
             {
@@ -235534,7 +235534,7 @@
               "number": "16",
               "driver": "Kush Maini",
               "team": "ART Grand Prix",
-              "gap": "+23.41",
+              "gap": "+23.410",
               "points": 0
             },
             {
@@ -235596,8 +235596,8 @@
             {
               "pos": 19,
               "positionText": "NC",
-              "number": "24",
-              "driver": "Laurens van Hoepen",
+              "number": "25",
+              "driver": "John Bennett",
               "team": "Trident",
               "gap": "",
               "points": 0,
@@ -235616,8 +235616,8 @@
             {
               "pos": 21,
               "positionText": "NC",
-              "number": "25",
-              "driver": "John Bennett",
+              "number": "24",
+              "driver": "Laurens van Hoepen",
               "team": "Trident",
               "gap": "",
               "points": 0,
@@ -235635,8 +235635,8 @@
             }
           ],
           "resultsSource": {
-            "name": "FIA Formula 2 · clasificación oficial",
-            "url": "https://www.fiaformula2.com/en/racing/2026/lusail"
+            "name": "FIA · clasificación oficial",
+            "url": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/sprint-race-classification"
           }
         },
         {
@@ -235708,7 +235708,7 @@
               "number": "16",
               "driver": "Kush Maini",
               "team": "ART Grand Prix",
-              "gap": "+21.38",
+              "gap": "+21.380",
               "points": 4
             },
             {
@@ -235729,14 +235729,6 @@
             },
             {
               "pos": 11,
-              "number": "1",
-              "driver": "Freddie Slater",
-              "team": "Invicta Racing",
-              "gap": "+27.295",
-              "points": 0
-            },
-            {
-              "pos": 12,
               "number": "22",
               "driver": "Ugo Ugochukwu",
               "team": "Van Amersfoort Racing",
@@ -235744,7 +235736,7 @@
               "points": 0
             },
             {
-              "pos": 13,
+              "pos": 12,
               "number": "14",
               "driver": "Martinius Stenshorne",
               "team": "Rodin Motorsport",
@@ -235752,7 +235744,7 @@
               "points": 0
             },
             {
-              "pos": 14,
+              "pos": 13,
               "number": "11",
               "driver": "Nicola Lacorte",
               "team": "PREMA Racing",
@@ -235760,7 +235752,7 @@
               "points": 0
             },
             {
-              "pos": 15,
+              "pos": 14,
               "number": "4",
               "driver": "Roman Bilinski",
               "team": "Hitech",
@@ -235768,7 +235760,7 @@
               "points": 0
             },
             {
-              "pos": 16,
+              "pos": 15,
               "number": "20",
               "driver": "Emerson Fittipaldi",
               "team": "AIX Racing",
@@ -235776,7 +235768,7 @@
               "points": 0
             },
             {
-              "pos": 17,
+              "pos": 16,
               "number": "25",
               "driver": "John Bennett",
               "team": "Trident",
@@ -235784,7 +235776,7 @@
               "points": 0
             },
             {
-              "pos": 18,
+              "pos": 17,
               "number": "7",
               "driver": "Dino Beganovic",
               "team": "DAMS Lucas Oil",
@@ -235792,7 +235784,7 @@
               "points": 0
             },
             {
-              "pos": 19,
+              "pos": 18,
               "number": "17",
               "driver": "Tasanapol Inthraphuvasak",
               "team": "ART Grand Prix",
@@ -235800,11 +235792,19 @@
               "points": 0
             },
             {
-              "pos": 20,
+              "pos": 19,
               "number": "12",
               "driver": "Mari Boya",
               "team": "PREMA Racing",
               "gap": "+51.532",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "number": "1",
+              "driver": "Freddie Slater",
+              "team": "Invicta Racing",
+              "gap": "+57.295",
               "points": 0
             },
             {
@@ -235829,8 +235829,8 @@
             }
           ],
           "resultsSource": {
-            "name": "FIA Formula 2 · clasificación oficial",
-            "url": "https://www.fiaformula2.com/en/racing/2026/lusail"
+            "name": "FIA · clasificación oficial",
+            "url": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/feature-race-classification"
           }
         }
       ],
@@ -236868,7 +236868,13 @@
           "resultsSource": {
             "name": "Fórmula 1 (oficial)",
             "url": "https://www.formula1.com/en/results/2026/races/1301/qatar/race-result"
-          }
+          },
+          "videos": [
+            {
+              "id": "G_FfByX4QBI",
+              "kind": "highlights"
+            }
+          ]
         }
       ],
       "source": "Jolpica-F1"
@@ -236960,7 +236966,7 @@
             {
               "pos": 10,
               "number": "201",
-              "driver": "Gomez Fredes Fernando",
+              "driver": "Fernando Gómez Fredes",
               "team": "Toyota Yaris",
               "gap": "+0.770"
             },
@@ -236981,7 +236987,7 @@
             {
               "pos": 13,
               "number": "137",
-              "driver": "Jara Valentín",
+              "driver": "Valentin Jara",
               "team": "Nissan March",
               "gap": "+1.054"
             },
@@ -237417,7 +237423,7 @@
             {
               "pos": 14,
               "number": "137",
-              "driver": "Jara Valentín",
+              "driver": "Valentin Jara",
               "team": "Nissan March",
               "gap": "+0.958"
             },
@@ -237466,7 +237472,7 @@
             {
               "pos": 21,
               "number": "201",
-              "driver": "Gomez Fredes Fernando",
+              "driver": "Fernando Gómez Fredes",
               "team": "Toyota Yaris",
               "gap": "+1.706"
             },
@@ -237895,14 +237901,14 @@
             {
               "pos": 22,
               "number": "137",
-              "driver": "Jara Valentín",
+              "driver": "Valentin Jara",
               "team": "Nissan March",
               "gap": "+2.252"
             },
             {
               "pos": 23,
               "number": "201",
-              "driver": "Gomez Fredes Fernando",
+              "driver": "Fernando Gómez Fredes",
               "team": "Toyota Yaris",
               "gap": "+2.278"
             },
@@ -238297,14 +238303,14 @@
             {
               "pos": 18,
               "number": "201",
-              "driver": "Gomez Fredes Fernando",
+              "driver": "Fernando Gómez Fredes",
               "team": "Toyota Yaris",
               "gap": "+1.742"
             },
             {
               "pos": 19,
               "number": "137",
-              "driver": "Jara Valentín",
+              "driver": "Valentin Jara",
               "team": "Nissan March",
               "gap": "+1.811"
             },
@@ -238441,7 +238447,7 @@
             {
               "pos": 7,
               "number": "201",
-              "driver": "Gomez Fredes Fernando",
+              "driver": "Fernando Gómez Fredes",
               "team": "Toyota Yaris",
               "gap": "+9.435"
             },
@@ -238596,7 +238602,7 @@
             {
               "pos": 12,
               "number": "137",
-              "driver": "Jara Valentín",
+              "driver": "Valentin Jara",
               "team": "Nissan March",
               "gap": "+21.423"
             },
@@ -238861,6 +238867,209 @@
           "start": "2026-11-29T12:25:00-03:00",
           "timeKnown": true,
           "durationMin": 35,
+          "results": [
+            {
+              "pos": 1,
+              "number": "177",
+              "driver": "Tomas Vitar",
+              "team": "Nissan March",
+              "gap": "28:49.085"
+            },
+            {
+              "pos": 2,
+              "number": "151",
+              "driver": "Exequiel Bastidas",
+              "team": "Toyota Yaris",
+              "gap": "+2.452"
+            },
+            {
+              "pos": 3,
+              "number": "86",
+              "driver": "Martin Leston",
+              "team": "Peugeot 208",
+              "gap": "+3.137"
+            },
+            {
+              "pos": 4,
+              "number": "155",
+              "driver": "Gaston Iansa",
+              "team": "Peugeot 208",
+              "gap": "+4.071"
+            },
+            {
+              "pos": 5,
+              "number": "2",
+              "driver": "Francisco Coltrinari",
+              "team": "Peugeot 208",
+              "gap": "+4.669"
+            },
+            {
+              "pos": 6,
+              "number": "29",
+              "driver": "Horacio Evolo",
+              "team": "Toyota Etios",
+              "gap": "+5.435"
+            },
+            {
+              "pos": 7,
+              "number": "117",
+              "driver": "Pablo Collazo",
+              "team": "Toyota Yaris",
+              "gap": "+6.083"
+            },
+            {
+              "pos": 8,
+              "number": "3",
+              "driver": "Renzo Blotta",
+              "team": "Peugeot 208",
+              "gap": "+6.496"
+            },
+            {
+              "pos": 9,
+              "number": "221",
+              "driver": "Thiago Ferrari",
+              "team": "Ford F. Kinetic",
+              "gap": "+8.789"
+            },
+            {
+              "pos": 10,
+              "number": "22",
+              "driver": "Perez Sebastián",
+              "team": "Chevrolet Onix",
+              "gap": "+8.985"
+            },
+            {
+              "pos": 11,
+              "number": "25",
+              "driver": "Santiago Robledo",
+              "team": "Toyota Yaris",
+              "gap": "+9.206"
+            },
+            {
+              "pos": 12,
+              "number": "95",
+              "driver": "Santino Balerini",
+              "team": "Peugeot 208",
+              "gap": "+9.208"
+            },
+            {
+              "pos": 13,
+              "number": "201",
+              "driver": "Fernando Gómez Fredes",
+              "team": "Toyota Yaris",
+              "gap": "+9.771"
+            },
+            {
+              "pos": 14,
+              "number": "137",
+              "driver": "Valentin Jara",
+              "team": "Nissan March",
+              "gap": "+12.347"
+            },
+            {
+              "pos": 15,
+              "number": "75",
+              "driver": "Grippo Pablo",
+              "team": "Toyota Yaris",
+              "gap": "+16.087"
+            },
+            {
+              "pos": 16,
+              "number": "47",
+              "driver": "Bautista Roqueta",
+              "team": "Peugeot 208",
+              "gap": "+16.206"
+            },
+            {
+              "pos": 17,
+              "number": "98",
+              "driver": "Braian Reinoso",
+              "team": "Chevrolet Onix",
+              "gap": "+18.431"
+            },
+            {
+              "pos": 18,
+              "number": "79",
+              "driver": "Andres Calderon",
+              "team": "Peugeot 208",
+              "gap": "+18.791"
+            },
+            {
+              "pos": 19,
+              "number": "93",
+              "driver": "Martin Mura",
+              "team": "Chevrolet Onix",
+              "gap": "+19.323"
+            },
+            {
+              "pos": 20,
+              "number": "71",
+              "driver": "Maximo Donzino",
+              "team": "Ford F. Kinetic",
+              "gap": "+25.611"
+            },
+            {
+              "pos": 21,
+              "number": "116",
+              "driver": "Diego Farina",
+              "team": "VW Gol Trend",
+              "gap": "+32.257"
+            },
+            {
+              "pos": 22,
+              "number": "14",
+              "driver": "Juan Eduardo Kreitz",
+              "team": "Peugeot 208",
+              "gap": "+6 Vueltas"
+            },
+            {
+              "pos": 23,
+              "number": "150",
+              "driver": "Juan Martin Eluchans",
+              "team": "Toyota Yaris",
+              "gap": "+7 Vueltas"
+            },
+            {
+              "pos": 24,
+              "number": "84",
+              "driver": "Gaston Martinez Minetti",
+              "team": "Toyota Etios",
+              "gap": "+7 Vueltas"
+            },
+            {
+              "pos": 25,
+              "number": "70",
+              "driver": "Juan Ignacio Canela",
+              "team": "Toyota Yaris",
+              "gap": "+8 Vueltas"
+            },
+            {
+              "pos": 26,
+              "number": "89",
+              "driver": "Valentino Quattrocchi",
+              "team": "Toyota Yaris",
+              "gap": "+10 Vueltas"
+            },
+            {
+              "pos": 27,
+              "number": "119",
+              "driver": "Nahuel Della Santina",
+              "team": "Toyota Yaris",
+              "gap": "+11 Vueltas"
+            },
+            {
+              "pos": 28,
+              "number": "43",
+              "driver": "Marcelo Guevara",
+              "team": "Chevrolet Onix",
+              "gap": "",
+              "status": "Sin tiempo"
+            }
+          ],
+          "resultsSource": {
+            "name": "APAT · resultados oficiales",
+            "url": "https://apat.org.ar/resultados/c2/2026-11-29"
+          },
           "timeStatus": "confirmed",
           "timeSources": [
             {
@@ -238868,202 +239077,7 @@
               "url": "https://speedhive.mylaps.com/events/3793867",
               "start": "2026-11-29T12:25:00-03:00"
             }
-          ],
-          "results": [
-            {
-              "pos": 1,
-              "number": "177",
-              "driver": "Tomas Vitar",
-              "team": "",
-              "gap": "28:49.066"
-            },
-            {
-              "pos": 2,
-              "number": "151",
-              "driver": "Exequiel Bastidas",
-              "team": "",
-              "gap": "+2.452"
-            },
-            {
-              "pos": 3,
-              "number": "86",
-              "driver": "Martin Leston",
-              "team": "",
-              "gap": "+3.137"
-            },
-            {
-              "pos": 4,
-              "number": "155",
-              "driver": "Gaston Iansa",
-              "team": "",
-              "gap": "+4.071"
-            },
-            {
-              "pos": 5,
-              "number": "2",
-              "driver": "Francisco Coltrinari",
-              "team": "",
-              "gap": "+4.669"
-            },
-            {
-              "pos": 6,
-              "number": "95",
-              "driver": "Santino Balerini",
-              "team": "",
-              "gap": "+5.090"
-            },
-            {
-              "pos": 7,
-              "number": "29",
-              "driver": "Horacio Evolo",
-              "team": "",
-              "gap": "+5.435"
-            },
-            {
-              "pos": 8,
-              "number": "117",
-              "driver": "Pablo Collazo",
-              "team": "",
-              "gap": "+6.083"
-            },
-            {
-              "pos": 9,
-              "number": "3",
-              "driver": "Renzo Blotta",
-              "team": "",
-              "gap": "+6.496"
-            },
-            {
-              "pos": 10,
-              "number": "221",
-              "driver": "Thiago Ferrari",
-              "team": "",
-              "gap": "+8.789"
-            },
-            {
-              "pos": 11,
-              "number": "22",
-              "driver": "Perez Sebastián",
-              "team": "",
-              "gap": "+8.985"
-            },
-            {
-              "pos": 12,
-              "number": "25",
-              "driver": "Santiago Robledo",
-              "team": "",
-              "gap": "+9.206"
-            },
-            {
-              "pos": 13,
-              "number": "201",
-              "driver": "Gomez Fredes Fernando",
-              "team": "",
-              "gap": "+9.771"
-            },
-            {
-              "pos": 14,
-              "number": "137",
-              "driver": "Jara Valentín",
-              "team": "",
-              "gap": "+12.347"
-            },
-            {
-              "pos": 15,
-              "number": "75",
-              "driver": "Grippo Pablo",
-              "team": "",
-              "gap": "+16.087"
-            },
-            {
-              "pos": 16,
-              "number": "47",
-              "driver": "Bautista Roqueta",
-              "team": "",
-              "gap": "+16.206"
-            },
-            {
-              "pos": 17,
-              "number": "98",
-              "driver": "Braian Reinoso",
-              "team": "",
-              "gap": "+18.431"
-            },
-            {
-              "pos": 18,
-              "number": "79",
-              "driver": "Andres Calderon",
-              "team": "",
-              "gap": "+18.791"
-            },
-            {
-              "pos": 19,
-              "number": "93",
-              "driver": "Martin Mura",
-              "team": "",
-              "gap": "+19.323"
-            },
-            {
-              "pos": 20,
-              "number": "71",
-              "driver": "Maximo Donzino",
-              "team": "",
-              "gap": "+25.611"
-            },
-            {
-              "pos": 21,
-              "number": "116",
-              "driver": "Diego Farina",
-              "team": "",
-              "gap": "+32.257"
-            },
-            {
-              "pos": 22,
-              "number": "14",
-              "driver": "Juan Eduardo Kreitz",
-              "team": "",
-              "gap": "+6 vueltas"
-            },
-            {
-              "pos": 23,
-              "number": "150",
-              "driver": "Juan Martin Eluchans",
-              "team": "",
-              "gap": "+7 vueltas"
-            },
-            {
-              "pos": 24,
-              "number": "84",
-              "driver": "Gaston Martinez Minetti",
-              "team": "",
-              "gap": "+7 vueltas"
-            },
-            {
-              "pos": 25,
-              "number": "70",
-              "driver": "Juan Ignacio Canela",
-              "team": "",
-              "gap": "+8 vueltas"
-            },
-            {
-              "pos": 26,
-              "number": "89",
-              "driver": "Valentino Quattrocchi",
-              "team": "",
-              "gap": "+10 vueltas"
-            },
-            {
-              "pos": 27,
-              "number": "119",
-              "driver": "Nahuel Della Santina",
-              "team": "",
-              "gap": "+11 vueltas"
-            }
-          ],
-          "resultsSource": {
-            "name": "Speedhive · cronometraje (provisorio)",
-            "url": "https://speedhive.mylaps.com/sessions/13142180"
-          }
+          ]
         },
         {
           "id": "tn-2026-12-c3",
@@ -239072,6 +239086,191 @@
           "start": "2026-11-29T13:30:00-03:00",
           "timeKnown": true,
           "durationMin": 35,
+          "results": [
+            {
+              "pos": 1,
+              "number": "1",
+              "driver": "Julian Santero",
+              "team": "VW Virtus",
+              "gap": "35:44.567"
+            },
+            {
+              "pos": 2,
+              "number": "99",
+              "driver": "Bautista Damiani",
+              "team": "VW Vento GLI",
+              "gap": "+0.941"
+            },
+            {
+              "pos": 3,
+              "number": "79",
+              "driver": "Facundo Chapur",
+              "team": "Honda Civic",
+              "gap": "+4.540"
+            },
+            {
+              "pos": 4,
+              "number": "231",
+              "driver": "Jose Manuel Urcera",
+              "team": "Honda Civic",
+              "gap": "+9.292"
+            },
+            {
+              "pos": 5,
+              "number": "86",
+              "driver": "Agustin Canapino",
+              "team": "Chevrolet Cruze",
+              "gap": "+10.669"
+            },
+            {
+              "pos": 6,
+              "number": "8",
+              "driver": "Joel Gassmann",
+              "team": "Chevrolet Cruze",
+              "gap": "+11.358"
+            },
+            {
+              "pos": 7,
+              "number": "152",
+              "driver": "Thiago Martinez",
+              "team": "Ford Focus",
+              "gap": "+12.078"
+            },
+            {
+              "pos": 8,
+              "number": "88",
+              "driver": "Facundo Marques",
+              "team": "Ford Focus",
+              "gap": "+12.777"
+            },
+            {
+              "pos": 9,
+              "number": "19",
+              "driver": "Lucas Vicino",
+              "team": "Toyota Corolla",
+              "gap": "+14.276"
+            },
+            {
+              "pos": 10,
+              "number": "83",
+              "driver": "Facundo Ardusso",
+              "team": "Toyota Corolla",
+              "gap": "+16.562"
+            },
+            {
+              "pos": 11,
+              "number": "18",
+              "driver": "Leonel Larrauri",
+              "team": "Honda Civic",
+              "gap": "+20.111"
+            },
+            {
+              "pos": 12,
+              "number": "238",
+              "driver": "Ever Franetovich",
+              "team": "Ford Focus",
+              "gap": "+23.544"
+            },
+            {
+              "pos": 13,
+              "number": "177",
+              "driver": "Leandro Gonzalez",
+              "team": "Chevrolet Cruze",
+              "gap": "+28.788"
+            },
+            {
+              "pos": 14,
+              "number": "123",
+              "driver": "Mauricio Lambiris",
+              "team": "Ford Focus",
+              "gap": "+1:06.049"
+            },
+            {
+              "pos": 15,
+              "number": "46",
+              "driver": "Miguel Ciaurro",
+              "team": "VW Virtus",
+              "gap": "+1 Vuelta"
+            },
+            {
+              "pos": 16,
+              "number": "89",
+              "driver": "Jeremias Olmedo",
+              "team": "Chevrolet Cruze",
+              "gap": "+4 Vueltas"
+            },
+            {
+              "pos": 17,
+              "number": "66",
+              "driver": "Adrian Percaz",
+              "team": "Ford Focus",
+              "gap": "+7 Vueltas"
+            },
+            {
+              "pos": 18,
+              "number": "144",
+              "driver": "Leonel Pernia",
+              "team": "Ford Focus",
+              "gap": "+8 Vueltas"
+            },
+            {
+              "pos": 19,
+              "number": "96",
+              "driver": "Juan Cruz Benvenuti",
+              "team": "VW Vento GLI",
+              "gap": "+9 Vueltas"
+            },
+            {
+              "pos": 20,
+              "number": "169",
+              "driver": "Braian Quevedo",
+              "team": "Chevrolet Cruze",
+              "gap": "+16 Vueltas"
+            },
+            {
+              "pos": 21,
+              "number": "16",
+              "driver": "Matias Munoz Marchesi",
+              "team": "VW Vento",
+              "gap": "+19 Vueltas"
+            },
+            {
+              "pos": 22,
+              "number": "24",
+              "driver": "Sebastian Gomez",
+              "team": "VW Vento GLI",
+              "gap": "",
+              "status": "Sin tiempo"
+            },
+            {
+              "pos": 23,
+              "number": "7",
+              "driver": "Alfonso Domenech",
+              "team": "Honda Civic",
+              "gap": "",
+              "status": "Sin tiempo"
+            },
+            {
+              "pos": 25,
+              "number": "11",
+              "driver": "Jonatan Castellano",
+              "team": "Chevrolet Cruze",
+              "gap": "",
+              "status": "Sin tiempo"
+            },
+            {
+              "pos": 27,
+              "number": "72",
+              "driver": "Lucas Tedeschi",
+              "team": "Ford Focus",
+              "gap": "",
+              "status": "Sin tiempo"
+            }
+          ],
+          "resultsSource": {
+            "name": "APAT · resultados oficiales",
+            "url": "https://apat.org.ar/resultados/c3/2026-11-29"
+          },
           "timeStatus": "confirmed",
           "timeSources": [
             {
@@ -239079,202 +239278,7 @@
               "url": "https://speedhive.mylaps.com/events/3793867",
               "start": "2026-11-29T13:30:00-03:00"
             }
-          ],
-          "results": [
-            {
-              "pos": 1,
-              "number": "1",
-              "driver": "Julian Santero",
-              "team": "",
-              "gap": "35:44.485"
-            },
-            {
-              "pos": 2,
-              "number": "99",
-              "driver": "Bautista Damiani",
-              "team": "",
-              "gap": "+0.941"
-            },
-            {
-              "pos": 3,
-              "number": "79",
-              "driver": "Facundo Chapur",
-              "team": "",
-              "gap": "+4.540"
-            },
-            {
-              "pos": 4,
-              "number": "231",
-              "driver": "Jose Manuel Urcera",
-              "team": "",
-              "gap": "+9.292"
-            },
-            {
-              "pos": 5,
-              "number": "86",
-              "driver": "Agustin Canapino",
-              "team": "",
-              "gap": "+10.669"
-            },
-            {
-              "pos": 6,
-              "number": "8",
-              "driver": "Joel Gassmann",
-              "team": "",
-              "gap": "+11.358"
-            },
-            {
-              "pos": 7,
-              "number": "152",
-              "driver": "Thiago Martinez",
-              "team": "",
-              "gap": "+12.078"
-            },
-            {
-              "pos": 8,
-              "number": "88",
-              "driver": "Facundo Marques",
-              "team": "",
-              "gap": "+12.777"
-            },
-            {
-              "pos": 9,
-              "number": "19",
-              "driver": "Lucas Vicino",
-              "team": "",
-              "gap": "+14.276"
-            },
-            {
-              "pos": 10,
-              "number": "83",
-              "driver": "Facundo Ardusso",
-              "team": "",
-              "gap": "+16.562"
-            },
-            {
-              "pos": 11,
-              "number": "18",
-              "driver": "Leonel Larrauri",
-              "team": "",
-              "gap": "+20.111"
-            },
-            {
-              "pos": 12,
-              "number": "238",
-              "driver": "Ever Franetovich",
-              "team": "",
-              "gap": "+23.544"
-            },
-            {
-              "pos": 13,
-              "number": "177",
-              "driver": "Leandro Gonzalez",
-              "team": "",
-              "gap": "+28.788"
-            },
-            {
-              "pos": 14,
-              "number": "123",
-              "driver": "Mauricio Lambiris",
-              "team": "",
-              "gap": "+1:06.049"
-            },
-            {
-              "pos": 15,
-              "number": "46",
-              "driver": "Miguel Ciaurro",
-              "team": "",
-              "gap": "+1 vuelta"
-            },
-            {
-              "pos": 16,
-              "number": "89",
-              "driver": "Jeremias Olmedo",
-              "team": "",
-              "gap": "+4 vueltas"
-            },
-            {
-              "pos": 17,
-              "number": "66",
-              "driver": "Adrian Percaz",
-              "team": "",
-              "gap": "+7 vueltas"
-            },
-            {
-              "pos": 18,
-              "number": "144",
-              "driver": "Leonel Pernia",
-              "team": "",
-              "gap": "+8 vueltas"
-            },
-            {
-              "pos": 19,
-              "number": "96",
-              "driver": "Juan Cruz Benvenuti",
-              "team": "",
-              "gap": "+9 vueltas"
-            },
-            {
-              "pos": 20,
-              "number": "169",
-              "driver": "Braian Quevedo",
-              "team": "",
-              "gap": "+16 vueltas"
-            },
-            {
-              "pos": 21,
-              "number": "16",
-              "driver": "Matias Munoz Marchesi",
-              "team": "",
-              "gap": "+19 vueltas"
-            },
-            {
-              "pos": 22,
-              "number": "7",
-              "driver": "Alfonso Domenech",
-              "team": "",
-              "gap": ""
-            },
-            {
-              "pos": 23,
-              "number": "24",
-              "driver": "Sebastian Gomez",
-              "team": "",
-              "gap": ""
-            },
-            {
-              "pos": 24,
-              "number": "11",
-              "driver": "Jonatan Castellano",
-              "team": "",
-              "gap": ""
-            },
-            {
-              "pos": 25,
-              "number": "2",
-              "driver": "Jorge Barrio",
-              "team": "",
-              "gap": ""
-            },
-            {
-              "pos": 26,
-              "number": "72",
-              "driver": "Lucas Tedeschi",
-              "team": "",
-              "gap": ""
-            },
-            {
-              "pos": 27,
-              "number": "9",
-              "driver": "Fabian Yannantuoni",
-              "team": "",
-              "gap": ""
-            }
-          ],
-          "resultsSource": {
-            "name": "Speedhive · cronometraje (provisorio)",
-            "url": "https://speedhive.mylaps.com/sessions/13142420"
-          }
+          ]
         }
       ],
       "source": "APAT (apat.org.ar)"
@@ -240181,127 +240185,127 @@
         "pos": 1,
         "driver": "Agustin Canapino",
         "team": "Salvita Racing",
-        "points": 320
+        "points": 357.5
       },
       {
         "pos": 2,
         "driver": "Julian Santero",
         "team": "auxilio24.com Sport",
-        "points": 298
+        "points": 350.5
       },
       {
         "pos": 3,
-        "driver": "Mauricio Lambiris",
-        "team": "MG-C Pergamino",
-        "points": 249
+        "driver": "Facundo Chapur",
+        "team": "Larrauri Racing",
+        "points": 280
       },
       {
         "pos": 4,
-        "driver": "Facundo Chapur",
-        "team": "Larrauri Racing",
-        "points": 232
+        "driver": "Mauricio Lambiris",
+        "team": "MG-C Pergamino",
+        "points": 277.5
       },
       {
         "pos": 5,
+        "driver": "Bautista Damiani",
+        "team": "Saturni Racing",
+        "points": 224
+      },
+      {
+        "pos": 6,
         "driver": "Jorge Barrio",
         "team": "Febase Performance",
         "points": 221
       },
       {
-        "pos": 6,
-        "driver": "Bautista Damiani",
-        "team": "Saturni Racing",
-        "points": 212
-      },
-      {
         "pos": 7,
-        "driver": "Sebastian Gomez",
-        "team": "Martos Competicion",
-        "points": 172
+        "driver": "Jose Manuel Urcera",
+        "team": "GR Competicion",
+        "points": 197.5
       },
       {
         "pos": 8,
-        "driver": "Facundo Ardusso",
-        "team": "Ale Bucci Racing",
-        "points": 166
+        "driver": "Lucas Vicino",
+        "team": "Escuderia Vicino",
+        "points": 189
       },
       {
         "pos": 9,
-        "driver": "Leonel Pernia",
-        "team": "MG-C Pergamino",
-        "points": 166
+        "driver": "Sebastian Gomez",
+        "team": "Martos Competicion",
+        "points": 184
       },
       {
         "pos": 10,
-        "driver": "Lucas Vicino",
-        "team": "Escuderia Vicino",
-        "points": 165
+        "driver": "Facundo Ardusso",
+        "team": "Ale Bucci Racing",
+        "points": 182.5
       },
       {
         "pos": 11,
-        "driver": "Jose Manuel Urcera",
-        "team": "GR Competicion",
-        "points": 160
+        "driver": "Leonel Pernia",
+        "team": "MG-C Pergamino",
+        "points": 175
       },
       {
         "pos": 12,
-        "driver": "Jonatan Castellano",
-        "team": "Jorge Piedra Competicion",
-        "points": 141
+        "driver": "Thiago Martinez",
+        "team": "Crucianelli GC Competicion",
+        "points": 160.5
       },
       {
         "pos": 13,
-        "driver": "Thiago Martinez",
+        "driver": "Ever Franetovich",
         "team": "Crucianelli GC Competicion",
-        "points": 135
+        "points": 146.5
       },
       {
         "pos": 14,
-        "driver": "Ever Franetovich",
-        "team": "Crucianelli GC Competicion",
-        "points": 133
+        "driver": "Jonatan Castellano",
+        "team": "Jorge Piedra Competicion",
+        "points": 142.5
       },
       {
         "pos": 15,
-        "driver": "Alfonso Domenech",
-        "team": "MG-C Pergamino",
-        "points": 127
+        "driver": "Facundo Marques",
+        "team": "Paladini Racing",
+        "points": 140
       },
       {
         "pos": 16,
-        "driver": "Fabian Yannantuoni",
-        "team": "Paladini Racing",
-        "points": 118
+        "driver": "Alfonso Domenech",
+        "team": "MG-C Pergamino",
+        "points": 137.5
       },
       {
         "pos": 17,
-        "driver": "Facundo Marques",
-        "team": "Paladini Racing",
-        "points": 113
+        "driver": "Joel Gassmann",
+        "team": "Scuderia Philagro JT",
+        "points": 128
       },
       {
         "pos": 18,
-        "driver": "Jeremias Olmedo",
-        "team": "Salvita Racing",
-        "points": 109
+        "driver": "Fabian Yannantuoni",
+        "team": "Paladini Racing",
+        "points": 128.5
       },
       {
         "pos": 19,
+        "driver": "Jeremias Olmedo",
+        "team": "Salvita Racing",
+        "points": 121
+      },
+      {
+        "pos": 20,
         "driver": "Javier Merlo",
         "team": "Scuderia Prema",
         "points": 109
       },
       {
-        "pos": 20,
-        "driver": "Joel Gassmann",
-        "team": "Scuderia Philagro JT",
-        "points": 101
-      },
-      {
         "pos": 21,
         "driver": "Leandro Gonzalez",
         "team": "MG-C Pergamino",
-        "points": 80
+        "points": 96.5
       },
       {
         "pos": 22,
@@ -240323,44 +240327,44 @@
       },
       {
         "pos": 25,
+        "driver": "Leonel Larrauri",
+        "team": "Larrauri Racing",
+        "points": 54
+      },
+      {
+        "pos": 26,
         "driver": "Ramiro Cano",
         "team": "Crucianelli GC Competicion",
         "points": 48
       },
       {
-        "pos": 26,
-        "driver": "Leonel Larrauri",
-        "team": "Larrauri Racing",
-        "points": 39
+        "pos": 27,
+        "driver": "Miguel Ciaurro",
+        "team": "Giacone Competicion",
+        "points": 42
       },
       {
-        "pos": 27,
+        "pos": 28,
+        "driver": "Adrian Percaz",
+        "team": "Percaz Competicion",
+        "points": 38
+      },
+      {
+        "pos": 29,
         "driver": "Gonzalo Antolin",
         "team": "Escuderia Vicino",
         "points": 37
       },
       {
-        "pos": 28,
+        "pos": 30,
         "driver": "Lucas Tedeschi",
         "team": "Tedeschi Motorsport",
         "points": 36
       },
       {
-        "pos": 29,
-        "driver": "Miguel Ciaurro",
-        "team": "Giacone Competicion",
-        "points": 33
-      },
-      {
-        "pos": 30,
+        "pos": 31,
         "driver": "Matias Cohen",
         "team": "Scuderia Prema",
-        "points": 32
-      },
-      {
-        "pos": 31,
-        "driver": "Adrian Percaz",
-        "team": "Percaz Competicion",
         "points": 32
       },
       {
@@ -240373,7 +240377,7 @@
         "pos": 33,
         "driver": "Braian Quevedo",
         "team": "Scuderia Philagro JT",
-        "points": 26
+        "points": 29
       },
       {
         "pos": 34,
@@ -244405,192 +244409,192 @@
           "pos": 1,
           "driver": "Tomas Vitar",
           "team": "GR Competicion",
-          "points": 316
+          "points": 379
         },
         {
           "pos": 2,
           "driver": "Exequiel Bastidas",
           "team": "Ale Bucci Racing",
-          "points": 315
+          "points": 363
         },
         {
           "pos": 3,
           "driver": "Francisco Coltrinari",
           "team": "Saturni Racing",
-          "points": 289
+          "points": 326.5
         },
         {
           "pos": 4,
           "driver": "Martin Leston",
           "team": "Antolin Competicion",
-          "points": 220
+          "points": 266.5
         },
         {
           "pos": 5,
           "driver": "Juan Ignacio Canela",
           "team": "Alquat Motorsport",
-          "points": 220
+          "points": 227
         },
         {
           "pos": 6,
           "driver": "Santino Balerini",
           "team": "Saturni Racing",
-          "points": 169
+          "points": 190
         },
         {
           "pos": 7,
-          "driver": "Maximiliano Bestani",
-          "team": "JPM Racing",
-          "points": 153
+          "driver": "Renzo Blotta",
+          "team": "Ale Bucci Racing",
+          "points": 169.5
         },
         {
           "pos": 8,
           "driver": "Valentino Quattrocchi",
           "team": "Alquat Motorsport",
-          "points": 149
+          "points": 159.5
         },
         {
           "pos": 9,
+          "driver": "Maximiliano Bestani",
+          "team": "JPM Racing",
+          "points": 153
+        },
+        {
+          "pos": 10,
+          "driver": "Andres Calderon",
+          "team": "GR Competicion",
+          "points": 150.5
+        },
+        {
+          "pos": 11,
           "driver": "Pedro Grippo",
           "team": "GR Competicion",
           "points": 146
         },
         {
-          "pos": 10,
-          "driver": "Renzo Blotta",
-          "team": "Ale Bucci Racing",
-          "points": 144
-        },
-        {
-          "pos": 11,
-          "driver": "Andres Calderon",
-          "team": "GR Competicion",
-          "points": 143
-        },
-        {
           "pos": 12,
-          "driver": "Juan Eduardo Kreitz",
-          "team": "Antolin Competicion",
-          "points": 128
+          "driver": "Juan Martin Eluchans",
+          "team": "Alquat Motorsport",
+          "points": 134.5
         },
         {
           "pos": 13,
-          "driver": "Juan Martin Eluchans",
-          "team": "Alquat Motorsport",
-          "points": 127
+          "driver": "Juan Eduardo Kreitz",
+          "team": "Antolin Competicion",
+          "points": 133
         },
         {
           "pos": 14,
-          "driver": "Braian Reinoso",
+          "driver": "Gaston Iansa",
           "team": "JPM Racing",
-          "points": 117
+          "points": 132
         },
         {
           "pos": 15,
+          "driver": "Braian Reinoso",
+          "team": "JPM Racing",
+          "points": 123
+        },
+        {
+          "pos": 16,
+          "driver": "Santiago Robledo",
+          "team": "Robledo Competicion",
+          "points": 122
+        },
+        {
+          "pos": 17,
           "driver": "Lucas Petracchini",
           "team": "JPM Racing",
           "points": 114
         },
         {
-          "pos": 16,
+          "pos": 18,
+          "driver": "Thiago Ferrari",
+          "team": "Ale Bucci Racing",
+          "points": 111
+        },
+        {
+          "pos": 19,
           "driver": "Thomas Marchesin",
           "team": "Lizarraga Competición",
           "points": 109
         },
         {
-          "pos": 17,
-          "driver": "Santiago Robledo",
-          "team": "Robledo Competicion",
-          "points": 101
-        },
-        {
-          "pos": 18,
-          "driver": "Thiago Ferrari",
-          "team": "Ale Bucci Racing",
-          "points": 90
-        },
-        {
-          "pos": 19,
+          "pos": 20,
           "driver": "Nicolas Posco",
           "team": "Ale Bucci Racing",
           "points": 88
         },
         {
-          "pos": 20,
-          "driver": "Gaston Iansa",
-          "team": "JPM Racing",
+          "pos": 21,
+          "driver": "Pablo Collazo",
+          "team": "Ale Bucci Racing",
           "points": 87
         },
         {
-          "pos": 21,
+          "pos": 22,
+          "driver": "Horacio Evolo",
+          "team": "Evolo Motorsport",
+          "points": 87.5
+        },
+        {
+          "pos": 23,
           "driver": "Martin Blasig",
           "team": "GR Competicion",
           "points": 66
         },
         {
-          "pos": 22,
+          "pos": 24,
           "driver": "Franco Bodrato Mionetto",
           "team": "BM Motorsport",
           "points": 65
         },
         {
-          "pos": 23,
-          "driver": "Pablo Collazo",
-          "team": "Ale Bucci Racing",
-          "points": 63
-        },
-        {
-          "pos": 24,
+          "pos": 25,
           "driver": "Marcelo Guevara",
           "team": "GR Competicion",
           "points": 60
         },
         {
-          "pos": 25,
+          "pos": 26,
           "driver": "Juan Pablo Pastori",
           "team": "GR Competicion",
           "points": 56
         },
         {
-          "pos": 26,
+          "pos": 27,
           "driver": "Diego Casais",
           "team": "Scuderia Philagro JT",
           "points": 54
         },
         {
-          "pos": 27,
-          "driver": "Horacio Evolo",
-          "team": "Evolo Motorsport",
-          "points": 50
+          "pos": 28,
+          "driver": "Bautista Roqueta",
+          "team": "Salvita Racing",
+          "points": 47.5
         },
         {
-          "pos": 28,
+          "pos": 29,
           "driver": "Bruno Pace",
           "team": "Tunka Competicion",
           "points": 44
         },
         {
-          "pos": 29,
+          "pos": 30,
           "driver": "Franco Romano",
           "team": "Alquat Motorsport",
           "points": 42
         },
         {
-          "pos": 30,
-          "driver": "Bautista Roqueta",
-          "team": "Salvita Racing",
+          "pos": 31,
+          "driver": "Martin Mura",
+          "team": "GR Competicion",
           "points": 40
         },
         {
-          "pos": 31,
+          "pos": 32,
           "driver": "Sergio Fernandez",
           "team": "JF Racing",
-          "points": 37
-        },
-        {
-          "pos": 32,
-          "driver": "Martin Mura",
-          "team": "GR Competicion",
           "points": 37
         },
         {
@@ -244619,60 +244623,72 @@
         },
         {
           "pos": 37,
+          "driver": "Fernando Gómez Fredes",
+          "team": "GR Competicion",
+          "points": 16.5
+        },
+        {
+          "pos": 38,
           "driver": "Agustin Bonomo",
           "team": "Bonomo Motorsport",
           "points": 15
         },
         {
-          "pos": 38,
+          "pos": 39,
           "driver": "Ignacio Grippo",
           "team": "GR Competicion",
           "points": 13
         },
         {
-          "pos": 39,
+          "pos": 40,
           "driver": "Federico Luques",
           "team": "GR Competicion",
           "points": 13
         },
         {
-          "pos": 40,
+          "pos": 41,
           "driver": "Nahuel Della Santina",
           "team": "Giacone Competicion",
           "points": 10
         },
         {
-          "pos": 41,
+          "pos": 42,
+          "driver": "Valentin Jara",
+          "team": "Mauro Martínez Competición",
+          "points": 10.5
+        },
+        {
+          "pos": 43,
           "driver": "Maximo Donzino",
           "team": "Monti Motorsport",
           "points": 9
         },
         {
-          "pos": 42,
+          "pos": 44,
           "driver": "Gaston Martinez Minetti",
           "team": "GM Racing Team",
-          "points": 7
+          "points": 8.5
         },
         {
-          "pos": 43,
+          "pos": 45,
           "driver": "Jose Luis Arrate",
           "team": "Jorge Piedra Competicion",
           "points": 6
         },
         {
-          "pos": 44,
+          "pos": 46,
           "driver": "Diego Farina",
           "team": "Guindani Racing",
           "points": 6
         },
         {
-          "pos": 45,
+          "pos": 47,
           "driver": "Damian Kirstein",
           "team": "GPA Racing",
           "points": 3
         },
         {
-          "pos": 46,
+          "pos": 48,
           "driver": "Cristian Vaira",
           "team": "Giacone Competicion",
           "points": 3
@@ -246168,6 +246184,23 @@
         }
       }
     },
+    "nuevoCarShow": {
+      "events": 10,
+      "pdfs": 0,
+      "calendarioEstatico": false,
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "errors": []
+    },
     "rallyArgentino": {
       "events": 9,
       "filledResults": 7,
@@ -246226,7 +246259,7 @@
     },
     "timing": {
       "documents": 972,
-      "pagesFetched": 105,
+      "pagesFetched": 86,
       "eventsWithResults": 70,
       "retagged": {
         "1003": {
@@ -246301,7 +246334,7 @@
     },
     "openf1": {
       "sessions": 131,
-      "requests": 16,
+      "requests": 10,
       "sessionsWithResults": 59
     },
     "f1Official": {
@@ -246313,7 +246346,7 @@
     },
     "f1Youtube": {
       "scanned": 15,
-      "sessions": 29,
+      "sessions": 30,
       "channel": "https://www.youtube.com/@Formula1"
     },
     "fiaF2": {
@@ -246685,17 +246718,15 @@
       "skipped": "sin YOUTUBE_API_KEY"
     },
     "speedhiveTn": {
-      "filledResults": 2,
+      "filledResults": 0,
       "realTimes": 13,
       "addedSessions": 0,
       "errors": []
     }
   },
   "failures": [
-    "F1: No se pudo descargar https://api.jolpi.ca/ergast/f1/2026/7/driverstandings.json?limit=40: HTTP 429 (text/html; charset=UTF-8)",
+    "F1: No se pudo descargar https://api.jolpi.ca/ergast/f1/2026/15/driverstandings.json?limit=40: HTTP 429 (sin content-type)",
     "F2: Sección no encontrada: Race calendar",
-    "Nuevo Car Show: Unexpected token '<', \"<html><hea\"... is not valid JSON",
-    "OpenF1: No se pudo descargar https://api.openf1.org/v1/sessions?year=2026: HTTP 401 (application/octet-stream, application/json) (se conservan los resultados anteriores)",
     "F1 oficial: GP de Las Vegas · Práctica 1: la tabla oficial tiene filas pero ninguna coincide con el formato esperado",
     "Se conservaron resultados de 6 sesiones que las fuentes dejaron de traer"
   ]
