@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T06:25:04.266Z",
+  "generatedAt": "2026-12-03T10:55:19.417Z",
   "events": [
     {
       "id": "tcm-2026-1",
@@ -236931,7 +236931,7 @@
             {
               "pos": 5,
               "number": "22",
-              "driver": "Perez Sebastián",
+              "driver": "Sebastian Perez",
               "team": "Chevrolet Onix",
               "gap": "+0.368"
             },
@@ -237057,7 +237057,7 @@
             {
               "pos": 23,
               "number": "75",
-              "driver": "Grippo Pablo",
+              "driver": "Pablo Grippo",
               "team": "Toyota Yaris",
               "gap": "+2.520"
             },
@@ -237430,7 +237430,7 @@
             {
               "pos": 15,
               "number": "22",
-              "driver": "Perez Sebastián",
+              "driver": "Sebastian Perez",
               "team": "Chevrolet Onix",
               "gap": "+0.965"
             },
@@ -237486,7 +237486,7 @@
             {
               "pos": 23,
               "number": "75",
-              "driver": "Grippo Pablo",
+              "driver": "Pablo Grippo",
               "team": "Toyota Yaris",
               "gap": "+1.962"
             },
@@ -237852,7 +237852,7 @@
             {
               "pos": 15,
               "number": "22",
-              "driver": "Perez Sebastián",
+              "driver": "Sebastian Perez",
               "team": "Chevrolet Onix",
               "gap": "+0.982"
             },
@@ -237922,7 +237922,7 @@
             {
               "pos": 25,
               "number": "75",
-              "driver": "Grippo Pablo",
+              "driver": "Pablo Grippo",
               "team": "Toyota Yaris",
               "gap": "+2.939"
             },
@@ -238289,7 +238289,7 @@
             {
               "pos": 16,
               "number": "22",
-              "driver": "Perez Sebastián",
+              "driver": "Sebastian Perez",
               "team": "Chevrolet Onix",
               "gap": "+1.375"
             },
@@ -238324,7 +238324,7 @@
             {
               "pos": 21,
               "number": "75",
-              "driver": "Grippo Pablo",
+              "driver": "Pablo Grippo",
               "team": "Toyota Yaris",
               "gap": "+2.227"
             },
@@ -238475,7 +238475,7 @@
             {
               "pos": 11,
               "number": "22",
-              "driver": "Perez Sebastián",
+              "driver": "Sebastian Perez",
               "team": "Chevrolet Onix",
               "gap": "+15.095"
             },
@@ -238588,7 +238588,7 @@
             {
               "pos": 10,
               "number": "75",
-              "driver": "Grippo Pablo",
+              "driver": "Pablo Grippo",
               "team": "Toyota Yaris",
               "gap": "+19.342"
             },
@@ -238934,7 +238934,7 @@
             {
               "pos": 10,
               "number": "22",
-              "driver": "Perez Sebastián",
+              "driver": "Sebastian Perez",
               "team": "Chevrolet Onix",
               "gap": "+8.985"
             },
@@ -238969,7 +238969,7 @@
             {
               "pos": 15,
               "number": "75",
-              "driver": "Grippo Pablo",
+              "driver": "Pablo Grippo",
               "team": "Toyota Yaris",
               "gap": "+16.087"
             },
@@ -240536,15 +240536,15 @@
       },
       {
         "pos": 17,
-        "driver": "Joel Gassmann",
-        "team": "Scuderia Philagro JT",
-        "points": 128
-      },
-      {
-        "pos": 18,
         "driver": "Fabian Yannantuoni",
         "team": "Paladini Racing",
         "points": 128.5
+      },
+      {
+        "pos": 18,
+        "driver": "Joel Gassmann",
+        "team": "Scuderia Philagro JT",
+        "points": 128
       },
       {
         "pos": 19,
@@ -244784,15 +244784,15 @@
         },
         {
           "pos": 21,
-          "driver": "Pablo Collazo",
-          "team": "Ale Bucci Racing",
-          "points": 87
-        },
-        {
-          "pos": 22,
           "driver": "Horacio Evolo",
           "team": "Evolo Motorsport",
           "points": 87.5
+        },
+        {
+          "pos": 22,
+          "driver": "Pablo Collazo",
+          "team": "Ale Bucci Racing",
+          "points": 87
         },
         {
           "pos": 23,
@@ -244880,21 +244880,21 @@
         },
         {
           "pos": 37,
+          "driver": "Sebastian Perez",
+          "team": "Diego Perez Competicion",
+          "points": 16.5
+        },
+        {
+          "pos": 38,
           "driver": "Fernando Gómez Fredes",
           "team": "GR Competicion",
           "points": 16.5
         },
         {
-          "pos": 38,
+          "pos": 39,
           "driver": "Agustin Bonomo",
           "team": "Bonomo Motorsport",
           "points": 15
-        },
-        {
-          "pos": 39,
-          "driver": "Ignacio Grippo",
-          "team": "GR Competicion",
-          "points": 13
         },
         {
           "pos": 40,
@@ -244904,9 +244904,9 @@
         },
         {
           "pos": 41,
-          "driver": "Nahuel Della Santina",
-          "team": "Giacone Competicion",
-          "points": 10
+          "driver": "Ignacio Grippo",
+          "team": "GR Competicion",
+          "points": 13
         },
         {
           "pos": 42,
@@ -244918,36 +244918,48 @@
           "pos": 43,
           "driver": "Maximo Donzino",
           "team": "Monti Motorsport",
-          "points": 9
+          "points": 10.5
         },
         {
           "pos": 44,
+          "driver": "Nahuel Della Santina",
+          "team": "Giacone Competicion",
+          "points": 10
+        },
+        {
+          "pos": 45,
+          "driver": "Pablo Grippo",
+          "team": "GR Competicion",
+          "points": 9
+        },
+        {
+          "pos": 46,
           "driver": "Gaston Martinez Minetti",
           "team": "GM Racing Team",
           "points": 8.5
         },
         {
-          "pos": 45,
-          "driver": "Jose Luis Arrate",
-          "team": "Jorge Piedra Competicion",
-          "points": 6
-        },
-        {
-          "pos": 46,
+          "pos": 47,
           "driver": "Diego Farina",
           "team": "Guindani Racing",
           "points": 6
         },
         {
-          "pos": 47,
-          "driver": "Damian Kirstein",
-          "team": "GPA Racing",
+          "pos": 48,
+          "driver": "Jose Luis Arrate",
+          "team": "Jorge Piedra Competicion",
+          "points": 6
+        },
+        {
+          "pos": 49,
+          "driver": "Cristian Vaira",
+          "team": "Giacone Competicion",
           "points": 3
         },
         {
-          "pos": 48,
-          "driver": "Cristian Vaira",
-          "team": "Giacone Competicion",
+          "pos": 50,
+          "driver": "Damian Kirstein",
+          "team": "GPA Racing",
           "points": 3
         }
       ]
@@ -246982,7 +246994,7 @@
     }
   },
   "failures": [
-    "F1: No se pudo descargar https://api.jolpi.ca/ergast/f1/2026/14/driverstandings.json?limit=40: HTTP 429 (sin content-type)",
+    "F1: No se pudo descargar https://api.jolpi.ca/ergast/f1/2026/8/driverstandings.json?limit=40: HTTP 429 (sin content-type)",
     "F2: Sección no encontrada: Race calendar",
     "F1 oficial: GP de Las Vegas · Práctica 1: la tabla oficial tiene filas pero ninguna coincide con el formato esperado",
     "Se conservaron resultados de 6 sesiones que las fuentes dejaron de traer"
