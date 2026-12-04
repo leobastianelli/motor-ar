@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T10:46:15.208Z",
+  "generatedAt": "2026-12-04T14:17:02.241Z",
   "events": [
     {
       "id": "tcm-2026-1",
@@ -239302,7 +239302,195 @@
           "name": "Práctica 1",
           "start": "2026-12-04T09:30:00Z",
           "timeKnown": true,
-          "durationMin": 60
+          "durationMin": 60,
+          "results": [
+            {
+              "pos": 1,
+              "number": "3",
+              "driver": "Max Verstappen",
+              "code": "VER",
+              "team": "Red Bull Racing",
+              "gap": "1:26.381"
+            },
+            {
+              "pos": 2,
+              "number": "16",
+              "driver": "Charles Leclerc",
+              "code": "LEC",
+              "team": "Ferrari",
+              "gap": "+0.254"
+            },
+            {
+              "pos": 3,
+              "number": "44",
+              "driver": "Lewis Hamilton",
+              "code": "HAM",
+              "team": "Ferrari",
+              "gap": "+0.292"
+            },
+            {
+              "pos": 4,
+              "number": "81",
+              "driver": "Oscar Piastri",
+              "code": "PIA",
+              "team": "McLaren",
+              "gap": "+0.326"
+            },
+            {
+              "pos": 5,
+              "number": "36",
+              "driver": "Ayumu Iwasa",
+              "code": "IWA",
+              "team": "Red Bull Racing",
+              "gap": "+0.342"
+            },
+            {
+              "pos": 6,
+              "number": "12",
+              "driver": "Andrea Kimi Antonelli",
+              "code": "ANT",
+              "team": "Mercedes",
+              "gap": "+0.346"
+            },
+            {
+              "pos": 7,
+              "number": "72",
+              "driver": "Frederik Vesti",
+              "code": "VES",
+              "team": "Mercedes",
+              "gap": "+0.642"
+            },
+            {
+              "pos": 8,
+              "number": "1",
+              "driver": "Lando Norris",
+              "code": "NOR",
+              "team": "McLaren",
+              "gap": "+0.676"
+            },
+            {
+              "pos": 9,
+              "number": "87",
+              "driver": "Oliver Bearman",
+              "code": "BEA",
+              "team": "Haas F1 Team",
+              "gap": "+0.859"
+            },
+            {
+              "pos": 10,
+              "number": "10",
+              "driver": "Pierre Gasly",
+              "code": "GAS",
+              "team": "Alpine",
+              "gap": "+0.902"
+            },
+            {
+              "pos": 11,
+              "number": "55",
+              "driver": "Carlos Sainz",
+              "code": "SAI",
+              "team": "Williams",
+              "gap": "+0.975"
+            },
+            {
+              "pos": 12,
+              "number": "41",
+              "driver": "Arvid Lindblad",
+              "code": "LIN",
+              "team": "Racing Bulls",
+              "gap": "+0.999"
+            },
+            {
+              "pos": 13,
+              "number": "5",
+              "driver": "Gabriel Bortoleto",
+              "code": "BOR",
+              "team": "Audi",
+              "gap": "+1.118"
+            },
+            {
+              "pos": 14,
+              "number": "27",
+              "driver": "Nico Hülkenberg",
+              "code": "HUL",
+              "team": "Audi",
+              "gap": "+1.155"
+            },
+            {
+              "pos": 15,
+              "number": "43",
+              "driver": "Franco Colapinto",
+              "code": "COL",
+              "team": "Alpine",
+              "gap": "+1.202"
+            },
+            {
+              "pos": 16,
+              "number": "30",
+              "driver": "Liam Lawson",
+              "code": "LAW",
+              "team": "Racing Bulls",
+              "gap": "+1.370"
+            },
+            {
+              "pos": 17,
+              "number": "23",
+              "driver": "Alexander Albon",
+              "code": "ALB",
+              "team": "Williams",
+              "gap": "+1.711"
+            },
+            {
+              "pos": 18,
+              "number": "51",
+              "driver": "Rafael Camara",
+              "code": "CAM",
+              "team": "Haas F1 Team",
+              "gap": "+1.728"
+            },
+            {
+              "pos": 19,
+              "number": "11",
+              "driver": "Sergio Pérez",
+              "code": "PER",
+              "team": "Cadillac",
+              "gap": "+2.360"
+            },
+            {
+              "pos": 20,
+              "number": "35",
+              "driver": "Stoffel Vandoorne",
+              "code": "VAN",
+              "team": "Aston Martin",
+              "gap": "+2.383"
+            },
+            {
+              "pos": 21,
+              "number": "34",
+              "driver": "Jak Crawford",
+              "code": "CRA",
+              "team": "Aston Martin",
+              "gap": "+2.861"
+            },
+            {
+              "pos": 22,
+              "number": "77",
+              "driver": "Valtteri Bottas",
+              "code": "BOT",
+              "team": "Cadillac",
+              "gap": "+5.021"
+            }
+          ],
+          "resultsSource": {
+            "name": "Fórmula 1 (oficial)",
+            "url": "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/practice/1"
+          },
+          "videos": [
+            {
+              "id": "1l_DHESJufo",
+              "kind": "highlights"
+            }
+          ]
         },
         {
           "id": "f1-2026-23-secondpractice",
@@ -245188,7 +245376,7 @@
           "winnerUrl": "https://campeones.com.ar/yankelevich-festejo-su-primer-triunfo-en-tc2000-en-el-1-2-3-de-toyota-gazoo-racing/"
         }
       ],
-      "campeonesFeed": true,
+      "campeonesFeed": false,
       "standingsAsOfRound": 1,
       "standingsHidden": true
     },
@@ -246611,12 +246799,12 @@
       "sessionsWithResults": 0,
       "errors": [
         "GP de Las Vegas · Práctica 1: la tabla oficial tiene filas pero ninguna coincide con el formato esperado",
-        "GP de Abu Dabi · Práctica 1: la tabla oficial tiene filas pero ninguna coincide con el formato esperado"
+        "GP de Abu Dabi · Práctica 2: la tabla oficial tiene filas pero ninguna coincide con el formato esperado"
       ]
     },
     "f1Youtube": {
       "scanned": 15,
-      "sessions": 30,
+      "sessions": 31,
       "channel": "https://www.youtube.com/@Formula1"
     },
     "fiaF2": {
@@ -246995,10 +247183,10 @@
     }
   },
   "failures": [
-    "F1: No se pudo descargar https://api.jolpi.ca/ergast/f1/2026/14/driverstandings.json?limit=40: HTTP 429 (sin content-type)",
+    "F1: No se pudo descargar https://api.jolpi.ca/ergast/f1/2026/20/driverstandings.json?limit=40: HTTP 429 (sin content-type)",
     "F2: Sección no encontrada: Race calendar",
     "OpenF1: No se pudo descargar https://api.openf1.org/v1/sessions?year=2026: HTTP 401 (application/octet-stream, application/json) (se conservan los resultados anteriores)",
-    "F1 oficial: GP de Las Vegas · Práctica 1: la tabla oficial tiene filas pero ninguna coincide con el formato esperado; GP de Abu Dabi · Práctica 1: la tabla oficial tiene filas pero ninguna coincide con el formato esperado",
+    "F1 oficial: GP de Las Vegas · Práctica 1: la tabla oficial tiene filas pero ninguna coincide con el formato esperado; GP de Abu Dabi · Práctica 2: la tabla oficial tiene filas pero ninguna coincide con el formato esperado",
     "Se conservaron resultados de 6 sesiones que las fuentes dejaron de traer"
   ]
 }
