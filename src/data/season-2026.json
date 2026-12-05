@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T13:16:43.621Z",
+  "generatedAt": "2026-12-05T14:25:58.563Z",
   "events": [
     {
       "id": "tcm-2026-1",
@@ -239876,7 +239876,13 @@
           "resultsSource": {
             "name": "OpenF1",
             "url": "https://api.openf1.org/v1/session_result?session_key=11431"
-          }
+          },
+          "videos": [
+            {
+              "id": "VZ2URRpmYt8",
+              "kind": "highlights"
+            }
+          ]
         },
         {
           "id": "f1-2026-23-qualifying",
@@ -247224,8 +247230,8 @@
       "eventsWithTimes": 50
     },
     "timing": {
-      "documents": 974,
-      "pagesFetched": 88,
+      "documents": 976,
+      "pagesFetched": 90,
       "eventsWithResults": 71,
       "retagged": {
         "1003": {
@@ -247295,6 +247301,14 @@
         "1093": {
           "from": "tc-pick-up",
           "to": "tc-pista-pick-up"
+        },
+        "1180": {
+          "from": "tc",
+          "to": "tc-pista"
+        },
+        "1181": {
+          "from": "tc",
+          "to": "tc-pista"
         }
       }
     },
@@ -247312,7 +247326,7 @@
     },
     "f1Youtube": {
       "scanned": 15,
-      "sessions": 32,
+      "sessions": 33,
       "channel": "https://www.youtube.com/@Formula1"
     },
     "fiaF2": {
@@ -247691,8 +247705,9 @@
     }
   },
   "failures": [
-    "F1: No se pudo descargar https://api.jolpi.ca/ergast/f1/2026/19/driverstandings.json?limit=40: HTTP 429 (sin content-type)",
+    "F1: No se pudo descargar https://api.jolpi.ca/ergast/f1/2026/7/driverstandings.json?limit=40: HTTP 429 (sin content-type)",
     "F2: Sección no encontrada: Race calendar",
+    "OpenF1: No se pudo descargar https://api.openf1.org/v1/sessions?year=2026: HTTP 401 (application/octet-stream, application/json) (se conservan los resultados anteriores)",
     "F1 oficial: GP de Las Vegas · Práctica 1: la tabla oficial tiene filas pero ninguna coincide con el formato esperado",
     "Se conservaron resultados de 6 sesiones que las fuentes dejaron de traer"
   ]
