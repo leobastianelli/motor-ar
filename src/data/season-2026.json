@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T17:57:11.775Z",
+  "generatedAt": "2026-12-05T18:47:44.163Z",
   "events": [
     {
       "id": "tcm-2026-1",
@@ -248043,8 +248043,8 @@
       "sessionsWithResults": 62
     },
     "f1Official": {
-      "requests": 2,
-      "sessionsWithResults": 1,
+      "requests": 1,
+      "sessionsWithResults": 0,
       "errors": [
         "GP de Las Vegas · Práctica 1: la tabla oficial tiene filas pero ninguna coincide con el formato esperado"
       ]
@@ -248430,6 +248430,7 @@
     }
   },
   "failures": [
+    "F1: No se pudo descargar https://api.jolpi.ca/ergast/f1/2026/17/driverstandings.json?limit=40: HTTP 429 (sin content-type)",
     "F2: Sección no encontrada: Race calendar",
     "F1 oficial: GP de Las Vegas · Práctica 1: la tabla oficial tiene filas pero ninguna coincide con el formato esperado",
     "Se conservaron resultados de 6 sesiones que las fuentes dejaron de traer"
