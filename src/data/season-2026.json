@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T14:50:47.483Z",
+  "generatedAt": "2026-12-05T15:37:41.118Z",
   "events": [
     {
       "id": "tcm-2026-1",
@@ -239890,7 +239890,189 @@
           "name": "Clasificación",
           "start": "2026-12-05T14:00:00Z",
           "timeKnown": true,
-          "durationMin": 60
+          "durationMin": 60,
+          "results": [
+            {
+              "pos": 1,
+              "number": "6",
+              "driver": "Isack Hadjar",
+              "code": "HAD",
+              "team": "Red Bull Racing",
+              "gap": "1:23.956"
+            },
+            {
+              "pos": 2,
+              "number": "12",
+              "driver": "Andrea Kimi Antonelli",
+              "code": "ANT",
+              "team": "Mercedes",
+              "gap": "1:24.073"
+            },
+            {
+              "pos": 3,
+              "number": "63",
+              "driver": "George Russell",
+              "code": "RUS",
+              "team": "Mercedes",
+              "gap": "1:24.160"
+            },
+            {
+              "pos": 4,
+              "number": "3",
+              "driver": "Max Verstappen",
+              "code": "VER",
+              "team": "Red Bull Racing",
+              "gap": "1:24.164"
+            },
+            {
+              "pos": 5,
+              "number": "81",
+              "driver": "Oscar Piastri",
+              "code": "PIA",
+              "team": "McLaren",
+              "gap": "1:24.222"
+            },
+            {
+              "pos": 6,
+              "number": "44",
+              "driver": "Lewis Hamilton",
+              "code": "HAM",
+              "team": "Ferrari",
+              "gap": "1:24.225"
+            },
+            {
+              "pos": 7,
+              "number": "1",
+              "driver": "Lando Norris",
+              "code": "NOR",
+              "team": "McLaren",
+              "gap": "1:24.309"
+            },
+            {
+              "pos": 8,
+              "number": "16",
+              "driver": "Charles Leclerc",
+              "code": "LEC",
+              "team": "Ferrari",
+              "gap": "1:24.390"
+            },
+            {
+              "pos": 9,
+              "number": "41",
+              "driver": "Arvid Lindblad",
+              "code": "LIN",
+              "team": "Racing Bulls",
+              "gap": "1:24.966"
+            },
+            {
+              "pos": 10,
+              "number": "30",
+              "driver": "Liam Lawson",
+              "code": "LAW",
+              "team": "Racing Bulls",
+              "gap": "1:25.219"
+            },
+            {
+              "pos": 11,
+              "number": "10",
+              "driver": "Pierre Gasly",
+              "code": "GAS",
+              "team": "Alpine",
+              "gap": "1:25.169"
+            },
+            {
+              "pos": 12,
+              "number": "27",
+              "driver": "Nico Hülkenberg",
+              "code": "HUL",
+              "team": "Audi",
+              "gap": "1:25.210"
+            },
+            {
+              "pos": 13,
+              "number": "43",
+              "driver": "Franco Colapinto",
+              "code": "COL",
+              "team": "Alpine",
+              "gap": "1:25.320"
+            },
+            {
+              "pos": 14,
+              "number": "87",
+              "driver": "Oliver Bearman",
+              "code": "BEA",
+              "team": "Haas F1 Team",
+              "gap": "1:25.548"
+            },
+            {
+              "pos": 15,
+              "number": "55",
+              "driver": "Carlos Sainz",
+              "code": "SAI",
+              "team": "Williams",
+              "gap": "1:25.801"
+            },
+            {
+              "pos": 16,
+              "number": "5",
+              "driver": "Gabriel Bortoleto",
+              "code": "BOR",
+              "team": "Audi",
+              "gap": "DNF"
+            },
+            {
+              "pos": 17,
+              "number": "23",
+              "driver": "Alexander Albon",
+              "code": "ALB",
+              "team": "Williams",
+              "gap": "1:26.102"
+            },
+            {
+              "pos": 18,
+              "number": "51",
+              "driver": "Rafael Camara",
+              "code": "CAM",
+              "team": "Haas F1 Team",
+              "gap": "1:26.458"
+            },
+            {
+              "pos": 19,
+              "number": "14",
+              "driver": "Fernando Alonso",
+              "code": "ALO",
+              "team": "Aston Martin",
+              "gap": "1:26.513"
+            },
+            {
+              "pos": 20,
+              "number": "18",
+              "driver": "Lance Stroll",
+              "code": "STR",
+              "team": "Aston Martin",
+              "gap": "1:26.810"
+            },
+            {
+              "pos": 21,
+              "number": "77",
+              "driver": "Valtteri Bottas",
+              "code": "BOT",
+              "team": "Cadillac",
+              "gap": "1:26.851"
+            },
+            {
+              "pos": 22,
+              "number": "11",
+              "driver": "Sergio Pérez",
+              "code": "PER",
+              "team": "Cadillac",
+              "gap": "1:26.994"
+            }
+          ],
+          "resultsSource": {
+            "name": "Fórmula 1 (oficial)",
+            "url": "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/qualifying"
+          }
         },
         {
           "id": "f1-2026-23-race",
@@ -247330,7 +247512,7 @@
       "channel": "https://www.youtube.com/@Formula1"
     },
     "fiaF2": {
-      "requests": 3,
+      "requests": 5,
       "officialRequests": 0,
       "eventsWithResults": 13
     },
@@ -247705,9 +247887,8 @@
     }
   },
   "failures": [
-    "F1: No se pudo descargar https://api.jolpi.ca/ergast/f1/2026/14/driverstandings.json?limit=40: HTTP 429 (sin content-type)",
+    "F1: No se pudo descargar https://api.jolpi.ca/ergast/f1/2026/8/driverstandings.json?limit=40: HTTP 429 (sin content-type)",
     "F2: Sección no encontrada: Race calendar",
-    "OpenF1: No se pudo descargar https://api.openf1.org/v1/sessions?year=2026: HTTP 401 (application/octet-stream, application/json) (se conservan los resultados anteriores)",
     "F1 oficial: GP de Las Vegas · Práctica 1: la tabla oficial tiene filas pero ninguna coincide con el formato esperado",
     "Se conservaron resultados de 6 sesiones que las fuentes dejaron de traer"
   ]
