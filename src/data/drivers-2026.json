@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T16:26:57.527Z",
+  "generatedAt": "2026-12-05T17:17:59.032Z",
   "drivers": [
     {
       "key": "adrian canavesio",
@@ -7828,7 +7828,7 @@
         "tc": "53"
       },
       "teams": {
-        "tc": "Chevrolet"
+        "tc": "Toyota"
       },
       "firstSeen": "2026-02-14",
       "lastSeen": "2026-12-05"
@@ -11240,7 +11240,7 @@
         "tc": "87"
       },
       "teams": {
-        "tc": "Torino"
+        "tc": "Chevrolet"
       },
       "firstSeen": "2026-03-07",
       "lastSeen": "2026-12-05"
