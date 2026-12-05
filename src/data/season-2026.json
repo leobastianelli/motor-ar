@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T15:37:41.118Z",
+  "generatedAt": "2026-12-05T16:26:56.948Z",
   "events": [
     {
       "id": "tcm-2026-1",
@@ -240072,7 +240072,13 @@
           "resultsSource": {
             "name": "Fórmula 1 (oficial)",
             "url": "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/qualifying"
-          }
+          },
+          "videos": [
+            {
+              "id": "slwwnfLeQyM",
+              "kind": "highlights"
+            }
+          ]
         },
         {
           "id": "f1-2026-23-race",
@@ -240105,16 +240111,11 @@
           "start": "2026-12-05T08:55:00-03:00",
           "timeKnown": true,
           "durationMin": 64,
-          "timeStatus": "confirmed",
+          "timeStatus": "tentative",
           "timeSources": [
             {
               "name": "SoloTC",
               "url": "https://www.solotc.com.ar/tc-en-la-plata-horarios-de-tv-y-cronograma-para-la-definicion/",
-              "start": "08:55"
-            },
-            {
-              "name": "ACTC (cronograma oficial)",
-              "url": "https://actc.org.ar/tc/noticias/horarios-para-la-definicion",
               "start": "08:55"
             }
           ],
@@ -240265,16 +240266,11 @@
           "start": "2026-12-05T13:05:00-03:00",
           "timeKnown": true,
           "durationMin": 65,
-          "timeStatus": "confirmed",
+          "timeStatus": "tentative",
           "timeSources": [
             {
               "name": "SoloTC",
               "url": "https://www.solotc.com.ar/tc-en-la-plata-horarios-de-tv-y-cronograma-para-la-definicion/",
-              "start": "13:05"
-            },
-            {
-              "name": "ACTC (cronograma oficial)",
-              "url": "https://actc.org.ar/tc/noticias/horarios-para-la-definicion",
               "start": "13:05"
             }
           ]
@@ -240286,16 +240282,11 @@
           "start": "2026-12-05T15:38:00-03:00",
           "timeKnown": true,
           "durationMin": 30,
-          "timeStatus": "confirmed",
+          "timeStatus": "tentative",
           "timeSources": [
             {
               "name": "SoloTC",
               "url": "https://www.solotc.com.ar/tc-en-la-plata-horarios-de-tv-y-cronograma-para-la-definicion/",
-              "start": "15:38"
-            },
-            {
-              "name": "ACTC (cronograma oficial)",
-              "url": "https://actc.org.ar/tc/noticias/horarios-para-la-definicion",
               "start": "15:38"
             }
           ]
@@ -240307,16 +240298,11 @@
           "start": "2026-12-06T09:10:00-03:00",
           "timeKnown": true,
           "durationMin": 10,
-          "timeStatus": "confirmed",
+          "timeStatus": "tentative",
           "timeSources": [
             {
               "name": "SoloTC",
               "url": "https://www.solotc.com.ar/tc-en-la-plata-horarios-de-tv-y-cronograma-para-la-definicion/",
-              "start": "09:10"
-            },
-            {
-              "name": "ACTC (cronograma oficial)",
-              "url": "https://actc.org.ar/tc/noticias/horarios-para-la-definicion",
               "start": "09:10"
             }
           ]
@@ -240328,16 +240314,11 @@
           "start": "2026-12-06T09:35:00-03:00",
           "timeKnown": true,
           "durationMin": 10,
-          "timeStatus": "confirmed",
+          "timeStatus": "tentative",
           "timeSources": [
             {
               "name": "SoloTC",
               "url": "https://www.solotc.com.ar/tc-en-la-plata-horarios-de-tv-y-cronograma-para-la-definicion/",
-              "start": "09:35"
-            },
-            {
-              "name": "ACTC (cronograma oficial)",
-              "url": "https://actc.org.ar/tc/noticias/horarios-para-la-definicion",
               "start": "09:35"
             }
           ]
@@ -240349,16 +240330,11 @@
           "start": "2026-12-06T12:40:00-03:00",
           "timeKnown": true,
           "durationMin": 40,
-          "timeStatus": "confirmed",
+          "timeStatus": "tentative",
           "timeSources": [
             {
               "name": "SoloTC",
               "url": "https://www.solotc.com.ar/tc-en-la-plata-horarios-de-tv-y-cronograma-para-la-definicion/",
-              "start": "12:40"
-            },
-            {
-              "name": "ACTC (cronograma oficial)",
-              "url": "https://actc.org.ar/tc/noticias/horarios-para-la-definicion",
               "start": "12:40"
             }
           ]
@@ -240386,16 +240362,11 @@
           "start": "2026-12-05T10:03:00-03:00",
           "timeKnown": true,
           "durationMin": 64,
-          "timeStatus": "confirmed",
+          "timeStatus": "tentative",
           "timeSources": [
             {
               "name": "SoloTC",
               "url": "https://www.solotc.com.ar/tc-en-la-plata-horarios-de-tv-y-cronograma-para-la-definicion/",
-              "start": "10:03"
-            },
-            {
-              "name": "ACTC (cronograma oficial)",
-              "url": "https://actc.org.ar/tc/noticias/horarios-para-la-definicion",
               "start": "10:03"
             }
           ]
@@ -240407,19 +240378,384 @@
           "start": "2026-12-05T12:05:00-03:00",
           "timeKnown": true,
           "durationMin": 45,
-          "timeStatus": "confirmed",
+          "timeStatus": "tentative",
           "timeSources": [
             {
               "name": "SoloTC",
               "url": "https://www.solotc.com.ar/tc-en-la-plata-horarios-de-tv-y-cronograma-para-la-definicion/",
               "start": "12:05"
+            }
+          ],
+          "results": [
+            {
+              "pos": 1,
+              "number": "6",
+              "driver": "Juan Martín Trucco",
+              "team": "Dodge",
+              "gap": "1:23.785"
             },
             {
-              "name": "ACTC (cronograma oficial)",
-              "url": "https://actc.org.ar/tc/noticias/horarios-para-la-definicion",
-              "start": "12:05"
+              "pos": 2,
+              "number": "256",
+              "driver": "Otto Fritzler",
+              "team": "Mercedes-Benz",
+              "gap": "+0.038"
+            },
+            {
+              "pos": 3,
+              "number": "147",
+              "driver": "Marco Dianda",
+              "team": "Dodge",
+              "gap": "+0.044"
+            },
+            {
+              "pos": 4,
+              "number": "101",
+              "driver": "Jonatan Castellano",
+              "team": "Dodge",
+              "gap": "+0.051"
+            },
+            {
+              "pos": 5,
+              "number": "24",
+              "driver": "Luis José Di Palma",
+              "team": "Toyota",
+              "gap": "+0.130"
+            },
+            {
+              "pos": 6,
+              "number": "1",
+              "driver": "Agustín Canapino",
+              "team": "Chevrolet",
+              "gap": "+0.258"
+            },
+            {
+              "pos": 7,
+              "number": "3",
+              "driver": "Mauricio Lambiris",
+              "team": "Ford",
+              "gap": "+0.445"
+            },
+            {
+              "pos": 8,
+              "number": "15",
+              "driver": "Juan José Ebarlín",
+              "team": "Chevrolet",
+              "gap": "+0.480"
+            },
+            {
+              "pos": 9,
+              "number": "117",
+              "driver": "Matías Rossi",
+              "team": "Toyota",
+              "gap": "+0.497"
+            },
+            {
+              "pos": 10,
+              "number": "110",
+              "driver": "Diego Azar",
+              "team": "Mercedes-Benz",
+              "gap": "+0.506"
+            },
+            {
+              "pos": 11,
+              "number": "231",
+              "driver": "José Manuel Urcera",
+              "team": "Mercedes-Benz",
+              "gap": "+0.509"
+            },
+            {
+              "pos": 12,
+              "number": "141",
+              "driver": "Jorge Barrio",
+              "team": "Chevrolet",
+              "gap": "+0.558"
+            },
+            {
+              "pos": 13,
+              "number": "95",
+              "driver": "Marcos Landa",
+              "team": "Chevrolet",
+              "gap": "+0.605"
+            },
+            {
+              "pos": 14,
+              "number": "57",
+              "driver": "Juan Pablo Gianini",
+              "team": "Ford",
+              "gap": "+0.736"
+            },
+            {
+              "pos": 15,
+              "number": "63",
+              "driver": "Nicolás Bonelli",
+              "team": "Ford",
+              "gap": "+0.745"
+            },
+            {
+              "pos": 16,
+              "number": "83",
+              "driver": "Facundo Ardusso",
+              "team": "Ford",
+              "gap": "+0.786"
+            },
+            {
+              "pos": 17,
+              "number": "4",
+              "driver": "Germán Todino",
+              "team": "Ford",
+              "gap": "+0.799"
+            },
+            {
+              "pos": 18,
+              "number": "27",
+              "driver": "Emiliano Spataro",
+              "team": "Ford",
+              "gap": "+0.802"
+            },
+            {
+              "pos": 19,
+              "number": "119",
+              "driver": "Hernán Palazzo",
+              "team": "Toyota",
+              "gap": "+0.806"
+            },
+            {
+              "pos": 20,
+              "number": "113",
+              "driver": "Rodrigo Lugón",
+              "team": "Ford",
+              "gap": "+0.813"
+            },
+            {
+              "pos": 21,
+              "number": "157",
+              "driver": "Juan B De Benedictis",
+              "team": "Ford",
+              "gap": "+0.864"
+            },
+            {
+              "pos": 22,
+              "number": "140",
+              "driver": "Gaspar Chansard",
+              "team": "Toyota",
+              "gap": "+0.874"
+            },
+            {
+              "pos": 23,
+              "number": "7",
+              "driver": "Santiago Mangoni",
+              "team": "Chevrolet",
+              "gap": "+0.878"
+            },
+            {
+              "pos": 24,
+              "number": "32",
+              "driver": "Matías Canapino",
+              "team": "Torino",
+              "gap": "+0.905"
+            },
+            {
+              "pos": 25,
+              "number": "14",
+              "driver": "Christian Ledesma",
+              "team": "Chevrolet",
+              "gap": "+0.972"
+            },
+            {
+              "pos": 26,
+              "number": "109",
+              "driver": "Nicolás Moscardini",
+              "team": "Dodge",
+              "gap": "+1.000"
+            },
+            {
+              "pos": 27,
+              "number": "133",
+              "driver": "Valentín Aguirre",
+              "team": "Chevrolet",
+              "gap": "+1.048"
+            },
+            {
+              "pos": 28,
+              "number": "107",
+              "driver": "Tobías Martínez",
+              "team": "Chevrolet",
+              "gap": "+1.081"
+            },
+            {
+              "pos": 29,
+              "number": "79",
+              "driver": "Facundo Chapur",
+              "team": "Torino",
+              "gap": "+1.105"
+            },
+            {
+              "pos": 30,
+              "number": "123",
+              "driver": "Martín Vázquez",
+              "team": "Dodge",
+              "gap": "+1.143"
+            },
+            {
+              "pos": 31,
+              "number": "29",
+              "driver": "Elio Craparo",
+              "team": "Ford",
+              "gap": "+1.179"
+            },
+            {
+              "pos": 32,
+              "number": "68",
+              "driver": "Julián Santero",
+              "team": "BMW",
+              "gap": "+1.195"
+            },
+            {
+              "pos": 33,
+              "number": "86",
+              "driver": "Ignacio Faín",
+              "team": "Torino",
+              "gap": "+1.300"
+            },
+            {
+              "pos": 34,
+              "number": "112",
+              "driver": "Lucas Valle",
+              "team": "Chevrolet",
+              "gap": "+1.305"
+            },
+            {
+              "pos": 35,
+              "number": "197",
+              "driver": "Marcos Quijada",
+              "team": "Chevrolet",
+              "gap": "+1.371"
+            },
+            {
+              "pos": 36,
+              "number": "154",
+              "driver": "Joaquín Ochoa",
+              "team": "Toyota",
+              "gap": "+1.397"
+            },
+            {
+              "pos": 37,
+              "number": "137",
+              "driver": "Jeremías Scialchi",
+              "team": "Ford",
+              "gap": "+1.417"
+            },
+            {
+              "pos": 38,
+              "number": "172",
+              "driver": "Santiago Alvarez",
+              "team": "Chevrolet",
+              "gap": "+1.439"
+            },
+            {
+              "pos": 39,
+              "number": "11",
+              "driver": "Mariano Werner",
+              "team": "Ford",
+              "gap": "+1.509"
+            },
+            {
+              "pos": 40,
+              "number": "85",
+              "driver": "Ricardo Risatti",
+              "team": "Ford",
+              "gap": "+1.516"
+            },
+            {
+              "pos": 41,
+              "number": "115",
+              "driver": "Diego De Carlo",
+              "team": "Chevrolet",
+              "gap": "+1.566"
+            },
+            {
+              "pos": 42,
+              "number": "37",
+              "driver": "Norberto Fontana",
+              "team": "Chevrolet",
+              "gap": "+1.586"
+            },
+            {
+              "pos": 43,
+              "number": "126",
+              "driver": "Thomas Ricciardi",
+              "team": "Toyota",
+              "gap": "+1.594"
+            },
+            {
+              "pos": 44,
+              "number": "53",
+              "driver": "Juan Tomás Catalán Magni",
+              "team": "Chevrolet",
+              "gap": "+1.597"
+            },
+            {
+              "pos": 45,
+              "number": "77",
+              "driver": "Augusto Carinelli",
+              "team": "Ford",
+              "gap": "+1.652"
+            },
+            {
+              "pos": 46,
+              "number": "116",
+              "driver": "Kevin Candela",
+              "team": "BMW",
+              "gap": "+1.737"
+            },
+            {
+              "pos": 47,
+              "number": "122",
+              "driver": "Andrés Jakos",
+              "team": "Toyota",
+              "gap": "+1.934"
+            },
+            {
+              "pos": 48,
+              "number": "88",
+              "driver": "Nicolás Trosset",
+              "team": "Ford",
+              "gap": "+1.995"
+            },
+            {
+              "pos": 49,
+              "number": "114",
+              "driver": "Gastón Ferrante",
+              "team": "Ford",
+              "gap": "+2.053"
+            },
+            {
+              "pos": 50,
+              "number": "80",
+              "driver": "Tomás Abdala",
+              "team": "Ford",
+              "gap": "+2.880"
+            },
+            {
+              "pos": 51,
+              "number": "60",
+              "driver": "Jerónimo Teti",
+              "team": "Ford",
+              "gap": "+8.076"
+            },
+            {
+              "pos": 52,
+              "number": "87",
+              "driver": "Nicolas Impiombato",
+              "team": "Torino",
+              "gap": "+10.778"
             }
-          ]
+          ],
+          "resultsSource": {
+            "name": "ACTC · tiempos oficiales",
+            "url": "https://tiempos.actc.org.ar/resultados/1183/ver"
+          }
         },
         {
           "id": "tc-2026-15-clasificacion-clasificacion",
@@ -240428,16 +240764,11 @@
           "start": "2026-12-05T16:11:00-03:00",
           "timeKnown": true,
           "durationMin": 41,
-          "timeStatus": "confirmed",
+          "timeStatus": "tentative",
           "timeSources": [
             {
               "name": "SoloTC",
               "url": "https://www.solotc.com.ar/tc-en-la-plata-horarios-de-tv-y-cronograma-para-la-definicion/",
-              "start": "16:11"
-            },
-            {
-              "name": "ACTC (cronograma oficial)",
-              "url": "https://actc.org.ar/tc/noticias/horarios-para-la-definicion",
               "start": "16:11"
             }
           ]
@@ -240449,16 +240780,11 @@
           "start": "2026-12-06T10:10:00-03:00",
           "timeKnown": true,
           "durationMin": 10,
-          "timeStatus": "confirmed",
+          "timeStatus": "tentative",
           "timeSources": [
             {
               "name": "SoloTC",
               "url": "https://www.solotc.com.ar/tc-en-la-plata-horarios-de-tv-y-cronograma-para-la-definicion/",
-              "start": "10:10"
-            },
-            {
-              "name": "ACTC (cronograma oficial)",
-              "url": "https://actc.org.ar/tc/noticias/horarios-para-la-definicion",
               "start": "10:10"
             }
           ]
@@ -240470,16 +240796,11 @@
           "start": "2026-12-06T10:35:00-03:00",
           "timeKnown": true,
           "durationMin": 10,
-          "timeStatus": "confirmed",
+          "timeStatus": "tentative",
           "timeSources": [
             {
               "name": "SoloTC",
               "url": "https://www.solotc.com.ar/tc-en-la-plata-horarios-de-tv-y-cronograma-para-la-definicion/",
-              "start": "10:35"
-            },
-            {
-              "name": "ACTC (cronograma oficial)",
-              "url": "https://actc.org.ar/tc/noticias/horarios-para-la-definicion",
               "start": "10:35"
             }
           ]
@@ -240491,16 +240812,11 @@
           "start": "2026-12-06T11:00:00-03:00",
           "timeKnown": true,
           "durationMin": 10,
-          "timeStatus": "confirmed",
+          "timeStatus": "tentative",
           "timeSources": [
             {
               "name": "SoloTC",
               "url": "https://www.solotc.com.ar/tc-en-la-plata-horarios-de-tv-y-cronograma-para-la-definicion/",
-              "start": "11:00"
-            },
-            {
-              "name": "ACTC (cronograma oficial)",
-              "url": "https://actc.org.ar/tc/noticias/horarios-para-la-definicion",
               "start": "11:00"
             }
           ]
@@ -240512,16 +240828,11 @@
           "start": "2026-12-06T14:00:00-03:00",
           "timeKnown": true,
           "durationMin": 50,
-          "timeStatus": "confirmed",
+          "timeStatus": "tentative",
           "timeSources": [
             {
               "name": "SoloTC",
               "url": "https://www.solotc.com.ar/tc-en-la-plata-horarios-de-tv-y-cronograma-para-la-definicion/",
-              "start": "14:00"
-            },
-            {
-              "name": "ACTC (cronograma oficial)",
-              "url": "https://actc.org.ar/tc/noticias/horarios-para-la-definicion",
               "start": "14:00"
             }
           ]
@@ -247338,23 +247649,6 @@
         }
       }
     },
-    "nuevoCarShow": {
-      "events": 10,
-      "pdfs": 0,
-      "calendarioEstatico": false,
-      "rounds": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9
-      ],
-      "errors": []
-    },
     "rallyArgentino": {
       "events": 9,
       "filledResults": 7,
@@ -247404,17 +247698,17 @@
       "standingsSource": "https://actc.org.ar/tcppk/campeonato"
     },
     "schedules": {
-      "notes": 31,
-      "officialPdfs": 1,
+      "notes": 30,
+      "officialPdfs": 0,
       "sessions": 332,
-      "confirmed": 23,
+      "confirmed": 10,
       "conflicts": 0,
       "eventsWithTimes": 50
     },
     "timing": {
-      "documents": 976,
-      "pagesFetched": 90,
-      "eventsWithResults": 71,
+      "documents": 978,
+      "pagesFetched": 91,
+      "eventsWithResults": 72,
       "retagged": {
         "1003": {
           "from": "tc-mouras",
@@ -247508,12 +247802,12 @@
     },
     "f1Youtube": {
       "scanned": 15,
-      "sessions": 33,
+      "sessions": 34,
       "channel": "https://www.youtube.com/@Formula1"
     },
     "fiaF2": {
       "requests": 5,
-      "officialRequests": 0,
+      "officialRequests": 1,
       "eventsWithResults": 13
     },
     "gtwcOfficial": {
@@ -247887,8 +248181,9 @@
     }
   },
   "failures": [
-    "F1: No se pudo descargar https://api.jolpi.ca/ergast/f1/2026/8/driverstandings.json?limit=40: HTTP 429 (sin content-type)",
+    "F1: No se pudo descargar https://api.jolpi.ca/ergast/f1/2026/14/driverstandings.json?limit=40: HTTP 429 (sin content-type)",
     "F2: Sección no encontrada: Race calendar",
+    "Nuevo Car Show: Unexpected token '<', \"<html><hea\"... is not valid JSON",
     "F1 oficial: GP de Las Vegas · Práctica 1: la tabla oficial tiene filas pero ninguna coincide con el formato esperado",
     "Se conservaron resultados de 6 sesiones que las fuentes dejaron de traer"
   ]
