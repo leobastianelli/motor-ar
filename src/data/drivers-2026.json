@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T20:42:31.654Z",
+  "generatedAt": "2026-12-05T20:52:14.371Z",
   "drivers": [
     {
       "key": "adrian canavesio",
@@ -13813,7 +13813,7 @@
         "tc-pick-up": "126"
       },
       "teams": {
-        "tc": "Toyota",
+        "tc": "Dodge",
         "tc-pick-up": "Ford"
       },
       "firstSeen": "2026-02-14",
