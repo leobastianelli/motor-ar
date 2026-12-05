@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T20:32:25.594Z",
+  "generatedAt": "2026-12-05T20:42:31.654Z",
   "drivers": [
     {
       "key": "adrian canavesio",
@@ -12809,9 +12809,7 @@
       ],
       "slug": "santiago-arrigoni",
       "name": "Santiago Arrigoni",
-      "aliases": [
-        "Santiago Arrigoni Recargo"
-      ],
+      "aliases": [],
       "series": [
         "tc-mouras",
         "tc-pista"
