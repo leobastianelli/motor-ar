@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T19:53:40.517Z",
+  "generatedAt": "2026-12-05T20:32:24.603Z",
   "events": [
     {
       "id": "tcm-2026-1",
@@ -240402,128 +240402,151 @@
             },
             {
               "pos": 2,
-              "number": "99",
-              "driver": "Bautista Damiani",
-              "team": "Chevrolet",
-              "gap": "+0.001"
-            },
-            {
-              "pos": 3,
               "number": "123",
               "driver": "Nicanor Santilli Pazos",
               "team": "Ford",
               "gap": "+0.044"
             },
             {
-              "pos": 4,
+              "pos": 3,
               "number": "141",
               "driver": "Francisco Luengo",
               "team": "Toyota",
               "gap": "+0.193"
             },
             {
-              "pos": 5,
-              "number": "66",
-              "driver": "Gustavo Tadei (h)",
-              "team": "Chevrolet",
-              "gap": "+0.458"
-            },
-            {
-              "pos": 6,
+              "pos": 4,
               "number": "105",
               "driver": "Manuel Borgert",
               "team": "Ford",
               "gap": "+0.547"
             },
             {
-              "pos": 7,
+              "pos": 5,
               "number": "111",
               "driver": "Benjamin Ochoa",
               "team": "Ford",
               "gap": "+0.550"
             },
             {
-              "pos": 8,
-              "number": "139",
-              "driver": "Santiago Arrigoni",
-              "team": "Toyota",
-              "gap": "+0.787"
-            },
-            {
-              "pos": 9,
-              "number": "10",
-              "driver": "Gabriel Gandulia",
-              "team": "Ford",
-              "gap": "+0.824"
-            },
-            {
-              "pos": 10,
+              "pos": 6,
               "number": "168",
               "driver": "Juan Sebastian Gallo",
               "team": "Ford",
               "gap": "+0.834"
             },
             {
-              "pos": 11,
+              "pos": 7,
               "number": "23",
               "driver": "Alejandro Martínez",
               "team": "Chevrolet",
               "gap": "+0.855"
             },
             {
-              "pos": 12,
+              "pos": 8,
+              "number": "139",
+              "driver": "Santiago Arrigoni Recargo",
+              "team": "Toyota",
+              "gap": "+0.855"
+            },
+            {
+              "pos": 9,
               "number": "176",
               "driver": "Nicolás Jaime",
               "team": "Ford",
               "gap": "+0.874"
             },
             {
-              "pos": 13,
+              "pos": 10,
               "number": "113",
               "driver": "Juan Pablo Alberti",
               "team": "Torino",
               "gap": "+1.028"
             },
             {
-              "pos": 14,
+              "pos": 11,
               "number": "133",
               "driver": "Felipe Bernasconi",
               "team": "Toyota",
               "gap": "+1.151"
             },
             {
-              "pos": 15,
+              "pos": 12,
               "number": "67",
               "driver": "Santiago Biagi",
               "team": "Dodge",
               "gap": "+1.401"
             },
             {
-              "pos": 16,
+              "pos": 13,
               "number": "32",
               "driver": "Juan Antonio Sandin",
               "team": "Toyota",
               "gap": "+1.516"
             },
             {
-              "pos": 17,
+              "pos": 14,
               "number": "43",
               "driver": "Benjamin Anton",
               "team": "Ford",
               "gap": "+1.802"
             },
             {
-              "pos": 18,
+              "pos": 15,
               "number": "135",
               "driver": "Leonardo Forte",
               "team": "Ford",
               "gap": "+2.312"
+            },
+            {
+              "pos": 16,
+              "number": "69",
+              "driver": "Mion Eddy",
+              "team": "Toyota",
+              "gap": "",
+              "status": "Sin tiempo"
+            },
+            {
+              "pos": 17,
+              "number": "66",
+              "driver": "Gustavo Tadei (h)",
+              "team": "Chevrolet",
+              "gap": "",
+              "status": "Sin tiempo"
+            },
+            {
+              "pos": 18,
+              "number": "99",
+              "driver": "Damiani",
+              "team": "Chevrolet",
+              "gap": "",
+              "status": "Sin tiempo"
             }
           ],
           "resultsSource": {
             "name": "ACTC · tiempos oficiales",
-            "url": "https://tiempos.actc.org.ar/resultados/1186/ver",
-            "status": "provisional"
+            "url": "https://tiempos.actc.org.ar/resultados/1188/ver",
+            "provisional": {
+              "url": "https://tiempos.actc.org.ar/resultados/1186/ver",
+              "podium": [
+                {
+                  "pos": 1,
+                  "number": "44",
+                  "driver": "Thomas Pozner"
+                },
+                {
+                  "pos": 2,
+                  "number": "99",
+                  "driver": "Bautista Damiani"
+                },
+                {
+                  "pos": 3,
+                  "number": "123",
+                  "driver": "Nicanor Santilli Pazos"
+                }
+              ]
+            },
+            "note": "Oficial: Bautista Damiani (2.º en el provisorio) fue excluido"
           }
         },
         {
@@ -248088,8 +248111,8 @@
       "eventsWithTimes": 50
     },
     "timing": {
-      "documents": 981,
-      "pagesFetched": 92,
+      "documents": 983,
+      "pagesFetched": 93,
       "eventsWithResults": 72,
       "retagged": {
         "1003": {
@@ -248563,7 +248586,7 @@
     }
   },
   "failures": [
-    "F1: No se pudo descargar https://api.jolpi.ca/ergast/f1/2026/7/driverstandings.json?limit=40: HTTP 429 (sin content-type)",
+    "F1: No se pudo descargar https://api.jolpi.ca/ergast/f1/2026/13/driverstandings.json?limit=40: HTTP 429 (sin content-type)",
     "F2: Sección no encontrada: Race calendar",
     "F1 oficial: GP de Las Vegas · Práctica 1: la tabla oficial tiene filas pero ninguna coincide con el formato esperado",
     "Se conservaron resultados de 6 sesiones que las fuentes dejaron de traer"
