@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T22:47:53.618Z",
+  "generatedAt": "2026-12-05T23:37:32.204Z",
   "events": [
     {
       "id": "tcm-2026-1",
@@ -241955,13 +241955,13 @@
         "pos": 1,
         "driver": "Leonel Pernía",
         "team": "Honda Racing",
-        "points": 509
+        "points": 514
       },
       {
         "pos": 2,
         "driver": "Néstor Girolami",
         "team": "Hyundai MSA",
-        "points": 427
+        "points": 431
       },
       {
         "pos": 3,
@@ -241973,25 +241973,25 @@
         "pos": 4,
         "driver": "Tiago Pernía",
         "team": "Honda Racing",
-        "points": 338
+        "points": 348
       },
       {
         "pos": 5,
         "driver": "Juan Ángel Rosso",
         "team": "Paladini Racing",
-        "points": 314
+        "points": 315
       },
       {
         "pos": 6,
         "driver": "Camilo Trappa",
         "team": "Hyundai MSA",
-        "points": 272
+        "points": 274
       },
       {
         "pos": 7,
         "driver": "Joaquín Cafaro",
         "team": "Uruguay Racing Team",
-        "points": 249
+        "points": 252
       },
       {
         "pos": 8,
@@ -242175,42 +242175,48 @@
       },
       {
         "pos": 38,
+        "driver": "Rafael Suzuki",
+        "team": "Honda Racing",
+        "points": 7
+      },
+      {
+        "pos": 39,
         "driver": "Alberto Catucci",
         "team": "Hyundai MSA",
         "points": 6
       },
       {
-        "pos": 39,
+        "pos": 40,
         "driver": "Fabio Casagrande",
         "team": "Honda Racing",
         "points": 4
       },
       {
-        "pos": 40,
+        "pos": 41,
         "driver": "Gaetano Di Mauro",
         "team": "Hyundai MSA",
         "points": 4
       },
       {
-        "pos": 41,
+        "pos": 42,
         "driver": "Jorge Martelli",
         "team": "Cobra Racing Team",
         "points": 4
       },
       {
-        "pos": 42,
+        "pos": 43,
         "driver": "Nicolás Ambiado",
         "team": "Scuderia URT",
         "points": 3
       },
       {
-        "pos": 43,
+        "pos": 44,
         "driver": "Galid Osman",
         "team": "Uruguay Racing Team",
         "points": 2
       },
       {
-        "pos": 44,
+        "pos": 45,
         "driver": "Fernando Croce",
         "team": "Honda Racing",
         "points": 1
@@ -246716,7 +246722,7 @@
     },
     "tcr-sa": {
       "standingsLabel": "Pilotos",
-      "standingsAsOfRound": 9,
+      "standingsAsOfRound": 10,
       "argentines": [
         "Leonel Pernía",
         "Tiago Pernía",
@@ -247659,23 +247665,6 @@
         }
       }
     },
-    "nuevoCarShow": {
-      "events": 10,
-      "pdfs": 0,
-      "calendarioEstatico": false,
-      "rounds": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9
-      ],
-      "errors": []
-    },
     "rallyArgentino": {
       "events": 9,
       "filledResults": 7,
@@ -248220,9 +248209,9 @@
     }
   },
   "failures": [
-    "F1: No se pudo descargar https://api.jolpi.ca/ergast/f1/2026/19/driverstandings.json?limit=40: HTTP 429 (sin content-type)",
+    "F1: No se pudo descargar https://api.jolpi.ca/ergast/f1/2026/8/driverstandings.json?limit=40: HTTP 429 (sin content-type)",
     "F2: Sección no encontrada: Race calendar",
-    "Fórmula 2 Argentina: No se pudo descargar https://formula2.com.ar/calendario-2026/: fetch failed",
+    "Nuevo Car Show: Unexpected token '<', \"<html><hea\"... is not valid JSON",
     "F1 oficial: GP de Las Vegas · Práctica 1: la tabla oficial tiene filas pero ninguna coincide con el formato esperado",
     "Se conservaron resultados de 6 sesiones que las fuentes dejaron de traer"
   ]
