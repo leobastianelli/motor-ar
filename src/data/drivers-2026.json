@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T01:01:19.930Z",
+  "generatedAt": "2026-12-05T13:16:45.862Z",
   "drivers": [
     {
       "key": "adrian canavesio",
@@ -532,7 +532,7 @@
         "tc-pista": "Chevrolet"
       },
       "firstSeen": "2026-01-23",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-12-05"
     },
     {
       "key": "alejandro minem",
@@ -1128,7 +1128,7 @@
         "tc-pista": "Chevrolet"
       },
       "firstSeen": "2026-02-07",
-      "lastSeen": "2026-11-29"
+      "lastSeen": "2026-12-05"
     },
     {
       "key": "bautista della santina",
@@ -1217,7 +1217,7 @@
         "tc-pista": "Ford"
       },
       "firstSeen": "2026-02-14",
-      "lastSeen": "2026-11-15"
+      "lastSeen": "2026-12-05"
     },
     {
       "key": "benjamin ochoa",
@@ -1237,7 +1237,7 @@
         "tc-pista": "Ford"
       },
       "firstSeen": "2026-02-14",
-      "lastSeen": "2026-11-15"
+      "lastSeen": "2026-12-05"
     },
     {
       "key": "benjamin squaglia",
@@ -3731,7 +3731,7 @@
         "tc-pista": "Toyota"
       },
       "firstSeen": "2026-02-14",
-      "lastSeen": "2026-11-15"
+      "lastSeen": "2026-12-05"
     },
     {
       "key": "culasso felipe",
@@ -4005,16 +4005,19 @@
       "name": "Francisco Luengo",
       "aliases": [],
       "series": [
-        "tc-mouras"
+        "tc-mouras",
+        "tc-pista"
       ],
       "numbers": {
-        "tc-mouras": "141"
+        "tc-mouras": "141",
+        "tc-pista": "141"
       },
       "teams": {
-        "tc-mouras": "Chevrolet"
+        "tc-mouras": "Chevrolet",
+        "tc-pista": "Toyota"
       },
       "firstSeen": "2026-01-23",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-12-05"
     },
     {
       "key": "francisco nonnenmacher",
@@ -4360,7 +4363,7 @@
         "tc-pista": "Ford"
       },
       "firstSeen": "2026-02-14",
-      "lastSeen": "2026-11-15"
+      "lastSeen": "2026-12-05"
     },
     {
       "key": "de gabriel leon ponce",
@@ -5253,12 +5256,12 @@
         "tc-pista": "66"
       },
       "teams": {
-        "tc-pick-up": "Toyota",
+        "tc-pick-up": "Ford",
         "tc-pista-pick-up": "Ford",
         "tc-pista": "Chevrolet"
       },
       "firstSeen": "2026-02-14",
-      "lastSeen": "2026-11-15"
+      "lastSeen": "2026-12-05"
     },
     {
       "key": "gustavo vaschetti",
@@ -6892,11 +6895,11 @@
       },
       "teams": {
         "tc-pista-pick-up": "Ford",
-        "tc-pista": "Ford",
+        "tc-pista": "Toyota",
         "tc-mouras": "Ford"
       },
       "firstSeen": "2026-02-21",
-      "lastSeen": "2026-11-15"
+      "lastSeen": "2026-12-05"
     },
     {
       "key": "b benedictis de juan",
@@ -7557,18 +7560,21 @@
       "aliases": [],
       "series": [
         "tc-pista-pick-up",
-        "tc-mouras"
+        "tc-mouras",
+        "tc-pista"
       ],
       "numbers": {
         "tc-pista-pick-up": "133",
-        "tc-mouras": "133"
+        "tc-mouras": "133",
+        "tc-pista": "113"
       },
       "teams": {
         "tc-pista-pick-up": "Volkswagen",
-        "tc-mouras": "Volkswagen"
+        "tc-mouras": "Volkswagen",
+        "tc-pista": "Torino"
       },
       "firstSeen": "2026-02-21",
-      "lastSeen": "2026-10-18"
+      "lastSeen": "2026-12-05"
     },
     {
       "key": "cortina juan pablo",
@@ -7783,7 +7789,7 @@
         "tc-pista": "Ford"
       },
       "firstSeen": "2026-04-18",
-      "lastSeen": "2026-11-15"
+      "lastSeen": "2026-12-05"
     },
     {
       "key": "juan tartaglino",
@@ -8285,18 +8291,21 @@
       "aliases": [],
       "series": [
         "tc-pista-mouras",
-        "tc-pista-pick-up"
+        "tc-pista-pick-up",
+        "tc-pista"
       ],
       "numbers": {
         "tc-pista-mouras": "100",
-        "tc-pista-pick-up": "100"
+        "tc-pista-pick-up": "100",
+        "tc-pista": "135"
       },
       "teams": {
         "tc-pista-mouras": "Ford",
-        "tc-pista-pick-up": "Volkswagen"
+        "tc-pista-pick-up": "Volkswagen",
+        "tc-pista": "Ford"
       },
       "firstSeen": "2026-01-24",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-12-05"
     },
     {
       "key": "giovacchini leonel",
@@ -9027,7 +9036,7 @@
         "tc-pista-pick-up": "Ford"
       },
       "firstSeen": "2026-02-14",
-      "lastSeen": "2026-11-15"
+      "lastSeen": "2026-12-05"
     },
     {
       "key": "costan manuel",
@@ -10758,7 +10767,7 @@
         "tc-pista": "Toyota"
       },
       "firstSeen": "2026-04-18",
-      "lastSeen": "2026-10-04"
+      "lastSeen": "2026-12-05"
     },
     {
       "key": "moix morena",
@@ -11012,7 +11021,7 @@
         "tc-mouras": "Foton"
       },
       "firstSeen": "2026-02-14",
-      "lastSeen": "2026-11-15"
+      "lastSeen": "2026-12-05"
     },
     {
       "key": "nico varrone",
@@ -11262,7 +11271,7 @@
         "tc-pista": "Ford"
       },
       "firstSeen": "2026-01-23",
-      "lastSeen": "2026-11-15"
+      "lastSeen": "2026-12-05"
     },
     {
       "key": "lombardi nicolas",
@@ -12813,7 +12822,7 @@
         "tc-pista": "Toyota"
       },
       "firstSeen": "2026-01-23",
-      "lastSeen": "2026-11-15"
+      "lastSeen": "2026-12-05"
     },
     {
       "key": "ballesio santiago",
@@ -12877,7 +12886,7 @@
         "tc-mouras": "Toyota"
       },
       "firstSeen": "2026-02-14",
-      "lastSeen": "2026-11-15"
+      "lastSeen": "2026-12-05"
     },
     {
       "key": "cistola santiago",
@@ -13784,7 +13793,7 @@
         "tc-pista": "Ford"
       },
       "firstSeen": "2026-02-14",
-      "lastSeen": "2026-11-15"
+      "lastSeen": "2026-12-05"
     },
     {
       "key": "ricciardi thomas",
