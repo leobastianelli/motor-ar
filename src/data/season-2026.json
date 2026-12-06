@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T16:37:52.145Z",
+  "generatedAt": "2026-12-06T16:53:39.036Z",
   "events": [
     {
       "id": "tcm-2026-1",
@@ -240990,112 +240990,112 @@
               "number": "44",
               "driver": "Thomas Pozner",
               "team": "Ford",
-              "gap": ""
+              "gap": "29:41.235"
             },
             {
               "pos": 2,
               "number": "141",
               "driver": "Francisco Luengo",
               "team": "Toyota",
-              "gap": ""
+              "gap": "+0.846"
             },
             {
               "pos": 3,
               "number": "111",
               "driver": "Benjamin Ochoa",
               "team": "Ford",
-              "gap": ""
+              "gap": "+9.527"
             },
             {
               "pos": 4,
               "number": "105",
               "driver": "Manuel Borgert",
               "team": "Ford",
-              "gap": ""
+              "gap": "+11.767"
             },
             {
               "pos": 5,
               "number": "67",
               "driver": "Santiago Biagi",
               "team": "Dodge",
-              "gap": ""
+              "gap": "+12.287"
             },
             {
               "pos": 6,
               "number": "168",
               "driver": "Juan Sebastian Gallo",
               "team": "Ford",
-              "gap": ""
+              "gap": "+12.627"
             },
             {
               "pos": 7,
               "number": "66",
               "driver": "Gustavo Tadei (h)",
               "team": "Chevrolet",
-              "gap": ""
+              "gap": "+14.005"
             },
             {
               "pos": 8,
               "number": "23",
               "driver": "Alejandro Martínez",
               "team": "Chevrolet",
-              "gap": ""
+              "gap": "+16.357"
             },
             {
               "pos": 9,
-              "number": "43",
-              "driver": "Benjamin Anton",
-              "team": "Ford",
-              "gap": ""
-            },
-            {
-              "pos": 10,
               "number": "10",
               "driver": "Gabriel Gandulia",
               "team": "Ford",
-              "gap": ""
+              "gap": "+26.058"
             },
             {
-              "pos": 11,
+              "pos": 10,
               "number": "99",
               "driver": "Bautista Damiani",
               "team": "Chevrolet",
-              "gap": ""
+              "gap": "+26.370"
             },
             {
-              "pos": 12,
+              "pos": 11,
               "number": "176",
               "driver": "Nicolás Jaime",
               "team": "Ford",
-              "gap": ""
+              "gap": "+26.865"
+            },
+            {
+              "pos": 12,
+              "number": "43",
+              "driver": "Benjamin Anton Recargo",
+              "team": "Ford",
+              "gap": "+26.866"
             },
             {
               "pos": 13,
               "number": "32",
               "driver": "Juan Antonio Sandin",
               "team": "Toyota",
-              "gap": ""
+              "gap": "+30.263"
             },
             {
               "pos": 14,
               "number": "69",
               "driver": "Mion Eddy",
               "team": "Toyota",
-              "gap": ""
+              "gap": "+59.610"
             },
             {
               "pos": 15,
               "number": "135",
               "driver": "Leonardo Forte",
               "team": "Ford",
-              "gap": ""
+              "gap": "+60.136"
             },
             {
               "pos": 16,
               "number": "133",
               "driver": "Felipe Bernasconi",
               "team": "Toyota",
-              "gap": ""
+              "gap": "+64.486"
             },
             {
               "pos": 17,
@@ -241121,8 +241121,28 @@
           ],
           "resultsSource": {
             "name": "ACTC · tiempos oficiales",
-            "url": "https://tiempos.actc.org.ar/resultados/1204/ver",
-            "status": "provisional"
+            "url": "https://tiempos.actc.org.ar/resultados/1205/ver",
+            "provisional": {
+              "url": "https://tiempos.actc.org.ar/resultados/1204/ver",
+              "podium": [
+                {
+                  "pos": 1,
+                  "number": "44",
+                  "driver": "Thomas Pozner"
+                },
+                {
+                  "pos": 2,
+                  "number": "141",
+                  "driver": "Francisco Luengo"
+                },
+                {
+                  "pos": 3,
+                  "number": "111",
+                  "driver": "Benjamin Ochoa"
+                }
+              ]
+            },
+            "note": "Oficial"
           }
         }
       ],
@@ -248743,6 +248763,23 @@
         }
       }
     },
+    "nuevoCarShow": {
+      "events": 10,
+      "pdfs": 0,
+      "calendarioEstatico": false,
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "errors": []
+    },
     "rallyArgentino": {
       "events": 9,
       "filledResults": 7,
@@ -248800,8 +248837,8 @@
       "eventsWithTimes": 50
     },
     "timing": {
-      "documents": 998,
-      "pagesFetched": 96,
+      "documents": 999,
+      "pagesFetched": 97,
       "eventsWithResults": 72,
       "retagged": {
         "1003": {
@@ -249287,9 +249324,8 @@
     }
   },
   "failures": [
-    "F1: No se pudo descargar https://api.jolpi.ca/ergast/f1/2026/13/driverstandings.json?limit=40: HTTP 429 (sin content-type)",
+    "F1: No se pudo descargar https://api.jolpi.ca/ergast/f1/2026/6/driverstandings.json?limit=40: HTTP 429 (sin content-type)",
     "F2: Sección no encontrada: Race calendar",
-    "Nuevo Car Show: Unexpected token '<', \"<html><hea\"... is not valid JSON",
     "F1 oficial: GP de Las Vegas · Práctica 1: la tabla oficial tiene filas pero ninguna coincide con el formato esperado",
     "Se conservaron resultados de 6 sesiones que las fuentes dejaron de traer"
   ]
