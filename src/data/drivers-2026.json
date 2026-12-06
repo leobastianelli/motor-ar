@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T12:37:06.526Z",
+  "generatedAt": "2026-12-06T13:27:55.028Z",
   "drivers": [
     {
       "key": "adrian canavesio",
@@ -1128,7 +1128,7 @@
         "tc-pista": "Chevrolet"
       },
       "firstSeen": "2026-02-07",
-      "lastSeen": "2026-12-05"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "bautista della santina",
@@ -1217,7 +1217,7 @@
         "tc-pista": "Ford"
       },
       "firstSeen": "2026-02-14",
-      "lastSeen": "2026-12-05"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "benjamin ochoa",
@@ -5256,7 +5256,7 @@
         "tc-pista": "66"
       },
       "teams": {
-        "tc-pick-up": "Ford",
+        "tc-pick-up": "Toyota",
         "tc-pista-pick-up": "Ford",
         "tc-pista": "Chevrolet"
       },
@@ -7574,7 +7574,7 @@
         "tc-pista": "Torino"
       },
       "firstSeen": "2026-02-21",
-      "lastSeen": "2026-12-05"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "cortina juan pablo",
@@ -7789,7 +7789,7 @@
         "tc-pista": "Ford"
       },
       "firstSeen": "2026-04-18",
-      "lastSeen": "2026-12-05"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "juan tartaglino",
@@ -9036,7 +9036,7 @@
         "tc-pista-pick-up": "Ford"
       },
       "firstSeen": "2026-02-14",
-      "lastSeen": "2026-12-05"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "costan manuel",
@@ -10767,7 +10767,7 @@
         "tc-pista": "Toyota"
       },
       "firstSeen": "2026-04-18",
-      "lastSeen": "2026-12-05"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "moix morena",
@@ -11021,7 +11021,7 @@
         "tc-mouras": "Foton"
       },
       "firstSeen": "2026-02-14",
-      "lastSeen": "2026-12-05"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "nico varrone",
@@ -12823,7 +12823,7 @@
         "tc-pista": "Toyota"
       },
       "firstSeen": "2026-01-23",
-      "lastSeen": "2026-12-05"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "ballesio santiago",
@@ -12887,7 +12887,7 @@
         "tc-mouras": "Toyota"
       },
       "firstSeen": "2026-02-14",
-      "lastSeen": "2026-12-05"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "cistola santiago",
