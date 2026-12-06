@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T13:37:10.946Z",
+  "generatedAt": "2026-12-06T13:52:42.344Z",
   "events": [
     {
       "id": "tcm-2026-1",
@@ -240977,7 +240977,133 @@
               "url": "https://www.solotc.com.ar/tc-en-la-plata-horarios-de-tv-y-cronograma-para-la-definicion/",
               "start": "10:35"
             }
-          ]
+          ],
+          "results": [
+            {
+              "pos": 1,
+              "number": "101",
+              "driver": "Jonatan Castellano",
+              "team": "",
+              "gap": ""
+            },
+            {
+              "pos": 2,
+              "number": "6",
+              "driver": "Juan Martín Trucco",
+              "team": "",
+              "gap": ""
+            },
+            {
+              "pos": 3,
+              "number": "68",
+              "driver": "Julián Santero",
+              "team": "",
+              "gap": ""
+            },
+            {
+              "pos": 4,
+              "number": "110",
+              "driver": "Diego Azar",
+              "team": "",
+              "gap": ""
+            },
+            {
+              "pos": 5,
+              "number": "83",
+              "driver": "Facundo Ardusso",
+              "team": "",
+              "gap": ""
+            },
+            {
+              "pos": 6,
+              "number": "116",
+              "driver": "Kevin Candela",
+              "team": "",
+              "gap": ""
+            },
+            {
+              "pos": 7,
+              "number": "63",
+              "driver": "Nicolás Bonelli",
+              "team": "",
+              "gap": ""
+            },
+            {
+              "pos": 8,
+              "number": "3",
+              "driver": "Mauricio Lambiris",
+              "team": "",
+              "gap": ""
+            },
+            {
+              "pos": 9,
+              "number": "7",
+              "driver": "Santiago Mangoni",
+              "team": "",
+              "gap": ""
+            },
+            {
+              "pos": 10,
+              "number": "57",
+              "driver": "Juan Pablo Gianini",
+              "team": "",
+              "gap": ""
+            },
+            {
+              "pos": 11,
+              "number": "123",
+              "driver": "Martín Vázquez",
+              "team": "",
+              "gap": ""
+            },
+            {
+              "pos": 12,
+              "number": "32",
+              "driver": "Matías Canapino",
+              "team": "",
+              "gap": ""
+            },
+            {
+              "pos": 13,
+              "number": "86",
+              "driver": "Ignacio Faín",
+              "team": "",
+              "gap": ""
+            },
+            {
+              "pos": 14,
+              "number": "172",
+              "driver": "Santiago Alvarez",
+              "team": "",
+              "gap": ""
+            },
+            {
+              "pos": 15,
+              "number": "37",
+              "driver": "Norberto Fontana",
+              "team": "",
+              "gap": ""
+            },
+            {
+              "pos": 16,
+              "number": "112",
+              "driver": "Lucas Valle",
+              "team": "",
+              "gap": ""
+            },
+            {
+              "pos": 17,
+              "number": "87",
+              "driver": "Nicolas Impiombato",
+              "team": "",
+              "gap": ""
+            }
+          ],
+          "resultsSource": {
+            "name": "ACTC · tiempos oficiales",
+            "url": "https://tiempos.actc.org.ar/resultados/1198/ver",
+            "status": "provisional"
+          }
         },
         {
           "id": "tc-2026-15-serie-serie3",
@@ -247959,6 +248085,23 @@
         }
       }
     },
+    "nuevoCarShow": {
+      "events": 10,
+      "pdfs": 0,
+      "calendarioEstatico": false,
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "errors": []
+    },
     "rallyArgentino": {
       "events": 9,
       "filledResults": 7,
@@ -248016,8 +248159,8 @@
       "eventsWithTimes": 50
     },
     "timing": {
-      "documents": 990,
-      "pagesFetched": 94,
+      "documents": 992,
+      "pagesFetched": 95,
       "eventsWithResults": 72,
       "retagged": {
         "1003": {
@@ -248503,9 +248646,8 @@
     }
   },
   "failures": [
-    "F1: No se pudo descargar https://api.jolpi.ca/ergast/f1/2026/6/driverstandings.json?limit=40: HTTP 429 (sin content-type)",
+    "F1: No se pudo descargar https://api.jolpi.ca/ergast/f1/2026/7/driverstandings.json?limit=40: HTTP 429 (sin content-type)",
     "F2: Sección no encontrada: Race calendar",
-    "Nuevo Car Show: Unexpected token '<', \"<html><hea\"... is not valid JSON",
     "OpenF1: No se pudo descargar https://api.openf1.org/v1/sessions?year=2026: HTTP 401 (application/octet-stream, application/json) (se conservan los resultados anteriores)",
     "F1 oficial: GP de Las Vegas · Práctica 1: la tabla oficial tiene filas pero ninguna coincide con el formato esperado",
     "Se conservaron resultados de 6 sesiones que las fuentes dejaron de traer"
