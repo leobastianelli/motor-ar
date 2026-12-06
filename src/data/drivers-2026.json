@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T16:53:41.087Z",
+  "generatedAt": "2026-12-06T17:09:01.310Z",
   "drivers": [
     {
       "key": "adrian canavesio",
@@ -1207,9 +1207,7 @@
       ],
       "slug": "benjamin-anton",
       "name": "Benjamin Anton",
-      "aliases": [
-        "Benjamin Anton Recargo"
-      ],
+      "aliases": [],
       "series": [
         "tc-pista"
       ],
