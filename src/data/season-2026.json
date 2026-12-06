@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T13:27:52.815Z",
+  "generatedAt": "2026-12-06T13:37:10.946Z",
   "events": [
     {
       "id": "tcm-2026-1",
@@ -240559,79 +240559,93 @@
           "results": [
             {
               "pos": 1,
-              "number": "44",
-              "driver": "Thomas Pozner",
+              "number": "123",
+              "driver": "Nicanor Santilli Pazos",
               "team": "Ford",
-              "gap": ""
+              "gap": "7:10.316"
             },
             {
               "pos": 2,
-              "number": "141",
-              "driver": "Francisco Luengo",
-              "team": "Toyota",
-              "gap": ""
+              "number": "105",
+              "driver": "Manuel Borgert",
+              "team": "Ford",
+              "gap": "+1.279"
             },
             {
               "pos": 3,
-              "number": "111",
-              "driver": "Benjamin Ochoa",
-              "team": "Ford",
-              "gap": ""
+              "number": "67",
+              "driver": "Santiago Biagi",
+              "team": "Dodge",
+              "gap": "+2.780"
             },
             {
               "pos": 4,
-              "number": "23",
-              "driver": "Alejandro Martínez",
-              "team": "Chevrolet",
-              "gap": ""
+              "number": "168",
+              "driver": "Juan Sebastian Gallo",
+              "team": "Ford",
+              "gap": "+2.994"
             },
             {
               "pos": 5,
-              "number": "176",
-              "driver": "Nicolás Jaime",
-              "team": "Ford",
-              "gap": ""
+              "number": "139",
+              "driver": "Santiago Arrigoni",
+              "team": "Toyota",
+              "gap": "+5.221"
             },
             {
               "pos": 6,
-              "number": "133",
-              "driver": "Felipe Bernasconi",
-              "team": "Toyota",
-              "gap": ""
+              "number": "113",
+              "driver": "Juan Pablo Alberti",
+              "team": "Torino",
+              "gap": "+5.964"
             },
             {
               "pos": 7,
-              "number": "66",
-              "driver": "Gustavo Tadei (h)",
-              "team": "Chevrolet",
-              "gap": ""
+              "number": "43",
+              "driver": "Benjamin Anton",
+              "team": "Ford",
+              "gap": "+6.654"
             },
             {
               "pos": 8,
-              "number": "32",
-              "driver": "Juan Antonio Sandin",
-              "team": "Toyota",
-              "gap": ""
+              "number": "99",
+              "driver": "Bautista Damiani",
+              "team": "Chevrolet",
+              "gap": "+11.202"
             },
             {
               "pos": 9,
-              "number": "10",
-              "driver": "Gabriel Gandulia",
-              "team": "Ford",
-              "gap": ""
-            },
-            {
-              "pos": 10,
-              "number": "135",
-              "driver": "Leonardo Forte",
-              "team": "Ford",
-              "gap": ""
+              "number": "69",
+              "driver": "Mion",
+              "team": "Toyota",
+              "gap": "",
+              "status": "Sin tiempo"
             }
           ],
           "resultsSource": {
             "name": "ACTC · tiempos oficiales",
-            "url": "https://tiempos.actc.org.ar/resultados/1191/ver",
-            "status": "provisional"
+            "url": "https://tiempos.actc.org.ar/resultados/1194/ver",
+            "provisional": {
+              "url": "https://tiempos.actc.org.ar/resultados/1191/ver",
+              "podium": [
+                {
+                  "pos": 1,
+                  "number": "44",
+                  "driver": "Thomas Pozner"
+                },
+                {
+                  "pos": 2,
+                  "number": "141",
+                  "driver": "Francisco Luengo"
+                },
+                {
+                  "pos": 3,
+                  "number": "111",
+                  "driver": "Benjamin Ochoa"
+                }
+              ]
+            },
+            "note": "Oficial: cambió el ganador"
           }
         },
         {
@@ -240814,7 +240828,140 @@
               "url": "https://www.solotc.com.ar/tc-en-la-plata-horarios-de-tv-y-cronograma-para-la-definicion/",
               "start": "10:10"
             }
-          ]
+          ],
+          "results": [
+            {
+              "pos": 1,
+              "number": "1",
+              "driver": "Agustín Canapino",
+              "team": "",
+              "gap": ""
+            },
+            {
+              "pos": 2,
+              "number": "231",
+              "driver": "José Manuel Urcera",
+              "team": "",
+              "gap": ""
+            },
+            {
+              "pos": 3,
+              "number": "95",
+              "driver": "Marcos Landa",
+              "team": "",
+              "gap": ""
+            },
+            {
+              "pos": 4,
+              "number": "117",
+              "driver": "Matías Rossi",
+              "team": "",
+              "gap": ""
+            },
+            {
+              "pos": 5,
+              "number": "29",
+              "driver": "Elio Craparo",
+              "team": "",
+              "gap": ""
+            },
+            {
+              "pos": 6,
+              "number": "119",
+              "driver": "Hernán Palazzo",
+              "team": "",
+              "gap": ""
+            },
+            {
+              "pos": 7,
+              "number": "53",
+              "driver": "Juan Tomás Catalán Magni",
+              "team": "",
+              "gap": ""
+            },
+            {
+              "pos": 8,
+              "number": "14",
+              "driver": "Christian Ledesma",
+              "team": "",
+              "gap": ""
+            },
+            {
+              "pos": 9,
+              "number": "197",
+              "driver": "Marcos Quijada",
+              "team": "",
+              "gap": ""
+            },
+            {
+              "pos": 10,
+              "number": "107",
+              "driver": "Tobías Martínez",
+              "team": "",
+              "gap": ""
+            },
+            {
+              "pos": 11,
+              "number": "140",
+              "driver": "Gaspar Chansard",
+              "team": "",
+              "gap": ""
+            },
+            {
+              "pos": 12,
+              "number": "122",
+              "driver": "Andrés Jakos",
+              "team": "",
+              "gap": ""
+            },
+            {
+              "pos": 13,
+              "number": "141",
+              "driver": "Jorge Barrio",
+              "team": "",
+              "gap": ""
+            },
+            {
+              "pos": 14,
+              "number": "114",
+              "driver": "Gastón Ferrante",
+              "team": "",
+              "gap": ""
+            },
+            {
+              "pos": 15,
+              "number": "109",
+              "driver": "Nicolás Moscardini",
+              "team": "",
+              "gap": ""
+            },
+            {
+              "pos": 16,
+              "number": "126",
+              "driver": "Thomas Ricciardi",
+              "team": "",
+              "gap": ""
+            },
+            {
+              "pos": 17,
+              "number": "77",
+              "driver": "Augusto Carinelli",
+              "team": "",
+              "gap": ""
+            },
+            {
+              "pos": 18,
+              "number": "80",
+              "driver": "Tomás Abdala",
+              "team": "",
+              "gap": ""
+            }
+          ],
+          "resultsSource": {
+            "name": "ACTC · tiempos oficiales",
+            "url": "https://tiempos.actc.org.ar/resultados/1196/ver",
+            "status": "provisional"
+          }
         },
         {
           "id": "tc-2026-15-serie-serie2",
@@ -247812,23 +247959,6 @@
         }
       }
     },
-    "nuevoCarShow": {
-      "events": 10,
-      "pdfs": 0,
-      "calendarioEstatico": false,
-      "rounds": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9
-      ],
-      "errors": []
-    },
     "rallyArgentino": {
       "events": 9,
       "filledResults": 7,
@@ -247886,9 +248016,9 @@
       "eventsWithTimes": 50
     },
     "timing": {
-      "documents": 987,
+      "documents": 990,
       "pagesFetched": 94,
-      "eventsWithResults": 71,
+      "eventsWithResults": 72,
       "retagged": {
         "1003": {
           "from": "tc-mouras",
@@ -248375,6 +248505,7 @@
   "failures": [
     "F1: No se pudo descargar https://api.jolpi.ca/ergast/f1/2026/6/driverstandings.json?limit=40: HTTP 429 (sin content-type)",
     "F2: Sección no encontrada: Race calendar",
+    "Nuevo Car Show: Unexpected token '<', \"<html><hea\"... is not valid JSON",
     "OpenF1: No se pudo descargar https://api.openf1.org/v1/sessions?year=2026: HTTP 401 (application/octet-stream, application/json) (se conservan los resultados anteriores)",
     "F1 oficial: GP de Las Vegas · Práctica 1: la tabla oficial tiene filas pero ninguna coincide con el formato esperado",
     "Se conservaron resultados de 6 sesiones que las fuentes dejaron de traer"

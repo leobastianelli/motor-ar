@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T13:27:55.028Z",
+  "generatedAt": "2026-12-06T13:37:12.321Z",
   "drivers": [
     {
       "key": "adrian canavesio",
@@ -175,7 +175,7 @@
         "tc-pista-pick-up": "Chevrolet"
       },
       "firstSeen": "2026-02-07",
-      "lastSeen": "2026-12-05"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "agustin carbo",
@@ -785,7 +785,7 @@
         "tc-pick-up": "Toyota"
       },
       "firstSeen": "2026-02-14",
-      "lastSeen": "2026-12-05"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "andres maugeri",
@@ -1046,7 +1046,7 @@
         "tc": "Ford"
       },
       "firstSeen": "2026-02-14",
-      "lastSeen": "2026-12-05"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "agostini augusto d",
@@ -1681,7 +1681,7 @@
         "tc": "Chevrolet"
       },
       "firstSeen": "2026-02-14",
-      "lastSeen": "2026-12-05"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "christian rovira",
@@ -2703,7 +2703,7 @@
         "tc": "Ford"
       },
       "firstSeen": "2026-02-14",
-      "lastSeen": "2026-12-05"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "emanuel zarate",
@@ -4421,7 +4421,7 @@
         "tc": "Toyota"
       },
       "firstSeen": "2026-02-14",
-      "lastSeen": "2026-12-05"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "daniele gaston",
@@ -4481,7 +4481,7 @@
         "tc": "Ford"
       },
       "firstSeen": "2026-02-14",
-      "lastSeen": "2026-12-05"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "forcheri gaston",
@@ -5366,7 +5366,7 @@
         "tc-pista-pick-up": "Toyota"
       },
       "firstSeen": "2026-02-14",
-      "lastSeen": "2026-12-05"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "hernan pastor",
@@ -6474,7 +6474,7 @@
         "tc": "Chevrolet"
       },
       "firstSeen": "2026-02-07",
-      "lastSeen": "2026-12-05"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "jorge loizate",
@@ -6776,7 +6776,7 @@
         "tc": "Mercedes-Benz"
       },
       "firstSeen": "2026-02-07",
-      "lastSeen": "2026-12-05"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "jose margara",
@@ -7828,10 +7828,10 @@
         "tc": "53"
       },
       "teams": {
-        "tc": "Toyota"
+        "tc": "Chevrolet"
       },
       "firstSeen": "2026-02-14",
-      "lastSeen": "2026-12-05"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "celiz juane",
@@ -9382,7 +9382,7 @@
         "tc": "Chevrolet"
       },
       "firstSeen": "2026-02-14",
-      "lastSeen": "2026-12-05"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "marcos martelotto",
@@ -9460,7 +9460,7 @@
         "tc": "Chevrolet"
       },
       "firstSeen": "2026-02-14",
-      "lastSeen": "2026-12-05"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "marcos siebert",
@@ -10228,7 +10228,7 @@
         "tc": "Toyota"
       },
       "firstSeen": "2026-02-14",
-      "lastSeen": "2026-12-05"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "matias scaglia",
@@ -11330,7 +11330,7 @@
         "tc": "Dodge"
       },
       "firstSeen": "2026-02-07",
-      "lastSeen": "2026-12-05"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "nicolas peiretti",
@@ -13817,7 +13817,7 @@
         "tc-pick-up": "Ford"
       },
       "firstSeen": "2026-02-14",
-      "lastSeen": "2026-12-05"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "chiriotti tiago",
@@ -13884,7 +13884,7 @@
         "tc-pista-pick-up": "Chevrolet"
       },
       "firstSeen": "2026-02-14",
-      "lastSeen": "2026-12-05"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "abdala tomas",
@@ -13911,7 +13911,7 @@
         "tc-pista-pick-up": "Ford"
       },
       "firstSeen": "2026-02-14",
-      "lastSeen": "2026-12-05"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "campra tomas",
