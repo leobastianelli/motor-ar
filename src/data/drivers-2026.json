@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T19:23:26.847Z",
+  "generatedAt": "2026-12-06T19:38:28.910Z",
   "drivers": [
     {
       "key": "adrian canavesio",
@@ -10046,9 +10046,7 @@
       ],
       "slug": "matias-canapino",
       "name": "Matías Canapino",
-      "aliases": [
-        "Matias Canapino Recargo"
-      ],
+      "aliases": [],
       "series": [
         "tc"
       ],
@@ -11478,9 +11476,7 @@
       ],
       "slug": "nicolas-trosset",
       "name": "Nicolás Trosset",
-      "aliases": [
-        "Nicolas Trosset Recargo"
-      ],
+      "aliases": [],
       "series": [
         "tc",
         "tn"
