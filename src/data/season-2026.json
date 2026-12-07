@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T19:53:19.865Z",
+  "generatedAt": "2026-12-07T18:03:00.302Z",
   "events": [
     {
       "id": "tcm-2026-1",
@@ -240904,69 +240904,90 @@
               "number": "123",
               "driver": "Nicanor Santilli Pazos",
               "team": "Ford",
-              "gap": ""
+              "gap": "7:10.316"
             },
             {
               "pos": 2,
               "number": "105",
               "driver": "Manuel Borgert",
               "team": "Ford",
-              "gap": ""
+              "gap": "+1.279"
             },
             {
               "pos": 3,
               "number": "67",
               "driver": "Santiago Biagi",
               "team": "Dodge",
-              "gap": ""
+              "gap": "+2.780"
             },
             {
               "pos": 4,
               "number": "168",
               "driver": "Juan Sebastian Gallo",
               "team": "Ford",
-              "gap": ""
+              "gap": "+2.994"
             },
             {
               "pos": 5,
               "number": "139",
               "driver": "Santiago Arrigoni",
               "team": "Toyota",
-              "gap": ""
+              "gap": "+5.221"
             },
             {
               "pos": 6,
               "number": "113",
               "driver": "Juan Pablo Alberti",
               "team": "Torino",
-              "gap": ""
+              "gap": "+5.964"
             },
             {
               "pos": 7,
               "number": "43",
               "driver": "Benjamin Anton",
               "team": "Ford",
-              "gap": ""
+              "gap": "+6.654"
             },
             {
               "pos": 8,
-              "number": "69",
-              "driver": "Mion Eddy",
-              "team": "Toyota",
-              "gap": ""
-            },
-            {
-              "pos": 9,
               "number": "99",
               "driver": "Bautista Damiani",
               "team": "Chevrolet",
-              "gap": ""
+              "gap": "+11.202"
+            },
+            {
+              "pos": 9,
+              "number": "69",
+              "driver": "Mion",
+              "team": "Toyota",
+              "gap": "",
+              "status": "Sin tiempo"
             }
           ],
           "resultsSource": {
             "name": "ACTC · tiempos oficiales",
-            "url": "https://tiempos.actc.org.ar/resultados/1193/ver",
-            "status": "provisional"
+            "url": "https://tiempos.actc.org.ar/resultados/1194/ver",
+            "provisional": {
+              "url": "https://tiempos.actc.org.ar/resultados/1193/ver",
+              "podium": [
+                {
+                  "pos": 1,
+                  "number": "123",
+                  "driver": "Nicanor Santilli Pazos"
+                },
+                {
+                  "pos": 2,
+                  "number": "105",
+                  "driver": "Manuel Borgert"
+                },
+                {
+                  "pos": 3,
+                  "number": "67",
+                  "driver": "Santiago Biagi"
+                }
+              ]
+            },
+            "note": "Oficial"
           }
         },
         {
@@ -242261,7 +242282,102 @@
           "name": "Carrera 2",
           "start": "2026-12-06T12:00:00-03:00",
           "timeKnown": false,
-          "durationMin": 35
+          "durationMin": 35,
+          "results": [
+            {
+              "pos": 1,
+              "driver": "Camilo Trappa",
+              "team": "Hyundai MSA",
+              "number": "27",
+              "gap": "",
+              "points": 35
+            },
+            {
+              "pos": 2,
+              "driver": "Fabián Yannantuoni",
+              "team": "Paladini Racing",
+              "number": "5",
+              "gap": "",
+              "points": 30
+            },
+            {
+              "pos": 3,
+              "driver": "Néstor Girolami",
+              "team": "Hyundai MSA",
+              "number": "29",
+              "gap": "",
+              "points": 27
+            },
+            {
+              "pos": 4,
+              "driver": "Juan Ángel Rosso",
+              "team": "Paladini Racing",
+              "number": "16",
+              "gap": "",
+              "points": 24
+            },
+            {
+              "pos": 5,
+              "driver": "Gabryel Romano",
+              "team": "Hyundai MSA",
+              "number": "56",
+              "gap": "",
+              "points": 21
+            },
+            {
+              "pos": 6,
+              "driver": "Tiago Pernía",
+              "team": "Honda Racing",
+              "number": "85",
+              "gap": "",
+              "points": 18
+            },
+            {
+              "pos": 7,
+              "driver": "Leonel Pernía",
+              "team": "Honda Racing",
+              "number": "1",
+              "gap": "",
+              "points": 15
+            },
+            {
+              "pos": 8,
+              "driver": "Adrián Chiriano",
+              "team": "Honda Racing",
+              "number": "88",
+              "gap": "",
+              "points": 13
+            },
+            {
+              "pos": 9,
+              "driver": "Carlos Silva",
+              "team": "Paladini Racing",
+              "number": "36",
+              "gap": "",
+              "points": 11
+            },
+            {
+              "pos": 10,
+              "driver": "Bruno Massa",
+              "team": "G Racing Motorsport",
+              "number": "20",
+              "gap": "",
+              "points": 9
+            },
+            {
+              "pos": 11,
+              "driver": "Gabriel Moura",
+              "team": "Cobra Racing Team",
+              "number": "86",
+              "gap": "",
+              "points": 7
+            }
+          ],
+          "resultsSource": {
+            "name": "TCR South America · puntos del campeonato",
+            "url": "https://apisa.tcr-series.com/1796584971122_RACE_2_PROVISORIA.pdf",
+            "note": "Sólo los 15 que sumaron puntos; la clasificación completa está en el PDF oficial."
+          }
         }
       ],
       "source": "TCR South America (API oficial) · Wikipedia (circuito)"
@@ -243431,13 +243547,13 @@
         "pos": 1,
         "driver": "Leonel Pernía",
         "team": "Honda Racing",
-        "points": 551
+        "points": 566
       },
       {
         "pos": 2,
         "driver": "Néstor Girolami",
         "team": "Hyundai MSA",
-        "points": 472
+        "points": 499
       },
       {
         "pos": 3,
@@ -243449,19 +243565,19 @@
         "pos": 4,
         "driver": "Tiago Pernía",
         "team": "Honda Racing",
-        "points": 361
+        "points": 369
       },
       {
         "pos": 5,
         "driver": "Juan Ángel Rosso",
         "team": "Paladini Racing",
-        "points": 340
+        "points": 364
       },
       {
         "pos": 6,
         "driver": "Camilo Trappa",
         "team": "Hyundai MSA",
-        "points": 302
+        "points": 337
       },
       {
         "pos": 7,
@@ -243489,15 +243605,15 @@
       },
       {
         "pos": 11,
-        "driver": "Pedro Cardoso",
-        "team": "G Racing Motorsport",
-        "points": 194
+        "driver": "Fabián Yannantuoni",
+        "team": "Paladini Racing",
+        "points": 217
       },
       {
         "pos": 12,
-        "driver": "Fabián Yannantuoni",
-        "team": "Paladini Racing",
-        "points": 187
+        "driver": "Pedro Cardoso",
+        "team": "G Racing Motorsport",
+        "points": 194
       },
       {
         "pos": 13,
@@ -243513,39 +243629,39 @@
       },
       {
         "pos": 15,
-        "driver": "Gabriel Moura",
-        "team": "Cobra Racing Team",
-        "points": 101
+        "driver": "Adrián Chiriano",
+        "team": "Honda Racing",
+        "points": 110
       },
       {
         "pos": 16,
-        "driver": "Adrián Chiriano",
-        "team": "Honda Racing",
-        "points": 97
+        "driver": "Gabriel Moura",
+        "team": "Cobra Racing Team",
+        "points": 108
       },
       {
         "pos": 17,
-        "driver": "Erick Schotten",
-        "team": "W2 Pro GP",
-        "points": 80
+        "driver": "Gabryel Romano",
+        "team": "Hyundai MSA",
+        "points": 87
       },
       {
         "pos": 18,
         "driver": "Bruno Massa",
         "team": "G Racing Motorsport",
-        "points": 76
+        "points": 85
       },
       {
         "pos": 19,
-        "driver": "Celso Neto",
+        "driver": "Erick Schotten",
         "team": "W2 Pro GP",
-        "points": 76
+        "points": 80
       },
       {
         "pos": 20,
-        "driver": "Gabryel Romano",
-        "team": "Hyundai MSA",
-        "points": 66
+        "driver": "Celso Neto",
+        "team": "W2 Pro GP",
+        "points": 76
       },
       {
         "pos": 21,
@@ -243615,51 +243731,51 @@
       },
       {
         "pos": 32,
+        "driver": "Carlos Silva",
+        "team": "Paladini Racing",
+        "points": 18
+      },
+      {
+        "pos": 33,
         "driver": "Alex Seid",
         "team": "Cobra Racing Team",
         "points": 16
       },
       {
-        "pos": 33,
+        "pos": 34,
         "driver": "Mariano Pernía",
         "team": "Cobra Racing Team",
         "points": 16
       },
       {
-        "pos": 34,
+        "pos": 35,
         "driver": "Francisco Viel Bugliotti",
         "team": "Paladini Racing",
         "points": 14
       },
       {
-        "pos": 35,
+        "pos": 36,
         "driver": "Lucas Carabajal",
         "team": "Scuderia URT",
         "points": 13
       },
       {
-        "pos": 36,
+        "pos": 37,
         "driver": "Sebastián Quirno",
         "team": "Scuderia URT",
         "points": 13
       },
       {
-        "pos": 37,
+        "pos": 38,
         "driver": "Beto Monteiro",
         "team": "Paladini Racing",
         "points": 11
       },
       {
-        "pos": 38,
+        "pos": 39,
         "driver": "Javier Jacobson",
         "team": "Scuderia URT",
         "points": 9
-      },
-      {
-        "pos": 39,
-        "driver": "Carlos Silva",
-        "team": "Paladini Racing",
-        "points": 7
       },
       {
         "pos": 40,
@@ -249222,7 +249338,7 @@
     },
     "timing": {
       "documents": 1001,
-      "pagesFetched": 98,
+      "pagesFetched": 84,
       "eventsWithResults": 72,
       "retagged": {
         "1003": {
@@ -249708,7 +249824,7 @@
     }
   },
   "failures": [
-    "F1: No se pudo descargar https://api.jolpi.ca/ergast/f1/2026/11/driverstandings.json?limit=40: HTTP 429 (sin content-type)",
+    "F1: No se pudo descargar https://api.jolpi.ca/ergast/f1/2026/6/driverstandings.json?limit=40: HTTP 429 (sin content-type)",
     "F2: Sección no encontrada: Race calendar",
     "F1 oficial: GP de Las Vegas · Práctica 1: la tabla oficial tiene filas pero ninguna coincide con el formato esperado",
     "Se conservaron resultados de 6 sesiones que las fuentes dejaron de traer"
