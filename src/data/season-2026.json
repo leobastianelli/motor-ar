@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T22:24:25.016Z",
+  "generatedAt": "2026-12-08T21:07:48.060Z",
   "events": [
     {
       "id": "tcm-2026-1",
@@ -242417,7 +242417,97 @@
           "name": "Clasificación",
           "start": "2026-12-05T12:00:00-03:00",
           "timeKnown": false,
-          "durationMin": 10
+          "durationMin": 10,
+          "results": [
+            {
+              "pos": 1,
+              "number": "6",
+              "driver": "Franco Ledesma",
+              "team": "Werner Competición",
+              "gap": "1:27.643"
+            },
+            {
+              "pos": 2,
+              "number": "5",
+              "driver": "Ignacio Monti",
+              "team": "Aimar Motorsport",
+              "gap": "+0.085"
+            },
+            {
+              "pos": 3,
+              "number": "7",
+              "driver": "Lautaro Videla",
+              "team": "Martinez Competicion",
+              "gap": "+0.145"
+            },
+            {
+              "pos": 4,
+              "number": "99",
+              "driver": "Juan Pablo Leonardelli",
+              "team": "Werner Competición",
+              "gap": "+0.165"
+            },
+            {
+              "pos": 5,
+              "number": "8",
+              "driver": "Federico Piper",
+              "team": "Werner Competición",
+              "gap": "+0.407"
+            },
+            {
+              "pos": 6,
+              "number": "33",
+              "driver": "Audisio Salvador",
+              "team": "Werner Competición",
+              "gap": "+0.567"
+            },
+            {
+              "pos": 7,
+              "number": "1",
+              "driver": "Valentino Alaux",
+              "team": "Werner Competición",
+              "gap": "+0.709"
+            },
+            {
+              "pos": 8,
+              "number": "95",
+              "driver": "Morena Moix",
+              "team": "",
+              "gap": "+0.729"
+            },
+            {
+              "pos": 9,
+              "number": "54",
+              "driver": "Mariano Morini",
+              "team": "",
+              "gap": "+0.791"
+            },
+            {
+              "pos": 10,
+              "number": "116",
+              "driver": "Volpi Simon",
+              "team": "",
+              "gap": "+0.926"
+            },
+            {
+              "pos": 11,
+              "number": "36",
+              "driver": "Ignacio Sachs",
+              "team": "Werner Competición",
+              "gap": "+1.272"
+            },
+            {
+              "pos": 12,
+              "number": "88",
+              "driver": "Delfina Villaberde",
+              "team": "Aimar Motorsport",
+              "gap": "+3.015"
+            }
+          ],
+          "resultsSource": {
+            "name": "Fórmula 2 Argentina · resultados oficiales",
+            "url": "https://formula2.com.ar/fecha-12-2026/"
+          }
         },
         {
           "id": "f2-arg-2026-12-serie",
@@ -242425,7 +242515,109 @@
           "name": "Carrera clasificatoria",
           "start": "2026-12-05T12:00:00-03:00",
           "timeKnown": false,
-          "durationMin": 10
+          "durationMin": 10,
+          "results": [
+            {
+              "pos": 1,
+              "number": "6",
+              "driver": "Franco Ledesma",
+              "team": "Werner Competición",
+              "gap": "10:18.085",
+              "laps": 7
+            },
+            {
+              "pos": 2,
+              "number": "5",
+              "driver": "Ignacio Monti",
+              "team": "Aimar Motorsport",
+              "gap": "+0.452",
+              "laps": 7
+            },
+            {
+              "pos": 3,
+              "number": "99",
+              "driver": "Juan Pablo Leonardelli",
+              "team": "Werner Competición",
+              "gap": "+3.492",
+              "laps": 7
+            },
+            {
+              "pos": 4,
+              "number": "7",
+              "driver": "Lautaro Videla",
+              "team": "Martinez Competicion",
+              "gap": "+4.404",
+              "laps": 7
+            },
+            {
+              "pos": 5,
+              "number": "8",
+              "driver": "Federico Piper",
+              "team": "Werner Competición",
+              "gap": "+4.641",
+              "laps": 7
+            },
+            {
+              "pos": 6,
+              "number": "95",
+              "driver": "Morena Moix",
+              "team": "",
+              "gap": "+5.618",
+              "laps": 7
+            },
+            {
+              "pos": 7,
+              "number": "1",
+              "driver": "Valentino Alaux",
+              "team": "Werner Competición",
+              "gap": "+8.480",
+              "laps": 7
+            },
+            {
+              "pos": 8,
+              "number": "36",
+              "driver": "Ignacio Sachs",
+              "team": "Werner Competición",
+              "gap": "+8.841",
+              "laps": 7
+            },
+            {
+              "pos": 9,
+              "number": "116",
+              "driver": "Volpi Simon",
+              "team": "",
+              "gap": "+8.903",
+              "laps": 7
+            },
+            {
+              "pos": 10,
+              "number": "54",
+              "driver": "Mariano Morini",
+              "team": "",
+              "gap": "+8.916",
+              "laps": 7
+            },
+            {
+              "pos": 11,
+              "number": "88",
+              "driver": "Delfina Villaberde",
+              "team": "Aimar Motorsport",
+              "gap": "+22.434",
+              "laps": 7
+            },
+            {
+              "pos": 12,
+              "number": "33",
+              "driver": "Audisio Salvador",
+              "team": "Werner Competición",
+              "gap": "+1 vuelta",
+              "laps": 6
+            }
+          ],
+          "resultsSource": {
+            "name": "Fórmula 2 Argentina · resultados oficiales",
+            "url": "https://formula2.com.ar/fecha-12-2026/"
+          }
         },
         {
           "id": "f2-arg-2026-12-final",
@@ -242433,7 +242625,109 @@
           "name": "Final",
           "start": "2026-12-06T12:00:00-03:00",
           "timeKnown": false,
-          "durationMin": 20
+          "durationMin": 20,
+          "results": [
+            {
+              "pos": 1,
+              "number": "5",
+              "driver": "Ignacio Monti",
+              "team": "Aimar Motorsport",
+              "gap": "17:44.694",
+              "laps": 12
+            },
+            {
+              "pos": 2,
+              "number": "99",
+              "driver": "Juan Pablo Leonardelli",
+              "team": "Werner Competición",
+              "gap": "+0.512",
+              "laps": 12
+            },
+            {
+              "pos": 3,
+              "number": "7",
+              "driver": "Lautaro Videla",
+              "team": "Martinez Competicion",
+              "gap": "+6.476",
+              "laps": 12
+            },
+            {
+              "pos": 4,
+              "number": "54",
+              "driver": "Mariano Morini",
+              "team": "",
+              "gap": "+10.127",
+              "laps": 12
+            },
+            {
+              "pos": 5,
+              "number": "95",
+              "driver": "Morena Moix",
+              "team": "",
+              "gap": "+31.870",
+              "laps": 12
+            },
+            {
+              "pos": 6,
+              "number": "88",
+              "driver": "Delfina Villaberde",
+              "team": "Aimar Motorsport",
+              "gap": "+34.241",
+              "laps": 12
+            },
+            {
+              "pos": 7,
+              "number": "36",
+              "driver": "Ignacio Sachs",
+              "team": "Werner Competición",
+              "gap": "+1:04.773",
+              "laps": 12
+            },
+            {
+              "pos": 8,
+              "number": "1",
+              "driver": "Valentino Alaux",
+              "team": "Werner Competición",
+              "gap": "+1 vuelta",
+              "laps": 11
+            },
+            {
+              "pos": 9,
+              "number": "33",
+              "driver": "Audisio Salvador",
+              "team": "Werner Competición",
+              "gap": "+2 vueltas",
+              "laps": 10
+            },
+            {
+              "pos": 10,
+              "number": "6",
+              "driver": "Franco Ledesma",
+              "team": "Werner Competición",
+              "gap": "+6 vueltas",
+              "laps": 6
+            },
+            {
+              "pos": 11,
+              "number": "8",
+              "driver": "Federico Piper",
+              "team": "Werner Competición",
+              "gap": "+6 vueltas",
+              "laps": 6
+            },
+            {
+              "pos": 12,
+              "number": "116",
+              "driver": "Volpi Simon",
+              "team": "",
+              "gap": "+7 vueltas",
+              "laps": 5
+            }
+          ],
+          "resultsSource": {
+            "name": "Fórmula 2 Argentina · resultados oficiales",
+            "url": "https://formula2.com.ar/fecha-12-2026/"
+          }
         }
       ],
       "source": "Fórmula 2 Argentina (formula2.com.ar)"
@@ -243843,7 +244137,7 @@
       },
       {
         "pos": 4,
-        "driver": "Juan P. Leonardelli",
+        "driver": "Juan Pablo Leonardelli",
         "team": "Werner Competición",
         "points": 286,
         "wins": 1
@@ -243863,7 +244157,7 @@
       },
       {
         "pos": 7,
-        "driver": "Salvador Audisio",
+        "driver": "Audisio Salvador",
         "team": "Werner Competición",
         "points": 219
       },
@@ -243893,7 +244187,7 @@
       },
       {
         "pos": 12,
-        "driver": "Moix Morena",
+        "driver": "Morena Moix",
         "team": "",
         "points": 98
       },
@@ -249824,7 +250118,7 @@
     }
   },
   "failures": [
-    "F1: No se pudo descargar https://api.jolpi.ca/ergast/f1/2026/10/driverstandings.json?limit=40: HTTP 429 (sin content-type)",
+    "F1: No se pudo descargar https://api.jolpi.ca/ergast/f1/2026/7/driverstandings.json?limit=40: HTTP 429 (sin content-type)",
     "F2: Sección no encontrada: Race calendar",
     "F1 oficial: GP de Las Vegas · Práctica 1: la tabla oficial tiene filas pero ninguna coincide con el formato esperado",
     "Se conservaron resultados de 6 sesiones que las fuentes dejaron de traer"

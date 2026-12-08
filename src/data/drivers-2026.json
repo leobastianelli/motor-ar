@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T19:38:28.910Z",
+  "generatedAt": "2026-12-08T21:07:51.543Z",
   "drivers": [
     {
       "key": "adrian canavesio",
@@ -2315,7 +2315,7 @@
         "f2-arg": "Aimar Motorsport"
       },
       "firstSeen": "2026-03-28",
-      "lastSeen": "2026-10-25"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "a diego martinez",
@@ -3654,7 +3654,7 @@
         "f2-arg": "Werner Competición"
       },
       "firstSeen": "2026-03-07",
-      "lastSeen": "2026-10-25"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "federico saba",
@@ -4194,7 +4194,7 @@
         "f2-arg": "Werner Competición"
       },
       "firstSeen": "2026-03-07",
-      "lastSeen": "2026-10-25"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "franco melli",
@@ -5650,7 +5650,7 @@
         "f2-arg": "Aimar Motorsport"
       },
       "firstSeen": "2026-03-07",
-      "lastSeen": "2026-10-25"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "ignacio nieto",
@@ -5714,7 +5714,7 @@
         "f2-arg": "Werner Competición"
       },
       "firstSeen": "2026-03-07",
-      "lastSeen": "2026-10-25"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "ignacio vaira",
@@ -7653,7 +7653,7 @@
         "f2-arg": "Werner Competición"
       },
       "firstSeen": "2026-03-07",
-      "lastSeen": "2026-10-25"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "juan main pablo",
@@ -8096,7 +8096,7 @@
         "f2-arg": "Martinez Competicion"
       },
       "firstSeen": "2026-03-07",
-      "lastSeen": "2026-10-25"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "bonnin leandro",
@@ -9502,6 +9502,24 @@
       "lastSeen": "2026-08-16"
     },
     {
+      "key": "mariano morini",
+      "keys": [
+        "mariano morini"
+      ],
+      "slug": "mariano-morini",
+      "name": "Mariano Morini",
+      "aliases": [],
+      "series": [
+        "f2-arg"
+      ],
+      "numbers": {
+        "f2-arg": "54"
+      },
+      "teams": {},
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-06"
+    },
+    {
       "key": "mariano pernia",
       "keys": [
         "mariano pernia"
@@ -10787,7 +10805,7 @@
       },
       "teams": {},
       "firstSeen": "2026-07-11",
-      "lastSeen": "2026-10-25"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "cutro nadia",
@@ -12739,7 +12757,7 @@
         "f2-arg": "Werner Competición"
       },
       "firstSeen": "2026-03-07",
-      "lastSeen": "2026-10-25"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "ferretti sandro",
@@ -14360,7 +14378,7 @@
         "f2-arg": "Werner Competición"
       },
       "firstSeen": "2026-01-23",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "cardoso valentino",
@@ -14500,7 +14518,7 @@
         "tc-mouras": "Ford"
       },
       "firstSeen": "2026-02-28",
-      "lastSeen": "2026-10-25"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "belich walter",
