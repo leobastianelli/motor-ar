@@ -23,6 +23,8 @@ function Nombre({ champion }: { champion: Champion }) {
 
 /** Dónde y cuándo se definió: "Se consagró en la fecha 12 en Rosario · 25 de octubre". Lo que no sabemos, no se dice. */
 function dondeYCuando(c: Champion) {
+  // Derivado de la tabla sólo sabemos que terminó primero al cierre: pudo asegurarse el título antes, así que no se dice "se consagró".
+  if (c.origen === "tabla") return c.round ? `Campeón al cierre de la temporada, tras la fecha ${c.round}${c.city ? ` en ${c.city}` : ""}` : "Campeón al cierre de la temporada";
   const donde = c.round ? `Se consagró en la fecha ${c.round}${c.city ? ` en ${c.city}` : ""}` : "";
   const cuando = diaLargo(c.decidedAt);
   return donde ? `${donde} · ${cuando}` : `Definido el ${cuando}`;
