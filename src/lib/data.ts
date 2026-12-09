@@ -11,9 +11,10 @@ import { isProvisional } from "./provisorio.mjs";
 import { mergeSessionPatches } from "./sources/overrides.mjs";
 import { series, seriesById } from "@/data/series";
 import { dayKey } from "./format";
+import { campeonesDelAnio } from "./campeones.mjs";
 import { createTimeViews, eventStart, ms, weekendWindow } from "./tiempo.mjs";
 import { loadRawSeason, type RawSeason } from "./season-data";
-import type { Broadcast, CategoryHistory, Driver, RaceEvent, ResultRow, Series, Session, StandingRow } from "./types";
+import type { Broadcast, CategoryHistory, Champion, Driver, RaceEvent, ResultRow, Series, Session, StandingRow } from "./types";
 
 // Capa de acceso a datos. Lo estático (categorías, pilotos, archivo) se lee directo; la temporada se carga con
 // getSeason(), que en producción se mantiene al día desde las fuentes.
@@ -156,6 +157,17 @@ const OVERRIDES = ((manualOverrides as unknown as { events?: Record<string, Manu
 const EXTRA_EVENTS = ((manualOverrides as unknown as { newEvents?: RawEvent[] }).newEvents ?? []) as RawEvent[];
 /** Campeonatos cargados a mano (p. ej. la tabla oficial publicada en redes cuando ninguna fuente abierta está al día). */
 const MANUAL_STANDINGS = ((manualOverrides as unknown as { standings?: Record<string, { asOfRound: number; source: string; rows: Omit<StandingRow, "driverSlug">[] }> }).standings ?? {});
+
+/** Temporada de los campeones que se muestran. */
+export const CHAMPIONS_YEAR = 2026;
+/** Campeones cargados a mano, siempre con fuente (src/data/manual-overrides.json, clave `champions`). */
+type ManualChampion = Pick<Champion, "seriesId" | "year" | "clase" | "driver" | "team" | "decidedAt" | "anticipado"> & { source: { name: string; url: string } };
+const MANUAL_CHAMPIONS = ((manualOverrides as unknown as { champions?: ManualChampion[] }).champions ?? []) as ManualChampion[];
+/** Los campeones cargados a mano de un año (sin los derivados de la tabla: esos dependen de la temporada, ver `season.getChampions`). */
+export const getManualChampions = (year = CHAMPIONS_YEAR) => MANUAL_CHAMPIONS.filter((c) => c.year === year);
+/** El campeón cargado a mano de una categoría (y clase) en un año. */
+export const getManualChampion = (seriesId: string, year = CHAMPIONS_YEAR, clase?: string) =>
+  getManualChampions(year).find((c) => c.seriesId === seriesId && (c.clase ?? undefined) === clase);
 
 /** Carga manual (src/data/manual-overrides.json): completa o corrige una fecha sin tocar las fuentes. */
 function applyOverride(e: RawEvent): RawEvent {
@@ -347,6 +359,17 @@ export function createSeason(raw: RawSeason) {
     failures: raw.failures ?? [],
   });
 
+  /**
+   * Campeones de la temporada a `now`: los cargados a mano y, donde es seguro, los derivados de la tabla (src/lib/campeones.mjs). Un campeón
+   * derivado aparece apenas pasa la última sesión de la categoría y su tabla cubre la última fecha.
+   */
+  const getChampions = (now: string = getNow()): Champion[] =>
+    (campeonesDelAnio({ manual: getManualChampions(), year: CHAMPIONS_YEAR, now, series, events, standings, meta }) as Champion[]).map((c) => ({
+      ...c,
+      driverSlug: slugFor(c.driver) ?? INDEXED_SLUG_BY_KEY.get(driverKey(c.driver)),
+    }));
+  const getChampion = (seriesId: string, clase?: string, now?: string) => getChampions(now).find((c) => c.seriesId === seriesId && c.clase === clase);
+
   return {
     updatedAt: raw.generatedAt,
     /** Versión de la temporada que se sirve y de dónde salió (almacén, última vista o instantánea). */
@@ -368,6 +391,13 @@ export function createSeason(raw: RawSeason) {
         .sort((a, b) => series.findIndex((s) => s.id === a.seriesId) - series.findIndex((s) => s.id === b.seriesId));
     },
     getStandings,
+    getChampions,
+    getChampion,
+    /** Los títulos de un piloto (`keys`: las formas en que las fuentes escriben su nombre, `driverKey`). En un equipo o dupla ("A / B"), alcanza con que sea uno. */
+    getChampionsOfDriver: (keys: string[], now?: string) => {
+      const wanted = new Set(keys);
+      return getChampions(now).filter((c) => c.driver.split(" / ").some((p) => wanted.has(driverKey(p))));
+    },
     /** Campeonato de una clase de una categoría con clases (p. ej. `getClassStanding("cordoba-pista", "tc4000")`). */
     getClassStanding: (seriesId: string, classId: string): ClassStanding | undefined => classStandings[seriesId]?.[classId],
     getClassStandings: (seriesId: string): ClassStanding[] => Object.values(classStandings[seriesId] ?? {}),

@@ -59,8 +59,18 @@ const carreraTerminada = (m) => m.fecha?.carrera?.estado === "terminada" || (m.s
  * @param {any} m momentoDeCategoria
  * @param {string} now ISO
  */
-export function tituloCategoria(series, year, m, now) {
+export function tituloCategoria(series, year, m, now, campeones = []) {
   const f = m.fecha;
+  // Con campeón decidido (y sin una fecha en curso, que es lo que se busca ese día), el título lo dice: "campeón TC Pista 2026" es lo que busca la gente.
+  if (campeones.length > 0 && m.modo !== "en-pista" && m.modo !== "finde") {
+    if (campeones.length === 1 && !campeones[0].clase) {
+      const c = campeones[0].driver;
+      return elegir(
+        combinar(nombres(series), [(n) => `${n} ${year}: ${c} campeón · calendario y resultados`, (n) => `${n} ${year}: ${c} campeón`, (n) => `${n} ${year}: ${apellido(c)} campeón`]),
+      );
+    }
+    return elegir(combinar(nombres(series), [(n) => `${n} ${year}: ya hay campeones · calendario y resultados`, (n) => `${n} ${year}: campeones y resultados`]));
+  }
   if (m.modo === "en-pista" && f) {
     const l = lugar(f);
     return elegir(
@@ -244,8 +254,18 @@ const ganadorCarrera = (f) => (f?.carrera?.estado === "terminada" && f.carrera.g
  * Descripción de una categoría o de una fecha (`m` es el momento de cualquiera de las dos).
  * `fallback` es el texto de siempre: se usa cuando el momento no aporta nada concreto.
  */
-export function descripcionMomento(series, m, /** @type {{ broadcasts?: { name: string }[], fallback?: string, fechaPropia?: boolean }} */ { broadcasts = [], fallback = "", fechaPropia = false } = {}) {
+export function descripcionMomento(series, m, /** @type {{ broadcasts?: { name: string }[], fallback?: string, fechaPropia?: boolean, campeones?: { driver: string, clase?: string, claseName?: string, year?: number }[] }} */ { broadcasts = [], fallback = "", fechaPropia = false, campeones = [] } = {}) {
   const f = m.fecha;
+  // Con campeón decidido, lo primero que dice la descripción es quién ganó el título (salvo una fecha en curso de otra temporada, que no es este caso).
+  if (campeones.length > 0 && !(m.modo === "en-pista" || m.modo === "finde" || fechaPropia)) {
+    const anio = campeones[0].year ?? 2026;
+    const dicho =
+      campeones.length === 1 && !campeones[0].clase
+        ? `${campeones[0].driver}, campeón ${anio} de ${series.name}.`
+        : `Campeones ${anio} de ${series.name}: ${campeones.map((c) => `${c.driver}${c.clase ? ` (${c.claseName ?? c.clase})` : ""}`).join(", ")}.`;
+    const resto = descripcionMomento(series, m, { broadcasts, fallback, fechaPropia });
+    return juntar([dicho, "Calendario, resultados y campeonato 2026.", resto]);
+  }
   const donde = dondeVerlo(broadcasts);
   const enCurso = m.modo === "en-pista" || m.modo === "finde" || fechaPropia;
   let partes = [];
@@ -273,7 +293,12 @@ export function descripcionMomento(series, m, /** @type {{ broadcasts?: { name: 
 }
 
 /** Descripción de la ficha de un piloto: lo que hizo esta fecha y lo que le queda, o su próxima fecha. */
-export function descripcionPiloto(name, m, /** @type {{ broadcasts?: { name: string }[], fallback?: string, corre?: boolean }} */ { broadcasts = [], fallback = "", corre = false } = {}) {
+export function descripcionPiloto(name, m, /** @type {{ broadcasts?: { name: string }[], fallback?: string, corre?: boolean, titulos?: string[] }} */ { broadcasts = [], fallback = "", corre = false, titulos = [] } = {}) {
+  // `titulos`: "campeón 2026 de TC Pista". Va primero, salvo en el finde de una fecha suya (ahí manda lo que está pasando).
+  if (titulos.length > 0 && !(corre && m.fecha && (m.modo === "finde" || m.modo === "en-pista"))) {
+    const resto = descripcionPiloto(name, m, { broadcasts, fallback, corre });
+    return juntar([`${name}, ${titulos.join(" y ")}.`, ...(resto ? resto.split(/(?<=\.)\s+/) : [])]);
+  }
   const f = m.fecha;
   if (!f || !corre) return fallback;
   const donde = dondeVerlo(broadcasts);

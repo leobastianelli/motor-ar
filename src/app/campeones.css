@@ -1,0 +1,130 @@
+/*
+ * Campeones de la temporada (src/components/campeones.tsx): la franja de la categoría, la insignia de la ficha del piloto y la sección de la home.
+ * Todo sale de tokens.css; las reglas cuelgan de `main` para ganarle a globals.css sin !important.
+ */
+
+/* Franja de la categoría: panel oscuro con corte en diagonal, el nombre en grande y de dónde sale el dato. */
+main .champion-band {
+  padding-block: var(--s-5);
+  background: var(--panel);
+  color: var(--on-panel);
+  clip-path: var(--cut-corner);
+  border-left: 4px solid var(--cat, var(--accent));
+}
+main .champion-band .champion-kicker {
+  font-size: var(--fs-12);
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+main .champion-band ul {
+  display: grid;
+  gap: var(--s-5);
+  margin-top: var(--s-3);
+  list-style: none;
+  padding: 0;
+}
+main .champion-band h2 {
+  font: 900 italic clamp(26px, 5vw, 40px) / 1.1 var(--font-display);
+  font-stretch: var(--wide);
+  overflow-wrap: anywhere;
+}
+main .champion-band h2 a {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: var(--accent);
+  text-underline-offset: 6px;
+}
+main .champion-band h2 span {
+  font-weight: 800;
+  font-style: normal;
+  font-size: 0.55em;
+  color: var(--on-panel-muted);
+}
+main .champion-band p {
+  margin-top: var(--s-2);
+  font-size: var(--fs-14);
+  line-height: 1.5;
+  color: var(--on-panel-muted);
+}
+main .champion-band .champion-source a {
+  color: var(--accent);
+  text-underline-offset: 3px;
+}
+
+/* Insignia de la ficha del piloto: "Campeón 2026 de TC Pista", con el color de la categoría en un filete. */
+main .champion-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-2);
+  margin-top: var(--s-3);
+  padding: 0;
+  list-style: none;
+}
+main .champion-badges li {
+  border-left: 4px solid var(--cat, var(--accent));
+  background: var(--surface);
+  color: var(--fg);
+}
+main .champion-badges a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 var(--s-4);
+  font: 800 var(--fs-14) / 1.2 var(--font-display);
+  font-stretch: var(--wide);
+  color: inherit;
+  text-decoration: none;
+}
+main .champion-badges a:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+/* Home: una fila por campeón (categoría → piloto). */
+.home-champion-list {
+  display: grid;
+  gap: 0;
+  padding: 0;
+  list-style: none;
+}
+@media (min-width: 801px) {
+  .home-champion-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: var(--s-6);
+  }
+}
+.home-champion-list li {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  grid-template-areas:
+    "code cat"
+    "code name";
+  column-gap: var(--s-3);
+  align-items: center;
+  min-height: 56px;
+  padding-block: var(--s-3);
+  border-bottom: 1px solid var(--line);
+}
+.home-champion-list .home-code-link {
+  grid-area: code;
+}
+.home-champion-cat {
+  grid-area: cat;
+  font-size: var(--fs-13);
+  color: var(--fg-muted);
+}
+.home-champion-name {
+  grid-area: name;
+  font: 800 var(--fs-18) / 1.2 var(--font-display);
+  font-stretch: var(--wide);
+}
+.home-champion-name a {
+  color: var(--fg);
+  text-decoration: none;
+}
+.home-champion-name a:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}

@@ -225,3 +225,39 @@ test("horarios: ningún título pasa el largo", () => {
     }
   }
 });
+
+// ——— Campeón decidido: el título y la descripción lo dicen.
+test("categoría con campeón: el título y la descripción nombran al campeón", () => {
+  const TCP = { id: "tc-pista", name: "TC Pista", short: "TC Pista", scope: "nacional" };
+  const m = cat(MARTES, [madrid(ganaAntonelli), baku()]);
+  const titulo = tituloCategoria(TCP, 2026, m, MARTES, [{ driver: "Bautista Damiani" }]);
+  assert.ok(titulo.length <= TITULO_MAX, titulo);
+  assert.match(titulo, /^TC Pista 2026: Bautista Damiani campeón/);
+  const d = descripcionMomento(TCP, m, { fallback: "x", campeones: [{ driver: "Bautista Damiani" }] });
+  assert.match(d, /^Bautista Damiani, campeón 2026 de TC Pista\./);
+  assert.ok(d.length <= DESCRIPCION_MAX);
+});
+
+test("varios campeones (clases): no se elige uno", () => {
+  const TN = { id: "tn", name: "TN APAT", short: "TN", scope: "nacional" };
+  const m = cat(MARTES, [madrid(ganaAntonelli), baku()]);
+  const cs = [
+    { driver: "A B", clase: "clase3", claseName: "Clase 3" },
+    { driver: "C D", clase: "clase2", claseName: "Clase 2" },
+  ];
+  assert.match(tituloCategoria(TN, 2026, m, MARTES, cs), /ya hay campeones/);
+  assert.match(descripcionMomento(TN, m, { fallback: "x", campeones: cs }), /^Campeones 2026 de TN APAT: A B \(Clase 3\), C D \(Clase 2\)\./);
+});
+
+test("sin campeón, el título es el de siempre; una fecha en curso no se tapa con el campeón", () => {
+  assert.equal(tituloCategoria(F1, 2026, cat(MARTES, [madrid(ganaAntonelli), baku()]), MARTES, []), "Fórmula 1 2026: horarios, resultados y campeonato");
+  assert.match(tituloCategoria(F1, 2026, cat(SABADO), SABADO, [{ driver: "Z" }]), /^Fórmula 1 hoy: GP de Azerbaiyán/);
+});
+
+test("piloto campeón: la descripción lo dice primero; sin títulos queda igual", () => {
+  const m = momentoDePiloto([madrid(ganaAntonelli), baku()], MARTES, keys, {});
+  const d = descripcionPiloto("Franco Colapinto", m, { fallback: "Base.", corre: true, titulos: ["campeón 2026 de TC Pista"] });
+  assert.match(d, /^Franco Colapinto, campeón 2026 de TC Pista\./);
+  assert.equal(descripcionPiloto("X", m, { fallback: "Base.", corre: false, titulos: [] }), "Base.");
+  assert.match(descripcionPiloto("X", m, { fallback: "Base.", corre: false, titulos: ["campeón 2026 de F2"] }), /^X, campeón 2026 de F2\. Base\.$/);
+});

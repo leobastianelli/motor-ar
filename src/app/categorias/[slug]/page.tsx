@@ -4,6 +4,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { breadcrumb, itemListJsonLd, JsonLd, seasonEventSummary } from "@/components/json-ld";
 import { Avisar } from "@/components/avisar";
+import { ChampionBand } from "@/components/campeones";
 import { AgregarCalendario } from "@/components/agregar-calendario";
 import { CalendarioPlegable } from "@/components/calendario-plegable";
 import { Disputadas, FilaFecha, MomentoCategoria, ProximaFecha, UltimoResultado, type Transmisiones } from "@/components/en-vivo";
@@ -18,7 +19,7 @@ import { getPhoto } from "@/lib/photos";
 import { fmtDayNum, fmtMonthShort, fmtRange, surname } from "@/lib/format";
 import { descripcionMomento, tituloCategoria } from "@/lib/seo-titulos.mjs";
 import { OG_DEFAULTS } from "@/lib/site";
-import type { CategoryHistory, RaceEvent, StandingRow } from "@/lib/types";
+import type { CategoryHistory, Champion, RaceEvent, StandingRow } from "@/lib/types";
 import type { CSSProperties } from "react";
 
 // Lo que depende de la hora (el momento, el estado de cada sesión, cuántas fechas van, la próxima) se dibuja en el navegador con la hora real
@@ -40,8 +41,10 @@ export async function generateMetadata(props: PageProps<"/categorias/[slug]">): 
   const now = getNow();
   const momento = season.getMomentoCategoria(series.id, now);
   const fecha = momento.fecha ? season.getEvent(momento.fecha.id) : undefined;
-  const title = tituloCategoria(series, now.slice(0, 4), momento, now);
-  const description = descripcionMomento(series, momento, { broadcasts: fecha?.broadcasts, fallback });
+  // Con campeón decidido (cargado con fuente, o derivado de la tabla terminada), el título y la descripción lo dicen.
+  const campeones = season.getChampions(now).filter((c) => c.seriesId === series.id).map((c) => ({ driver: c.driver, clase: c.clase, claseName: series.classes?.find((x) => x.id === c.clase)?.name, year: c.year }));
+  const title = tituloCategoria(series, now.slice(0, 4), momento, now, campeones);
+  const description = descripcionMomento(series, momento, { broadcasts: fecha?.broadcasts, fallback, campeones });
   return { title, description, openGraph: { title, description, ...OG_DEFAULTS }, alternates: { canonical: `/categorias/${series.id}` } };
 }
 
@@ -84,11 +87,13 @@ function StandingRows({ rows, leaderRow }: { rows: StandingRow[]; leaderRow?: bo
   );
 }
 
-function History({ history }: { history: CategoryHistory }) {
+function History({ history, champions, classes }: { history: CategoryHistory; champions: Champion[]; classes?: { id: string; name: string }[] }) {
   const top = history.topChampions[0];
   const make = history.topMakes[0];
   const wins = history.winsLeaders?.[0];
-  const recent = [...history.champions].sort((a, b) => b.year - a.year).slice(0, 9);
+  // El campeón de la temporada que acaba de terminar va primero, con su fuente; el archivo sigue después (sin repetir el año).
+  const years = new Set(champions.map((c) => c.year));
+  const recent = [...history.champions].filter((c) => !years.has(c.year)).sort((a, b) => b.year - a.year).slice(0, Math.max(9 - champions.length, 6));
   const makeWord = history.makeLabel.startsWith("Marca") ? "Marca" : "Equipo";
 
   return (
@@ -151,6 +156,13 @@ function History({ history }: { history: CategoryHistory }) {
       <section className="section-block champions">
         <SectionTitle title="Campeones" />
         <div className="champion-years">
+          {champions.map((c) => (
+            <article key={`${c.year}-${c.driver}-${c.clase ?? ""}`}>
+              <time>{c.year}</time>
+              <strong>{c.driver}</strong>
+              <span>{[classes?.find((x) => x.id === c.clase)?.name ?? c.clase, c.team].filter(Boolean).join(" · ")}</span>
+            </article>
+          ))}
           {recent.map((c) => (
             <article key={`${c.year}-${c.driver}-${c.group ?? ""}`}>
               <time>{c.label ?? c.year}</time>
@@ -198,6 +210,9 @@ export default async function SeriesPage(props: PageProps<"/categorias/[slug]">)
   const seriesById = Object.fromEntries(getAllSeries().map((s) => [s.id, s]));
   // Categoría con clases (Córdoba Pista): el campeonato es uno por clase y vive en la página de cada clase.
   const clases = series.classes ?? [];
+  // Campeones decididos (cargados con fuente o derivados de la tabla terminada): ver src/lib/campeones.mjs. Uno por campeonato (uno por clase, si las hay).
+  const campeones = season.getChampions(now).filter((c) => c.seriesId === series.id);
+  const campeon = campeones.find((c) => !c.clase);
 
   return (
     <>
@@ -237,6 +252,7 @@ export default async function SeriesPage(props: PageProps<"/categorias/[slug]">)
         )}
       </section>
 
+      <ChampionBand champions={campeones} series={series} />
       <MomentoCategoria events={recorte} argentineSlugs={argentineSlugs} failures={season.failures} transmisiones={transmisiones} serverNow={now} simulated={simulated} />
       <AgregarCalendario kind="categoria" id={series.id} />
 
@@ -261,8 +277,20 @@ export default async function SeriesPage(props: PageProps<"/categorias/[slug]">)
         ) : (
           <>
             <div>
-              <span>Líder</span>
-              <strong>{leader ? surname(leader.driver) : "—"}</strong>
+              <span>{campeon ? `Campeón ${campeon.year}` : "Líder"}</span>
+              <strong>
+                {campeon ? (
+                  campeon.driverSlug ? (
+                    <Link href={`/pilotos/${campeon.driverSlug}`}>{surname(campeon.driver)}</Link>
+                  ) : (
+                    surname(campeon.driver)
+                  )
+                ) : leader ? (
+                  surname(leader.driver)
+                ) : (
+                  "—"
+                )}
+              </strong>
               {meta.standingsLabel && <small>{meta.standingsLabel}</small>}
             </div>
             <div>
@@ -295,7 +323,9 @@ export default async function SeriesPage(props: PageProps<"/categorias/[slug]">)
                       <ClassSeal clase={c} />
                       <strong>{c.name}</strong>
                     </span>
-                    {top ? (
+                    {campeones.find((x) => x.clase === c.id) ? (
+                      <b>Campeón {campeones.find((x) => x.clase === c.id)!.driver}</b>
+                    ) : top ? (
                       <b>
                         Lidera {top.driver} · {top.points} pts
                       </b>
@@ -397,7 +427,13 @@ export default async function SeriesPage(props: PageProps<"/categorias/[slug]">)
                   <Link href={`/pilotos/${d.slug}`} className="list-link">
                     <strong>{d.name}</strong>
                     <span>{d.team}</span>
-                    <em>{pos ? `${pos.position}.º en ${pos.clase ? `la ${pos.clase}` : "el campeonato"} · ${pos.points} pts` : "Sin posición en el campeonato todavía"}</em>
+                    <em>
+                      {campeones.some((x) => x.driverSlug === d.slug && !x.clase)
+                        ? `Campeón ${campeones[0].year}${pos ? ` · ${pos.points} pts` : ""}`
+                        : pos
+                          ? `${pos.position}.º en ${pos.clase ? `la ${pos.clase}` : "el campeonato"} · ${pos.points} pts`
+                          : "Sin posición en el campeonato todavía"}
+                    </em>
                     <UltimoResultado candidatos={ultimos} serverNow={now} simulated={simulated} />
                   </Link>
                 </li>
@@ -410,7 +446,7 @@ export default async function SeriesPage(props: PageProps<"/categorias/[slug]">)
       <NotesBlock notas={await notesForSeries(series.id)} title={`Notas de ${series.short}`} />
 
       {history ? (
-        <History history={history} />
+        <History history={history} champions={campeones} classes={series.classes} />
       ) : (
         <section className="history-stats">
           <div className="section-block">

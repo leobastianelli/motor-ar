@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import "./home.css";
 import { HomeView, type PortadaDriver } from "@/components/home-view";
+import { HomeChampions } from "@/components/campeones";
 import { noteDate } from "@/components/notas";
 import { HCode, HTitle } from "@/components/home-parts";
 import { getAllSeries, getDriversAbroad, getNow, getSeason, getSeries, isSimulatedNow, seriesParaElNavegador, seriesTier } from "@/lib/data";
@@ -71,6 +72,7 @@ export default async function Home() {
           </Link>
         </nav>
       }
+      campeones={<HomeChampions champions={season.getChampions(now)} seriesById={allSeries} />}
       notas={
         latestNotes.length > 0 && (
           <section id="notas" className="home-section home-notes" aria-labelledby="notas-title">

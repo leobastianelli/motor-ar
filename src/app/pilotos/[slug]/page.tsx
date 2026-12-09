@@ -5,9 +5,10 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { CSSProperties } from "react";
 import { MomentoDelPiloto, ProximaDelPiloto, type Transmisiones } from "@/components/en-vivo";
+import { ChampionBadges } from "@/components/campeones";
 import { CategoryLabel, PhotoCredit, SectionTitle } from "@/components/pista";
 import { colapintoData, finishLabel, quotes, raceCode, raceName, recentMilestones, statusLabel, type ColapintoData } from "@/lib/colapinto";
-import { getAllDrivers, getDriver, getIndexedDriver, getNow, getSeason, getSeries, isSimulatedNow, type Season } from "@/lib/data";
+import { getAllDrivers, getAllSeries, getDriver, getIndexedDriver, getNow, getSeason, getSeries, isSimulatedNow, type Season } from "@/lib/data";
 import { fmtDayNum, fmtDayShort, fmtMonthShort } from "@/lib/format";
 import { NotesBlock } from "@/components/notas";
 import { notesForDriver } from "@/lib/notas";
@@ -19,7 +20,7 @@ import { descripcionPiloto, tituloPiloto } from "@/lib/seo-titulos.mjs";
 import { OG_DEFAULTS } from "@/lib/site";
 import { fechasDeCategoria } from "@/lib/snapshot.mjs";
 import type { IndexedDriver } from "@/lib/data";
-import type { Driver } from "@/lib/types";
+import type { Champion, Driver } from "@/lib/types";
 
 // Lo que depende de la hora (el momento del piloto con su fila en cada sesión, "próxima sesión") se dibuja en el navegador con la hora real
 // (src/components/en-vivo.tsx): la regeneración por tiempo puede ser lenta. Los datos nuevos invalidan la página por evento (/api/refresh).
@@ -52,9 +53,18 @@ export async function generateMetadata(props: PageProps<"/pilotos/[slug]">): Pro
   const corre = curated ? Boolean(curated.team) || momento.participa : momento.participa;
   const fecha = momento.fecha ? season.getEvent(momento.fecha.id) : undefined;
   const title = tituloPiloto(name, now.slice(0, 4), momento, now, corre);
-  const description = descripcionPiloto(name, momento, { broadcasts: fecha?.broadcasts, fallback, corre });
+  const titulos = season.getChampionsOfDriver(keys, now).map((c) => tituloDe(c));
+  const description = descripcionPiloto(name, momento, { broadcasts: fecha?.broadcasts, fallback, corre, titulos });
   return { title, description, openGraph: { title, description, ...OG_DEFAULTS }, alternates: { canonical: `/pilotos/${slug}` } };
 }
+
+/** "campeón 2026 de TC Pista" (con la clase, si la categoría las tiene): para la descripción de buscadores. */
+function tituloDe(c: Champion) {
+  const s = getSeries(c.seriesId);
+  const clase = s?.classes?.find((x) => x.id === c.clase)?.name;
+  return `campeón ${c.year} de ${s?.name ?? c.seriesId}${clase ? ` (${clase})` : ""}`;
+}
+const seriesPorId = () => Object.fromEntries(getAllSeries().map((x) => [x.id, x]));
 
 const RACES = new Set(["final", "carrera", "sprint"]);
 
@@ -71,11 +81,14 @@ function indexedSummary(entry: IndexedDriver, season: Season) {
   const number = entry.numbers[main.id];
   const team = entry.teams[main.id];
   const standing = season.getDriverStanding(main.id, keys);
+  const titulo = season.getChampionsOfDriver(keys).find((c) => c.seriesId === main.id);
   const others = ids.slice(1).map((id) => getSeries(id)?.name).filter(Boolean);
   return [
     `${entry.name} corre en ${main.name}${number ? ` con el número ${number}` : ""}${team ? `, con ${team}` : ""}.`,
     s && !main.partialResults ? `En 2026 lleva ${count(s.races, "carrera", "carreras")}, ${count(s.wins, "victoria", "victorias")} y ${count(s.podiums, "podio", "podios")}${s.best ? `; su mejor resultado es un ${s.best}.º puesto` : ""}.` : "",
-    standing
+    titulo
+      ? `Es el ${tituloDe(titulo)}.`
+      : standing
       ? standing.classLabel
         ? `En el campeonato de su clase va ${standing.pos}.º con ${standing.points} puntos (${standing.classLabel}).`
         : `Está ${standing.pos}.º en el campeonato${standing.classId ? ` de ${main.classes?.find((c) => c.id === standing.classId)?.name ?? "su clase"}` : ""} con ${standing.points} puntos.`
@@ -119,6 +132,7 @@ async function IndexedDriverPage({ slug }: { slug: string }) {
             {entry.name}
             {entry.numbers[main.id] && <span className="hero-date">#{entry.numbers[main.id]}</span>}
           </h1>
+          <ChampionBadges champions={season.getChampionsOfDriver(entry.keys ?? [entry.key])} seriesById={seriesPorId()} />
           <p className="driver-auto-summary">{indexedSummary(entry, season)}</p>
         </div>
       </section>
@@ -163,9 +177,11 @@ function SeasonBlocks({ keys, season }: { keys: string[]; season: Season }) {
         const standing = season.getDriverStanding(id, keys);
         // En una categoría con clases, el campeonato es el de su clase; si la clase no tiene tabla publicada, lo dice.
         const claseName = standing?.classId ? series.classes?.find((c) => c.id === standing.classId)?.name : undefined;
+        // Campeón de la categoría: "Campeón", no "1.º en el campeonato".
+        const campeon = season.getChampionsOfDriver(keys).some((c) => c.seriesId === id && !c.clase);
         const campeonato = [
           "Campeonato",
-          standing ? `${standing.pos}.º` : "—",
+          campeon ? "Campeón" : standing ? `${standing.pos}.º` : "—",
           standing ? `${standing.points} pts${standing.classLabel ? ` · ${standing.classLabel}` : claseName ? ` · ${claseName}` : ""}` : series.classes?.length ? "Sin campeonato publicado" : "",
         ];
         const byEvent = Map.groupBy(
@@ -425,6 +441,7 @@ export default async function DriverPage(props: PageProps<"/pilotos/[slug]">) {
   const isColapinto = driver.slug === "franco-colapinto";
   const data = isColapinto ? colapintoData(season) : null;
   const years = age(driver.born, now);
+  const titulos = season.getChampionsOfDriver(driverKeys(driver), now);
 
   const stages = data
     ? data.careerStages()
@@ -445,8 +462,10 @@ export default async function DriverPage(props: PageProps<"/pilotos/[slug]">) {
   } else {
     const standing = season.getStandingPosition(driver);
     const enClase = season.getClassChampionships(driver)[0];
+    // Campeón de su categoría: la cinta dice "Campeón", no "1.º en el campeonato".
+    const titulo = titulos.find((c) => c.seriesId === driver.seriesId && !c.clase);
     ribbon = [
-      { label: "Campeonato", value: standing ? `${standing.position}.º` : "—", note: standing?.label },
+      { label: "Campeonato", value: titulo ? "Campeón" : standing ? `${standing.position}.º` : "—", note: titulo ? String(titulo.year) : standing?.label },
       { label: "Puntos", value: standing ? String(standing.points) : "—" },
       // Victorias contadas desde los resultados de la temporada, igual que en los bloques de abajo.
       { label: "Victorias", value: series.partialResults ? "—" : String(season.getDriverSeason({ key: "", keys: [driver.name, ...(driver.aliases ?? [])].map((n) => driverKey(n)) }).bySeries[driver.seriesId]?.wins ?? 0), note: series.partialResults ? "sin la temporada completa" : enClase ? `en la ${enClase.class}` : undefined },
@@ -496,6 +515,7 @@ export default async function DriverPage(props: PageProps<"/pilotos/[slug]">) {
             <br />
             {driver.name.split(" ").slice(1).join(" ")}
           </h1>
+          <ChampionBadges champions={titulos} seriesById={seriesPorId()} />
           {driver.number !== undefined && <b className="mega-number">{driver.number}</b>}
         </div>
         <NextRace driver={driver} now={now} season={season} />

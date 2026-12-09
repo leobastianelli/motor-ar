@@ -207,3 +207,26 @@ export interface CategoryHistory {
   makeLabel: string;
   topMakes: { name: string; titles: number }[];
 }
+
+/** Campeón de una temporada (src/lib/campeones.mjs). `origen`: "manual" cargado con fuente a mano, "tabla" derivado del campeonato terminado. */
+export interface Champion {
+  seriesId: string;
+  year: number;
+  /** Sólo en categorías con clases (TN, Córdoba Pista, copas del GT3). */
+  clase?: string;
+  driver: string;
+  driverSlug?: string;
+  team?: string;
+  /** Día en que se definió (ISO). */
+  decidedAt: string;
+  /** Se definió antes de la última fecha. */
+  anticipado?: boolean;
+  origen: "manual" | "tabla";
+  /** Sólo en los manuales: de dónde sale. */
+  source?: { name: string; url: string };
+  /** La fecha en que se definió, si se puede deducir. */
+  eventId?: string;
+  round?: number;
+  city?: string;
+  circuit?: string;
+}
