@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T21:07:48.060Z",
+  "generatedAt": "2026-12-09T23:53:50.192Z",
   "events": [
     {
       "id": "tcm-2026-1",
@@ -244434,14 +244434,14 @@
         "pos": 2,
         "driver": "Gabriel Gandulia",
         "team": "",
-        "points": 502.8,
+        "points": 502.75,
         "wins": 1
       },
       {
         "pos": 3,
         "driver": "Benjamin Ochoa",
         "team": "",
-        "points": 491.3,
+        "points": 491.25,
         "wins": 0
       },
       {
@@ -244455,7 +244455,7 @@
         "pos": 5,
         "driver": "Benjamín Antón",
         "team": "",
-        "points": 483.3,
+        "points": 483.25,
         "wins": 2
       },
       {
@@ -244476,14 +244476,14 @@
         "pos": 8,
         "driver": "Manuel Borgert",
         "team": "",
-        "points": 470.8,
+        "points": 470.75,
         "wins": 0
       },
       {
         "pos": 9,
         "driver": "Juan Sebastian Gallo",
         "team": "",
-        "points": 466.8,
+        "points": 466.75,
         "wins": 2
       },
       {
@@ -244511,7 +244511,7 @@
         "pos": 13,
         "driver": "Gustavo (h) Tadei",
         "team": "",
-        "points": 362.3,
+        "points": 362.25,
         "wins": 0
       },
       {
@@ -244532,7 +244532,7 @@
         "pos": 16,
         "driver": "Jaime Nicolas",
         "team": "",
-        "points": 182.3,
+        "points": 182.25,
         "wins": 0
       },
       {
@@ -244590,7 +244590,7 @@
         "pos": 4,
         "driver": "Santiago Arrigoni",
         "team": "",
-        "points": 354.5,
+        "points": 356.5,
         "wins": 1
       },
       {
@@ -244704,91 +244704,91 @@
         "pos": 1,
         "driver": "Iñaki Arrias",
         "team": "",
-        "points": 455,
+        "points": 420.5,
         "wins": 6
       },
       {
         "pos": 2,
         "driver": "Ignacio Lovich",
         "team": "",
-        "points": 439.5,
+        "points": 401.5,
         "wins": 1
       },
       {
         "pos": 3,
         "driver": "Ignacio Vilas",
         "team": "",
-        "points": 424,
-        "wins": 3
+        "points": 379.5,
+        "wins": 2
       },
       {
         "pos": 4,
         "driver": "Damian Pérez",
         "team": "",
-        "points": 420,
+        "points": 378,
         "wins": 1
       },
       {
         "pos": 5,
         "driver": "Bautista Roqueta",
         "team": "",
-        "points": 396,
+        "points": 364,
         "wins": 1
       },
       {
         "pos": 6,
         "driver": "Juan Conde",
         "team": "",
-        "points": 379.5,
+        "points": 347,
         "wins": 0
       },
       {
         "pos": 7,
         "driver": "Ignacio Quintana",
         "team": "",
-        "points": 373.5,
+        "points": 344,
         "wins": 0
       },
       {
         "pos": 8,
         "driver": "Hainze Dante Rubiera",
         "team": "",
-        "points": 287.5,
+        "points": 258.5,
         "wins": 0
       },
       {
         "pos": 9,
         "driver": "Facundo Ludueña",
         "team": "",
-        "points": 275.5,
+        "points": 248.5,
         "wins": 0
       },
       {
         "pos": 10,
         "driver": "Martín Taha",
         "team": "",
-        "points": 248,
+        "points": 223.5,
         "wins": 0
       },
       {
         "pos": 11,
         "driver": "Leonardo Forte",
         "team": "",
-        "points": 216.5,
+        "points": 193.5,
         "wins": 0
       },
       {
         "pos": 12,
-        "driver": "Daniel Faggiano",
+        "driver": "Juan José Suarez",
         "team": "",
-        "points": 125.5,
+        "points": 114.5,
         "wins": 0
       },
       {
         "pos": 13,
-        "driver": "Juan José Suarez",
+        "driver": "Daniel Faggiano",
         "team": "",
-        "points": 114.5,
+        "points": 100.5,
         "wins": 0
       },
       {
@@ -244800,44 +244800,44 @@
       },
       {
         "pos": 15,
-        "driver": "Etcheberry Mauricio",
+        "driver": "Mauricio Echeberry",
         "team": "—",
         "points": 48,
         "wins": 0
       },
       {
         "pos": 16,
-        "driver": "Ignacio Diaz",
-        "team": "",
-        "points": 44,
-        "wins": 0
-      },
-      {
-        "pos": 17,
         "driver": "Luca De Carlo",
         "team": "",
         "points": 35.5,
         "wins": 0
       },
       {
-        "pos": 18,
+        "pos": 17,
         "driver": "Lautaro Dominguez",
         "team": "",
         "points": 31,
         "wins": 0
       },
       {
-        "pos": 19,
+        "pos": 18,
         "driver": "Gabriel Villalba",
         "team": "",
         "points": 29,
         "wins": 0
       },
       {
-        "pos": 20,
+        "pos": 19,
         "driver": "Dino Di Palma",
         "team": "",
         "points": 23,
+        "wins": 0
+      },
+      {
+        "pos": 20,
+        "driver": "Ignacio Diaz",
+        "team": "",
+        "points": 22,
         "wins": 0
       }
     ],
@@ -249537,23 +249537,23 @@
       "clases": {
         "clase1": {
           "status": "sin-campeonato",
-          "reason": "Nuestro cálculo con el reglamento no coincide con la tabla oficial en 8 de las 8 fechas que ésta cubre (por ejemplo, el auto 172 de la fecha 1: 6 contra 0 puntos). La tabla oficial incluye ajustes que no figuran en las planillas, como invitados que no suman o exclusiones anunciadas aparte."
+          "reason": "Faltan los resultados de la final de la fecha 10 (se corrió el 06/12): el sitio oficial todavía no los publicó y sin ellos la tabla estaría atrasada."
         },
         "clase2": {
           "status": "sin-campeonato",
-          "reason": "Nuestro cálculo con el reglamento no coincide con la tabla oficial en 8 de las 8 fechas que ésta cubre (por ejemplo, el auto 28 de la fecha 1: 9 contra 1,5 puntos). La tabla oficial incluye ajustes que no figuran en las planillas, como invitados que no suman o exclusiones anunciadas aparte."
+          "reason": "Faltan los resultados de la final de la fecha 10 (se corrió el 06/12): el sitio oficial todavía no los publicó y sin ellos la tabla estaría atrasada."
         },
         "clase3": {
           "status": "sin-campeonato",
-          "reason": "Nuestro cálculo con el reglamento no coincide con la tabla oficial en 5 de las 8 fechas que ésta cubre (por ejemplo, el auto 69 de la fecha 2: 0 contra 2 puntos). La tabla oficial incluye ajustes que no figuran en las planillas, como invitados que no suman o exclusiones anunciadas aparte."
+          "reason": "Faltan los resultados de la final de la fecha 10 (se corrió el 06/12): el sitio oficial todavía no los publicó y sin ellos la tabla estaría atrasada."
         },
         "tc4000": {
           "status": "sin-campeonato",
-          "reason": "Nuestro cálculo con el reglamento no coincide con la tabla oficial en 7 de las 8 fechas que ésta cubre (por ejemplo, el auto 6 de la fecha 2: 0 contra 1 puntos). La tabla oficial incluye ajustes que no figuran en las planillas, como invitados que no suman o exclusiones anunciadas aparte."
+          "reason": "Faltan los resultados de la final de la fecha 10 (se corrió el 06/12): el sitio oficial todavía no los publicó y sin ellos la tabla estaría atrasada."
         },
         "fiat600": {
           "status": "sin-campeonato",
-          "reason": "Nuestro cálculo con el reglamento no coincide con la tabla oficial en 6 de las 8 fechas que ésta cubre (por ejemplo, el auto 8 de la fecha 1: 1,5 contra 1,13 puntos). La tabla oficial incluye ajustes que no figuran en las planillas, como invitados que no suman o exclusiones anunciadas aparte."
+          "reason": "Faltan los resultados de la final de la fecha 10 (se corrió el 06/12): el sitio oficial todavía no los publicó y sin ellos la tabla estaría atrasada."
         }
       }
     },
@@ -249609,7 +249609,7 @@
     },
     "tc-pista-mouras": {
       "standingsLabel": "Tabla oficial de la ACTC",
-      "standingsAsOfRound": 12,
+      "standingsAsOfRound": 11,
       "standingsSource": "https://actc.org.ar/tcpm/campeonato"
     },
     "tc-pick-up": {
@@ -250118,7 +250118,7 @@
     }
   },
   "failures": [
-    "F1: No se pudo descargar https://api.jolpi.ca/ergast/f1/2026/7/driverstandings.json?limit=40: HTTP 429 (sin content-type)",
+    "F1: No se pudo descargar https://api.jolpi.ca/ergast/f1/2026/9/driverstandings.json?limit=40: HTTP 429 (sin content-type)",
     "F2: Sección no encontrada: Race calendar",
     "F1 oficial: GP de Las Vegas · Práctica 1: la tabla oficial tiene filas pero ninguna coincide con el formato esperado",
     "Se conservaron resultados de 6 sesiones que las fuentes dejaron de traer"
