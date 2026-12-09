@@ -35,7 +35,7 @@ export type HomeMode = "live" | "weekend" | "results" | "midweek";
 export type PortadaDriver = { slug: string; name: string; number?: number; seriesId: string; team: string };
 
 type MomentRow = { key: string; label: string; body: ReactNode; live?: boolean };
-type SectionId = "live" | "recien" | "nuestros" | "agenda" | "resultados" | "viene" | "notas";
+type SectionId = "live" | "recien" | "nuestros" | "agenda" | "resultados" | "viene" | "notas" | "campeones";
 
 // El orden de la home depende del momento de la semana: primero lo que más probablemente se busca, pero siempre está todo.
 const ORDER: Record<HomeMode, SectionId[]> = {
@@ -61,6 +61,7 @@ export function HomeView({
   simulated,
   jump,
   notas: notasSection,
+  campeones: campeonesSection,
 }: {
   events: RaceEvent[];
   seriesById: Record<string, Series>;
@@ -76,6 +77,8 @@ export function HomeView({
   jump: ReactNode;
   /** "Lo que se dice" (no depende de la hora: se dibuja en el servidor). */
   notas: ReactNode;
+  /** "Campeones 2026" (no depende de la hora: se dibuja en el servidor; `null` si todavía no hay ninguno decidido). */
+  campeones?: ReactNode;
 }) {
   const now = useNow(serverNow, simulated);
   const tierOf = useMemo(() => (s: Series) => tiers[s.id] ?? 3, [tiers]);
@@ -202,7 +205,7 @@ export function HomeView({
   };
 
   // ——— Secciones ———
-  const sections: Record<Exclude<SectionId, "notas">, ReactNode> = {
+  const sections: Record<Exclude<SectionId, "notas" | "campeones">, ReactNode> = {
     live: live && (
       <section key="live" className="home-section home-live-wrap" aria-labelledby="live-title">
         <div className="home-live">
@@ -515,7 +518,15 @@ export function HomeView({
   };
 
   const notas: ReactNode = <Fragment key="notas">{notasSection}</Fragment>;
-  const all: Record<SectionId, ReactNode> = { ...sections, notas };
+  const campeones: ReactNode = <Fragment key="campeones">{campeonesSection}</Fragment>;
+  const all: Record<SectionId, ReactNode> = { ...sections, notas, campeones };
+
+  // Los campeones no desplazan lo del finde: sólo suben (justo después de lo que recién terminó) cuando entre semana no hay nada próximo cargado;
+  // con una fecha por delante o en curso, van al final, antes de las notas.
+  const orden: SectionId[] = ORDER[mode].filter((id) => id !== "notas");
+  const sinNadaProximo = mode === "midweek" && items.length === 0;
+  orden.splice(sinNadaProximo ? Math.min(1, orden.length) : orden.length, 0, "campeones");
+  orden.push("notas");
 
   return (
     <div className="home">
@@ -547,7 +558,7 @@ export function HomeView({
         </div>
         <Fragment key="jump">{jump}</Fragment>
       </section>
-      {ORDER[mode].map((id) => <Fragment key={id}>{all[id]}</Fragment>)}
+      {orden.map((id) => <Fragment key={id}>{all[id]}</Fragment>)}
     </div>
   );
 }

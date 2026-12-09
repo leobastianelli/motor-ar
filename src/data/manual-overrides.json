@@ -240,6 +240,8 @@
       ]
     }
   },
+  "_ayuda_champions": "Campeones de la temporada, cargados a mano. Una entrada por campeonato: { seriesId, year, clase? (sólo si hay un campeón por clase: el id de la clase de src/data/series.ts, como 'tc4000' en Córdoba Pista, o el nombre tal cual donde la categoría no las define, como 'Clase 3' en el TN), driver (como figura en nuestros datos), team?, decidedAt (día en que se definió, ISO: '2026-10-25'), anticipado? (true si se definió antes de la última fecha), source: { name, url } }. La fuente es OBLIGATORIA (https) y un test lo exige: sin fuente no se carga. Una carga manual siempre gana sobre el campeón que Fierros deriva solo de la tabla (src/lib/campeones.mjs, sólo en las categorías sin clases ni playoff). Verificá en la fuente oficial que el título esté matemática u oficialmente decidido antes de cargarlo.",
+  "champions": [],
   "_ayuda_standings": "Campeonato cargado a mano por categoría. 'asOfRound' es la última fecha que incluye: gana sobre la fuente automática sólo si la fuente no cubre más fechas. Cuando la fuente se ponga al día, se usa la fuente.",
   "standings": {
     "tc": {
