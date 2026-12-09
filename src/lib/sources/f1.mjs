@@ -88,8 +88,22 @@ const row = (r, gap) => ({
   grid: r.grid === undefined ? undefined : Number(r.grid),
 });
 
-export async function f1Season(io) {
-  const json = (path, revalidate = 900) => io.json(`${BASE}${path}`, { revalidate });
+// Jolpica limita las ráfagas y las 500 consultas por hora: ante un 429 esperamos y reintentamos en vez de rendirnos.
+const BACKOFF_MS = [4000, 10000, 20000];
+const PROGRESSION_GAP_MS = 400;
+const isRateLimited = (error) => /(^|[^0-9])429([^0-9]|$)/.test(String(error?.message ?? error));
+
+export async function f1Season(io, previous = { events: [], standings: {}, meta: {} }) {
+  const json = async (path, revalidate = 900) => {
+    for (let attempt = 0; ; attempt++) {
+      try {
+        return await io.json(`${BASE}${path}`, { revalidate });
+      } catch (error) {
+        if (!isRateLimited(error) || attempt >= BACKOFF_MS.length) throw error;
+        await io.sleep(BACKOFF_MS[attempt]);
+      }
+    }
+  };
 
   async function paged(path) {
     const byRound = new Map();
@@ -116,11 +130,32 @@ export async function f1Season(io) {
   const sprints = await paged("sprint");
   const standingsData = (await json("/driverstandings.json?limit=40")).MRData.StandingsTable.StandingsLists[0];
 
+  // Progresión del campeonato tras cada fecha. La tabla de una fecha ya corrida no cambia, así que se reutiliza la guardada y
+  // sólo se piden las que faltan (normalmente una). La última sale de la tabla principal, sin pedirla de nuevo. Si una consulta
+  // falla (429 incluido) se saltea esa fecha: la tabla principal fresca nunca se pierde por un error de la progresión.
+  const fmt = (list) => list.map((s) => ({ driver: fullName(s.Driver), pos: Number(s.position), points: Number(s.points) }));
+  const stored = new Map((previous.meta?.f1?.progression ?? []).map((p) => [p.round, p]));
+  const latest = Number(standingsData.round);
   const progression = [];
+  let requested = 0;
+  let rateLimited = false;
   for (const round of [...races.keys()].map(Number).sort((a, b) => a - b)) {
-    const list = (await json(`/${round}/driverstandings.json?limit=40`, 7 * 86400)).MRData.StandingsTable.StandingsLists[0];
-    if (list) progression.push({ round, standings: list.DriverStandings.map((s) => ({ driver: fullName(s.Driver), pos: Number(s.position), points: Number(s.points) })) });
-    await io.sleep(250);
+    if (round === latest) {
+      progression.push({ round, standings: fmt(standingsData.DriverStandings) });
+      continue;
+    }
+    if (stored.has(round)) {
+      progression.push(stored.get(round));
+      continue;
+    }
+    if (rateLimited) continue;
+    try {
+      if (requested++ > 0) await io.sleep(PROGRESSION_GAP_MS);
+      const list = (await json(`/${round}/driverstandings.json?limit=40`, 7 * 86400)).MRData.StandingsTable.StandingsLists[0];
+      if (list) progression.push({ round, standings: fmt(list.DriverStandings) });
+    } catch (error) {
+      if (isRateLimited(error)) rateLimited = true; // sin más intentos en esta corrida; se completa en la próxima
+    }
   }
 
   const events = schedule.map((race) => {
