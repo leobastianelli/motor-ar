@@ -12,7 +12,7 @@ import { fechasDeCategoria } from "@/lib/snapshot.mjs";
 import { driverKey } from "@/lib/sources/driver-index.mjs";
 import { allHorarioSlugs, horarioSeriesSlug, resolveHorario } from "@/lib/horarios";
 import { OG_DEFAULTS } from "@/lib/site";
-import { descripcionHorario, tituloHorario } from "@/lib/seo-titulos.mjs";
+import { cierreDeTemporada, descripcionHorario, juntar, tituloHorario } from "@/lib/seo-titulos.mjs";
 
 // La respuesta de arriba ("la próxima sesión es…") y el cronograma con el estado de cada sesión se calculan en el navegador con la hora real:
 // la regeneración por tiempo puede ser lenta. Los datos nuevos invalidan la página por evento (/api/refresh). El título, la descripción y los
@@ -51,19 +51,33 @@ export async function generateMetadata(props: PageProps<"/horarios/[slug]">): Pr
   if (!data) return { title: "Horarios" };
   const { series, driver, next, nextSession } = data;
   const fallback = series.scope === "internacional" ? `Horarios de ${series.name} en hora argentina y dónde verlo.` : `Horarios de ${series.name}: calendario, sesiones y dónde verlo.`;
+  const campeones = data.season
+    .getChampions(data.now)
+    .filter((c) => c.seriesId === series.id)
+    .map((c) => ({ driver: c.driver, clase: c.clase, claseName: series.classes?.find((x) => x.id === c.clase)?.name, year: c.year }));
   let title: string;
   let description: string;
   if (driver) {
     title = `A qué hora corre ${driver.name}: horario y dónde verlo`;
+    const standing = data.season.getStandingPosition(driver);
+    // Fuera de temporada (campeón cargado y ninguna fecha por delante): cómo terminó el piloto, en vez de una frase vacía.
+    const cierre =
+      !next && campeones.length > 0
+        ? juntar([
+            standing ? `${driver.name} cerró la temporada ${campeones[0].year} ${standing.position}.º en el campeonato de ${series.name}${standing.points ? ` con ${standing.points} puntos` : ""}.` : `${driver.name} corre en ${series.name}.`,
+            cierreDeTemporada(series, campeones),
+            `Los horarios ${campeones[0].year + 1} se publican apenas se confirme el calendario.`,
+          ])
+        : "";
     description = next && nextSession
       ? `${driver.name} corre en ${series.name}. Próxima fecha: ${next.name}, ${fmtRange(next.sessions[0].start, next.sessions.at(-1)!.start)}. ${nextSession.name} el ${when(nextSession)}. Todas las sesiones y dónde verlo.`
-      : fallback;
+      : cierre || fallback;
   } else {
     // Título y descripción de la categoría salen del momento (src/lib/seo-titulos.mjs), igual que /categorias.
     const momento = data.season.getMomentoCategoria(series.id, data.now);
     const fecha = momento.fecha ? data.season.getEvent(momento.fecha.id) : undefined;
     title = tituloHorario(series, momento);
-    description = descripcionHorario(series, momento, { broadcasts: fecha?.broadcasts, fallback });
+    description = descripcionHorario(series, momento, { broadcasts: fecha?.broadcasts, fallback, campeones });
   }
   return { title, description, openGraph: { title, description, ...OG_DEFAULTS }, alternates: { canonical: `/horarios/${slug}` } };
 }

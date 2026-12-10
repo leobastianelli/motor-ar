@@ -317,12 +317,19 @@ export function descripcionPiloto(name, m, /** @type {{ broadcasts?: { name: str
   return fallback;
 }
 
+/** "Temporada 2026 terminada: Antonelli, campeón." o, con clases, "…: campeones Canapino (Clase 3) y Vitar (Clase 2)." */
+export function cierreDeTemporada(series, campeones) {
+  const anio = campeones[0]?.year ?? 2026;
+  if (campeones.length === 1 && !campeones[0].clase) return `Temporada ${anio} terminada: ${campeones[0].driver}, campeón.`;
+  return `Temporada ${anio} terminada: campeones ${campeones.map((c) => `${c.driver}${c.clase ? ` (${c.claseName ?? c.clase})` : ""}`).join(", ")}.`;
+}
+
 /**
  * Descripción de la página de horarios de una categoría. Las horas salen de la próxima carrera (o de la primera sesión) y llevan "(hora argentina)" sólo si están confirmadas.
  * Si la fecha de este finde ya terminó y no hay otra cargada, no se inventa nada: queda el `fallback`.
  * Las nacionales no dicen "en Argentina" ni "hora argentina" de relleno: ya corren acá.
  */
-export function descripcionHorario(series, m, /** @type {{ broadcasts?: { name: string }[], fallback?: string }} */ { broadcasts = [], fallback = "" } = {}) {
+export function descripcionHorario(series, m, /** @type {{ broadcasts?: { name: string }[], fallback?: string, campeones?: { driver: string, clase?: string, claseName?: string, year?: number }[] }} */ { broadcasts = [], fallback = "", campeones = [] } = {}) {
   const f = m.fecha;
   const donde = dondeVerlo(broadcasts);
   const nac = esNacional(series);
@@ -337,6 +344,9 @@ export function descripcionHorario(series, m, /** @type {{ broadcasts?: { name: 
   } else if (m.proximaFecha) {
     const pf = m.proximaFecha;
     partes = [`${apertura} Próxima fecha: ${fechaDe(pf)}. ${carreraPendiente(pf) || `Empieza el ${cuando(pf.primeraSesion)}.`}`, cierreSesiones];
+  } else if (campeones.length > 0 && !enCurso) {
+    // Fuera de temporada: sólo con campeón cargado y ninguna fecha por delante se dice que terminó (una fuente que pierde fechas no alcanza).
+    partes = [`${apertura} ${cierreDeTemporada(series, campeones)}`, m.ultimaFecha ? `Última fecha, ${fechaCorta(m.ultimaFecha)}. ${ganadorCarrera(m.ultimaFecha)}`.trim() : "", `Los horarios ${(campeones[0].year ?? 2026) + 1} se publican apenas se confirme el calendario.`];
   }
   const sinHora = (t) => (nac ? t.replace(/ \(hora argentina\)/g, "") : t);
   return juntar(partes.map((p) => (p ? cierre(sinHora(p.replace(/\s+/g, " ")).trim()) : ""))) || fallback;
