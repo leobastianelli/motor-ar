@@ -178,7 +178,10 @@ function SeasonBlocks({ keys, season }: { keys: string[]; season: Season }) {
         // En una categoría con clases, el campeonato es el de su clase; si la clase no tiene tabla publicada, lo dice.
         const claseName = standing?.classId ? series.classes?.find((c) => c.id === standing.classId)?.name : undefined;
         // Campeón de la categoría: "Campeón", no "1.º en el campeonato".
-        const campeon = season.getChampionsOfDriver(keys).some((c) => c.seriesId === id && !c.clase);
+        // Con clase: vale si es la clase de su tabla, o si la categoría no define clases (TN: corre una sola, la del campeón cargado).
+        const campeon = season
+          .getChampionsOfDriver(keys)
+          .some((c) => c.seriesId === id && (!c.clase || !series.classes?.length || c.clase === standing?.classId));
         const campeonato = [
           "Campeonato",
           campeon ? "Campeón" : standing ? `${standing.pos}.º` : "—",
