@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import { momentoDeCategoria, momentoDeEvento, momentoDePiloto } from "./momento.mjs";
-import { descripcionHorario, descripcionMomento, descripcionPiloto, DESCRIPCION_MAX, TITULO_MAX, tituloCategoria, tituloEvento, diasDe, tituloHorario, tituloPiloto } from "./seo-titulos.mjs";
+import { cierreDeTemporada, descripcionHorario, descripcionMomento, descripcionPiloto, DESCRIPCION_MAX, TITULO_MAX, tituloCategoria, tituloEvento, diasDe, tituloHorario, tituloPiloto } from "./seo-titulos.mjs";
 import { driverKey } from "./sources/driver-index.mjs";
 
 const row = (pos, driver, extra = {}) => ({ pos, driver, team: "X", gap: "", ...extra });
@@ -260,4 +260,19 @@ test("piloto campeón: la descripción lo dice primero; sin títulos queda igual
   assert.match(d, /^Franco Colapinto, campeón 2026 de TC Pista\./);
   assert.equal(descripcionPiloto("X", m, { fallback: "Base.", corre: false, titulos: [] }), "Base.");
   assert.match(descripcionPiloto("X", m, { fallback: "Base.", corre: false, titulos: ["campeón 2026 de F2"] }), /^X, campeón 2026 de F2\. Base\.$/);
+});
+
+test("horarios fuera de temporada: con campeón y sin fechas por delante dice cómo terminó; sin campeón, nunca 'terminada'", () => {
+  const despues = "2026-12-20T15:00:00Z";
+  const m = momentoDeCategoria([madrid(ganaAntonelli)], despues, opts);
+  const d = descripcionHorario(F1, m, { fallback: "FALLBACK", campeones: [{ driver: "Andrea Kimi Antonelli", year: 2026 }] });
+  assert.match(d, /^Horarios de Fórmula 1 en Argentina\. Temporada 2026 terminada: Andrea Kimi Antonelli, campeón\./);
+  assert.match(d, /Última fecha, GP de España. Carrera: ganó Antonelli./);
+  assert.ok(d.length <= DESCRIPCION_MAX, `${d.length}`);
+  assert.equal(descripcionHorario(F1, m, { fallback: "FALLBACK" }), "FALLBACK");
+  const clases = cierreDeTemporada({ name: "TN" }, [{ driver: "Agustín Canapino", clase: "c3", claseName: "Clase 3", year: 2026 }, { driver: "Tomás Vitar", clase: "c2", claseName: "Clase 2", year: 2026 }]);
+  assert.equal(clases, "Temporada 2026 terminada: campeones Agustín Canapino (Clase 3), Tomás Vitar (Clase 2).");
+  // Con una fecha por delante (campeón anticipado), manda la próxima fecha.
+  const conProxima = momentoDeCategoria([madrid(ganaAntonelli), baku()], MARTES, opts);
+  assert.doesNotMatch(descripcionHorario(F1, conProxima, { fallback: "FALLBACK", campeones: [{ driver: "X", year: 2026 }] }), /terminada/);
 });
