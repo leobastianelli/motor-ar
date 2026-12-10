@@ -241,7 +241,89 @@
     }
   },
   "_ayuda_champions": "Campeones de la temporada, cargados a mano. Una entrada por campeonato: { seriesId, year, clase? (sólo si hay un campeón por clase: el id de la clase de src/data/series.ts, como 'tc4000' en Córdoba Pista, o el nombre tal cual donde la categoría no las define, como 'Clase 3' en el TN), driver (como figura en nuestros datos), team?, decidedAt (día en que se definió, ISO: '2026-10-25'), anticipado? (true si se definió antes de la última fecha), source: { name, url } }. La fuente es OBLIGATORIA (https) y un test lo exige: sin fuente no se carga. Una carga manual siempre gana sobre el campeón que Fierros deriva solo de la tabla (src/lib/campeones.mjs, sólo en las categorías sin clases ni playoff). Verificá en la fuente oficial que el título esté matemática u oficialmente decidido antes de cargarlo.",
-  "champions": [],
+  "champions": [
+    {
+      "seriesId": "f1",
+      "year": 2026,
+      "driver": "Andrea Kimi Antonelli",
+      "team": "Mercedes",
+      "decidedAt": "2026-11-01",
+      "anticipado": true,
+      "source": {
+        "name": "Al Jazeera (GP de México: Antonelli campeón con 20 años)",
+        "url": "https://www.aljazeera.com/amp/sports/2026/11/2/kimi-antonelli-becomes-formula-ones-youngest-world-champion-in-mexico-city"
+      }
+    },
+    {
+      "seriesId": "f2",
+      "year": 2026,
+      "driver": "Alexander Dunne",
+      "team": "Rodin Motorsport",
+      "decidedAt": "2026-12-06",
+      "source": {
+        "name": "Formula 1 (F2: Dunne campeón 2026 en Abu Dabi)",
+        "url": "https://formula1.com/en/latest/article/f2-dunne-crowned-2026-champion-as-ugochukwu-claims-maiden-f2-win.2iTJdVJ39NKfwgdOLUx32k"
+      }
+    },
+    {
+      "seriesId": "tc",
+      "year": 2026,
+      "driver": "Julián Santero",
+      "team": "BMW · Ambrogio Racing",
+      "decidedAt": "2026-12-06",
+      "source": {
+        "name": "ACTC oficial (Así quedó la Copa de Oro)",
+        "url": "https://actc.org.ar/tc/noticias/asi-quedo-la-copa-de-oro"
+      }
+    },
+    {
+      "seriesId": "tc-pista",
+      "year": 2026,
+      "driver": "Bautista Damiani",
+      "team": "Chevrolet · Canning Motorsport",
+      "decidedAt": "2026-12-06",
+      "source": {
+        "name": "ACTC oficial (Damiani, campeón de punta a punta)",
+        "url": "https://actc.org.ar/tcp/noticias/damiani-campeon-de-punta-a-punta"
+      }
+    },
+    {
+      "seriesId": "tn",
+      "year": 2026,
+      "clase": "Clase 3",
+      "driver": "Agustín Canapino",
+      "team": "Chevrolet Cruze · Salvita Racing",
+      "decidedAt": "2026-11-29",
+      "source": {
+        "name": "APAT oficial (posiciones finales de Clase 3)",
+        "url": "https://www.apat.org.ar/noticias/detalle/posiciones-finales-de-clase-3-tras-doce-fechas"
+      }
+    },
+    {
+      "seriesId": "tn",
+      "year": 2026,
+      "clase": "Clase 2",
+      "driver": "Tomás Vitar",
+      "team": "Nissan March · GR Competición",
+      "decidedAt": "2026-11-29",
+      "source": {
+        "name": "APAT oficial (posiciones finales de Clase 2)",
+        "url": "https://www.apat.org.ar/noticias/detalle/clase-2-posiciones-finales-tras-doce-fechas"
+      }
+    },
+    {
+      "seriesId": "tc2000",
+      "year": 2026,
+      "driver": "Matías Rossi",
+      "team": "Toyota Gazoo Racing YPF INFINIA",
+      "decidedAt": "2026-11-22",
+      "anticipado": true,
+      "source": {
+        "name": "TC2000 oficial (Rossi consiguió en Olavarría su 7.º título)",
+        "url": "https://tc2000.com.ar/noticias.php?accion=detalle&id=56619"
+      }
+    }
+  ],
   "_ayuda_standings": "Campeonato cargado a mano por categoría. 'asOfRound' es la última fecha que incluye: gana sobre la fuente automática sólo si la fuente no cubre más fechas. Cuando la fuente se ponga al día, se usa la fuente.",
   "standings": {
     "tc": {
