@@ -238,6 +238,23 @@
         { "kind": "carrera", "name": "Etapa 2", "start": "2026-11-08T08:00:00-03:00", "timeKnown": true, "timeStatus": "confirmed", "durationMin": 322, "timeSources": [{ "name": "Rally Argentino oficial · Reglamento Particular, Programa (6 al 8 de noviembre)", "url": "https://www.rallyargentino.com/documentos/carreras/10-28-26-Programa%20Traslasierras%202026.pdf", "start": "2026-11-08T08:00:00-03:00" }] },
         { "kind": "carrera", "name": "Clasificación general", "start": "2026-11-08T13:22:00-03:00", "timeKnown": true, "timeStatus": "confirmed", "durationMin": 30, "timeSources": [{ "name": "Rally Argentino oficial · Reglamento Particular, Programa (6 al 8 de noviembre)", "url": "https://www.rallyargentino.com/documentos/carreras/10-28-26-Programa%20Traslasierras%202026.pdf", "start": "2026-11-08T13:22:00-03:00" }] }
       ]
+    },
+    "formula-nacional-2026-10": {
+      "sessions": [
+        { "kind": "practica", "name": "Práctica oficial 1", "start": "2026-12-12T08:55:00-03:00", "timeKnown": true, "durationMin": 25, "timeSources": [{"name":"TC2000 (cronograma oficial)","url":"https://tc2000.com.ar/noticias.php?accion=detalle&id=56618","start":"2026-12-12T08:55:00-03:00"}] },
+        { "kind": "practica", "name": "Práctica oficial 2", "start": "2026-12-12T12:10:00-03:00", "timeKnown": true, "durationMin": 20, "timeSources": [{"name":"TC2000 (cronograma oficial)","url":"https://tc2000.com.ar/noticias.php?accion=detalle&id=56618","start":"2026-12-12T12:10:00-03:00"}] },
+        { "kind": "clasificacion", "name": "Clasificación", "start": "2026-12-12T14:40:00-03:00", "timeKnown": true, "durationMin": 15, "timeSources": [{"name":"TC2000 (cronograma oficial)","url":"https://tc2000.com.ar/noticias.php?accion=detalle&id=56618","start":"2026-12-12T14:40:00-03:00"}] },
+        { "kind": "carrera", "name": "Carrera 1", "start": "2026-12-12T17:20:00-03:00", "timeKnown": true, "durationMin": 20, "timeSources": [{"name":"TC2000 (cronograma oficial)","url":"https://tc2000.com.ar/noticias.php?accion=detalle&id=56618","start":"2026-12-12T17:20:00-03:00"}] },
+        { "kind": "practica", "name": "Warm-up", "start": "2026-12-13T09:15:00-03:00", "timeKnown": true, "durationMin": 5, "timeSources": [{"name":"TC2000 (cronograma oficial)","url":"https://tc2000.com.ar/noticias.php?accion=detalle&id=56618","start":"2026-12-13T09:15:00-03:00"}] },
+        { "kind": "carrera", "name": "Carrera 2", "start": "2026-12-13T11:10:00-03:00", "timeKnown": true, "durationMin": 25, "timeSources": [{"name":"TC2000 (cronograma oficial)","url":"https://tc2000.com.ar/noticias.php?accion=detalle&id=56618","start":"2026-12-13T11:10:00-03:00"}] }
+      ]
+    },
+    "rally-argentino-2026-9": {
+      "sessions": [
+        { "kind": "practica", "name": "Shakedown", "start": "2026-12-11T14:00:00-03:00", "timeKnown": true, "timeStatus": "confirmed", "durationMin": 180, "timeSources": [{"name":"Rally Argentino oficial · Reglamento Particular, Programa (11 al 13 de diciembre)","url":"https://www.rallyargentino.com/documentos/carreras/12-03-26-Programa%20Rally%20de%20San%20Luis%202026.pdf","start":"2026-12-11T14:00:00-03:00"}] },
+        { "kind": "carrera", "name": "Etapa 1", "start": "2026-12-12T07:50:00-03:00", "timeKnown": true, "timeStatus": "confirmed", "durationMin": 631, "timeSources": [{"name":"Rally Argentino oficial · Reglamento Particular, Programa (11 al 13 de diciembre)","url":"https://www.rallyargentino.com/documentos/carreras/12-03-26-Programa%20Rally%20de%20San%20Luis%202026.pdf","start":"2026-12-12T07:50:00-03:00"}] },
+        { "kind": "carrera", "name": "Etapa 2", "start": "2026-12-13T07:00:00-03:00", "timeKnown": true, "timeStatus": "confirmed", "durationMin": 483, "timeSources": [{"name":"Rally Argentino oficial · Reglamento Particular, Programa (11 al 13 de diciembre)","url":"https://www.rallyargentino.com/documentos/carreras/12-03-26-Programa%20Rally%20de%20San%20Luis%202026.pdf","start":"2026-12-13T07:00:00-03:00"}] }
+      ]
     }
   },
   "_ayuda_champions": "Campeones de la temporada, cargados a mano. Una entrada por campeonato: { seriesId, year, clase? (sólo si hay un campeón por clase: el id de la clase de src/data/series.ts, como 'tc4000' en Córdoba Pista, o el nombre tal cual donde la categoría no las define, como 'Clase 3' en el TN), driver (como figura en nuestros datos), team?, decidedAt (día en que se definió, ISO: '2026-10-25'), anticipado? (true si se definió antes de la última fecha), source: { name, url } }. La fuente es OBLIGATORIA (https) y un test lo exige: sin fuente no se carga. Una carga manual siempre gana sobre el campeón que Fierros deriva solo de la tabla (src/lib/campeones.mjs, sólo en las categorías sin clases ni playoff). Verificá en la fuente oficial que el título esté matemática u oficialmente decidido antes de cargarlo.",
@@ -327,59 +344,61 @@
   "_ayuda_standings": "Campeonato cargado a mano por categoría. 'asOfRound' es la última fecha que incluye: gana sobre la fuente automática sólo si la fuente no cubre más fechas. Cuando la fuente se ponga al día, se usa la fuente.",
   "standings": {
     "tc": {
-      "asOfRound": 13,
-      "source": "ACTC oficial (https://tiempos.actc.org.ar/copa-de-oro-tc/campeonato), Copa de Oro tras la fecha 13 en Rosario (25/10): los 16 que hoy la integran, 13 por la etapa regular y 3 por último minuto (Santero, Di Palma y Dianda); los 6 'con chances' (Azar, Aguirre, Craparo, Catalán Magni, Todino, Spataro) no figuran. Las victorias son los trofeos que marca la tabla de la ACTC. La marca de cada piloto se mantiene de la carga anterior",
+      "asOfRound": 15,
+      "source": "ACTC oficial (https://actc.org.ar/tc/noticias/asi-quedo-la-copa-de-oro, 7/12/2026; los puntos y el orden coinciden con https://tiempos.actc.org.ar/copa-de-oro-tc/campeonato), Copa de Oro final tras la fecha 15 en La Plata (6/12): Santero campeón con 207,5 puntos, 14,5 sobre Canapino. Los 16 pilotos de la Copa. Las victorias son los trofeos que marca la tabla de la ACTC. La marca de cada piloto se mantiene de la carga anterior (Aguirre, que no estaba, según los resultados de la temporada)",
       "rows": [
-        { "pos": 1, "driver": "Julián Santero", "team": "BMW", "points": 116.5 },
-        { "pos": 2, "driver": "Facundo Chapur", "team": "Torino", "points": 100.5, "wins": 1 },
-        { "pos": 3, "driver": "Mariano Werner", "team": "Ford", "points": 95.5, "wins": 2 },
-        { "pos": 4, "driver": "Agustín Canapino", "team": "Chevrolet", "points": 94, "wins": 1 },
-        { "pos": 5, "driver": "Otto Fritzler", "team": "Mercedes-Benz", "points": 85, "wins": 1 },
-        { "pos": 6, "driver": "Luis José Di Palma", "team": "Toyota", "points": 84.5 },
-        { "pos": 7, "driver": "Marco Dianda", "team": "Dodge", "points": 79 },
-        { "pos": 8, "driver": "Matías Rossi", "team": "Toyota", "points": 78, "wins": 0 },
-        { "pos": 9, "driver": "Jonatan Castellano", "team": "Dodge", "points": 72.5, "wins": 0 },
-        { "pos": 10, "driver": "Mauricio Lambiris", "team": "Ford", "points": 69, "wins": 1 },
-        { "pos": 11, "driver": "José Hernán Palazzo", "team": "Toyota", "points": 68, "wins": 0 },
-        { "pos": 12, "driver": "Christian Ledesma", "team": "Chevrolet", "points": 64.5, "wins": 0 },
-        { "pos": 13, "driver": "Marcos Landa", "team": "Chevrolet", "points": 62, "wins": 0 },
-        { "pos": 14, "driver": "Ignacio Faín", "team": "Torino", "points": 62, "wins": 1 },
-        { "pos": 15, "driver": "José Manuel Urcera", "team": "Mercedes-Benz", "points": 59, "wins": 0 },
-        { "pos": 16, "driver": "Juan Pablo Gianini", "team": "Ford", "points": 35, "wins": 0 }
+        { "pos": 1, "driver": "Julián Santero", "team": "BMW", "points": 207.5, "wins": 1 },
+        { "pos": 2, "driver": "Agustín Canapino", "team": "Chevrolet", "points": 193, "wins": 1 },
+        { "pos": 3, "driver": "Otto Fritzler", "team": "Mercedes-Benz", "points": 191.5, "wins": 2 },
+        { "pos": 4, "driver": "Matías Rossi", "team": "Toyota", "points": 179.25, "wins": 1 },
+        { "pos": 5, "driver": "Jonatan Castellano", "team": "Dodge", "points": 161, "wins": 0 },
+        { "pos": 6, "driver": "Marcos Landa", "team": "Chevrolet", "points": 146.5, "wins": 0 },
+        { "pos": 7, "driver": "Mariano Werner", "team": "Ford", "points": 145.5, "wins": 2 },
+        { "pos": 8, "driver": "Mauricio Lambiris", "team": "Ford", "points": 132.75, "wins": 1 },
+        { "pos": 9, "driver": "José Hernán Palazzo", "team": "Toyota", "points": 123.75, "wins": 0 },
+        { "pos": 10, "driver": "José Manuel Urcera", "team": "Mercedes-Benz", "points": 117.25, "wins": 0 },
+        { "pos": 11, "driver": "Facundo Chapur", "team": "Torino", "points": 109, "wins": 1 },
+        { "pos": 12, "driver": "Valentín Aguirre", "team": "Chevrolet", "points": 108.75, "wins": 1 },
+        { "pos": 13, "driver": "Christian Ledesma", "team": "Chevrolet", "points": 100.75, "wins": 0 },
+        { "pos": 14, "driver": "Marco Dianda", "team": "Dodge", "points": 95, "wins": 0 },
+        { "pos": 15, "driver": "Ignacio Faín", "team": "Torino", "points": 93.5, "wins": 1 },
+        { "pos": 16, "driver": "Juan Pablo Gianini", "team": "Ford", "points": 53.75, "wins": 0 }
       ]
     },
     "tc2000": {
-      "asOfRound": 10,
-      "source": "TC2000 oficial (https://tc2000.com.ar/estadisticas.php?accion=posiciones, pestaña Pilotos, 28 pilotos), posiciones tras la fecha 10 en General Roca; los puntos coinciden con la suma fecha por fecha de https://tc2000.com.ar/estadisticas.php?accion=por_fecha (Rossi 180, Vivian 149, Stang 138). La tabla es el acumulado de todas las fechas, sin descarte a la vista",
+      "asOfRound": 11,
+      "source": "TC2000 oficial (https://tc2000.com.ar/estadisticas.php?accion=posiciones, 'Campeonato con descarte', 30 pilotos), posiciones tras la fecha 11 en Olavarría (22/11); coincide con Campeones (https://campeones.com.ar/en-olavarria-matias-rossi-se-corono-por-septima-vez-campeon-argentino-de-tc2000/): Rossi sumó 209, descartó 12 y quedó con 197, 33 sobre Vivian, que no descarta. Los puntos son los netos de la tabla oficial (con descarte), por eso no coinciden con la suma simple de la carga anterior. La marca de cada piloto se mantiene de la carga anterior, salvo Rodríguez (Chevrolet), Iribarne (Nissan), Alé y Villamayor (Honda), según Campeones",
       "rows": [
-        { "pos": 1, "driver": "Matías Rossi", "team": "Toyota", "points": 180 },
-        { "pos": 2, "driver": "Franco Vivian", "team": "Chevrolet", "points": 149 },
-        { "pos": 3, "driver": "Emiliano Stang", "team": "Toyota", "points": 138 },
-        { "pos": 4, "driver": "Lucas Carabajal", "team": "Volkswagen", "points": 105 },
-        { "pos": 5, "driver": "Gabriel Ponce de León", "team": "Toyota", "points": 102 },
-        { "pos": 6, "driver": "Franco Morillo", "team": "Chevrolet", "points": 80 },
-        { "pos": 7, "driver": "Valentín Yankelevich", "team": "Toyota", "points": 78 },
-        { "pos": 8, "driver": "Franco Riva", "team": "Chevrolet", "points": 51 },
-        { "pos": 9, "driver": "Facundo Aldrighetti", "team": "Honda", "points": 51 },
-        { "pos": 10, "driver": "Marcelo Ciarrocchi", "team": "Fiat", "points": 44 },
-        { "pos": 11, "driver": "Nicolás Traut", "team": "Chevrolet", "points": 28 },
-        { "pos": 12, "driver": "Benjamín Squaglia", "team": "Fiat", "points": 28 },
-        { "pos": 13, "driver": "Tomás Fernández", "team": "Toyota", "points": 23 },
-        { "pos": 14, "driver": "Nicolás Palau", "team": "Honda", "points": 22 },
-        { "pos": 15, "driver": "Francisco Monarca", "team": "Chevrolet", "points": 21 },
+        { "pos": 1, "driver": "Matías Rossi", "team": "Toyota", "points": 197 },
+        { "pos": 2, "driver": "Franco Vivian", "team": "Chevrolet", "points": 164 },
+        { "pos": 3, "driver": "Emiliano Stang", "team": "Toyota", "points": 134 },
+        { "pos": 4, "driver": "Lucas Carabajal", "team": "Volkswagen", "points": 123 },
+        { "pos": 5, "driver": "Gabriel Ponce de León", "team": "Toyota", "points": 106 },
+        { "pos": 6, "driver": "Valentín Yankelevich", "team": "Toyota", "points": 91 },
+        { "pos": 7, "driver": "Franco Morillo", "team": "Chevrolet", "points": 80 },
+        { "pos": 8, "driver": "Marcelo Ciarrocchi", "team": "Fiat", "points": 56 },
+        { "pos": 9, "driver": "Facundo Aldrighetti", "team": "Honda", "points": 52 },
+        { "pos": 10, "driver": "Franco Riva", "team": "Chevrolet", "points": 51 },
+        { "pos": 11, "driver": "Francisco Monarca", "team": "Chevrolet", "points": 30 },
+        { "pos": 12, "driver": "Nicolás Traut", "team": "Chevrolet", "points": 30 },
+        { "pos": 13, "driver": "Benjamín Squaglia", "team": "Fiat", "points": 28 },
+        { "pos": 14, "driver": "Tomás Fernández", "team": "Toyota", "points": 23 },
+        { "pos": 15, "driver": "Nicolás Palau", "team": "Honda", "points": 22 },
         { "pos": 16, "driver": "Diego Ciantini", "team": "Nissan", "points": 20 },
         { "pos": 17, "driver": "Lucas Vicino", "team": "Honda", "points": 16 },
-        { "pos": 18, "driver": "Figgo Bessone", "team": "Honda", "points": 8 },
-        { "pos": 19, "driver": "Matías Rodríguez", "team": "Volkswagen", "points": 7 },
+        { "pos": 18, "driver": "Matías Rodríguez", "team": "Chevrolet", "points": 10 },
+        { "pos": 19, "driver": "Figgo Bessone", "team": "Honda", "points": 8 },
         { "pos": 20, "driver": "Carlos Javier Merlo", "team": "Honda", "points": 6 },
         { "pos": 21, "driver": "Matías Capurro", "team": "Volkswagen", "points": 6 },
         { "pos": 22, "driver": "Nicolás Gines", "team": "Toyota", "points": 1 },
         { "pos": 23, "driver": "Agustín Roberi", "team": "Chevrolet", "points": 0 },
         { "pos": 24, "driver": "Evgenii Leonov", "team": "Toyota", "points": 0 },
-        { "pos": 25, "driver": "Federico Iribarne", "team": "Volkswagen", "points": 0 },
+        { "pos": 25, "driver": "Federico Iribarne", "team": "Nissan", "points": 0 },
         { "pos": 26, "driver": "Henry Martin", "team": "Toyota", "points": 0 },
-        { "pos": 27, "driver": "Juan Pablo Traverso", "team": "Toyota", "points": 0 },
-        { "pos": 28, "driver": "Mateo Polakovich", "team": "Nissan", "points": 0 }
+        { "pos": 27, "driver": "Juan Pablo Alé", "team": "Honda", "points": 0 },
+        { "pos": 28, "driver": "Juan Pablo Traverso", "team": "Toyota", "points": 0 },
+        { "pos": 29, "driver": "Mateo Polakovich", "team": "Nissan", "points": 0 },
+        { "pos": 30, "driver": "Nicolás Villamayor", "team": "Honda", "points": 0 }
       ]
     }
   },
@@ -919,6 +938,189 @@
         { "id": "cordoba-pista-2026-9-domingo", "kind": "final", "name": "Series y finales (domingo)", "start": "2026-12-13T12:00:00-03:00", "timeKnown": false, "durationMin": 60, "timeSources": [{ "name": "APICER · «Se definió las últimas fechas de la temporada 2026» (cordobapista.com, 9/10/2026)", "url": "https://cordobapista.com/se-definio-las-ultimas-fechas-de-la-temporada-2026/", "start": "2026-12-13T12:00:00-03:00" }] }
       ],
       "source": "Carga manual · día y sede confirmados por APICER el 9/10/2026 (cordobapista.com): fecha coronación en Río Cuarto, primera carrera con la nueva extensión de 600 m; los horarios se publican en Speedhive"
+    },
+    {
+      "id": "tc2000-2026-11",
+      "seriesId": "tc2000",
+      "round": 11,
+      "dateConfirmed": true,
+      "name": "Fecha 11 · Olavarría",
+      "circuit": {
+        "name": "Autódromo Hermanos Emiliozzi",
+        "city": "Olavarría",
+        "country": "Argentina",
+        "flag": "AR",
+        "province": "Buenos Aires"
+      },
+      "sessions": [
+        {
+          "id": "tc2000-2026-11-clasificacion",
+          "kind": "clasificacion",
+          "name": "Clasificación",
+          "start": "2026-11-21T12:00:00-03:00",
+          "timeKnown": false,
+          "durationMin": 35,
+          "results": [
+            {
+              "pos": 1,
+              "driver": "Marcelo Ciarrocchi",
+              "team": "",
+              "gap": ""
+            }
+          ],
+          "resultsSource": {
+            "name": "Campeones",
+            "url": "https://campeones.com.ar/en-olavarria-ciarrocchi-logro-ser-el-mejor-de-la-clasificacion-de-tc2000/"
+          }
+        },
+        {
+          "id": "tc2000-2026-11-final",
+          "kind": "final",
+          "name": "Final",
+          "start": "2026-11-22T12:35:00-03:00",
+          "timeKnown": true,
+          "durationMin": 40,
+          "timeSources": [
+            {
+              "name": "Campeones · «La grilla de largada de la penúltima fecha 2026 de TC2000»",
+              "url": "https://campeones.com.ar/la-grilla-de-largada-de-la-penultima-fecha-2026-de-tc2000/",
+              "start": "2026-11-22T12:35:00-03:00"
+            }
+          ],
+          "results": [
+            {
+              "pos": 1,
+              "driver": "Matías Rossi",
+              "team": "",
+              "gap": ""
+            },
+            {
+              "pos": 2,
+              "driver": "Franco Vivian",
+              "team": "",
+              "gap": ""
+            },
+            {
+              "pos": 3,
+              "driver": "Lucas Carabajal",
+              "team": "",
+              "gap": ""
+            }
+          ],
+          "resultsSource": {
+            "name": "Campeones",
+            "url": "https://campeones.com.ar/en-olavarria-matias-rossi-se-corono-por-septima-vez-campeon-argentino-de-tc2000/"
+          }
+        }
+      ],
+      "source": "Carga manual · Campeones: fecha 11 en el autódromo Hermanos Emiliozzi de Olavarría (circuito N.°5, 3.789 m), clasificación el sábado 21/11 (mejor tiempo Ciarrocchi, Fiat; la grilla invierte los seis primeros), final el domingo 22/11 a las 12:35 (35 min + 1 vuelta). Ganó Rossi (Toyota), que se coronó campeón por séptima vez; 2º Vivian (Chevrolet); 3º Carabajal (VW) tras la sanción de un puesto a Yankelevich. El horario de la clasificación no está confirmado"
+    },
+    {
+      "id": "tc2000-2026-12",
+      "seriesId": "tc2000",
+      "round": 12,
+      "dateConfirmed": true,
+      "name": "Fecha 12 · Alta Gracia",
+      "circuit": {
+        "name": "Autódromo Oscar Cabalén",
+        "city": "Alta Gracia",
+        "country": "Argentina",
+        "flag": "AR",
+        "province": "Córdoba"
+      },
+      "sessions": [
+        {
+          "id": "tc2000-2026-12-shakedown",
+          "kind": "practica",
+          "name": "Shakedown",
+          "start": "2026-12-12T09:25:00-03:00",
+          "timeKnown": true,
+          "durationMin": 10,
+          "timeSources": [
+            {
+              "name": "TC2000 (cronograma oficial)",
+              "url": "https://tc2000.com.ar/noticias.php?accion=detalle&id=56618",
+              "start": "2026-12-12T09:25:00-03:00"
+            }
+          ]
+        },
+        {
+          "id": "tc2000-2026-12-practica-1",
+          "kind": "practica",
+          "name": "Práctica oficial 1",
+          "start": "2026-12-12T11:15:00-03:00",
+          "timeKnown": true,
+          "durationMin": 45,
+          "timeSources": [
+            {
+              "name": "TC2000 (cronograma oficial)",
+              "url": "https://tc2000.com.ar/noticias.php?accion=detalle&id=56618",
+              "start": "2026-12-12T11:15:00-03:00"
+            }
+          ]
+        },
+        {
+          "id": "tc2000-2026-12-practica-2",
+          "kind": "practica",
+          "name": "Práctica oficial 2",
+          "start": "2026-12-12T13:25:00-03:00",
+          "timeKnown": true,
+          "durationMin": 45,
+          "timeSources": [
+            {
+              "name": "TC2000 (cronograma oficial)",
+              "url": "https://tc2000.com.ar/noticias.php?accion=detalle&id=56618",
+              "start": "2026-12-12T13:25:00-03:00"
+            }
+          ]
+        },
+        {
+          "id": "tc2000-2026-12-clasificacion",
+          "kind": "clasificacion",
+          "name": "Clasificación",
+          "start": "2026-12-12T16:10:00-03:00",
+          "timeKnown": true,
+          "durationMin": 35,
+          "timeSources": [
+            {
+              "name": "TC2000 (cronograma oficial)",
+              "url": "https://tc2000.com.ar/noticias.php?accion=detalle&id=56618",
+              "start": "2026-12-12T16:10:00-03:00"
+            }
+          ]
+        },
+        {
+          "id": "tc2000-2026-12-warmup",
+          "kind": "practica",
+          "name": "Warm-up",
+          "start": "2026-12-13T09:45:00-03:00",
+          "timeKnown": true,
+          "durationMin": 10,
+          "timeSources": [
+            {
+              "name": "TC2000 (cronograma oficial)",
+              "url": "https://tc2000.com.ar/noticias.php?accion=detalle&id=56618",
+              "start": "2026-12-13T09:45:00-03:00"
+            }
+          ]
+        },
+        {
+          "id": "tc2000-2026-12-final",
+          "kind": "final",
+          "name": "Final",
+          "start": "2026-12-13T13:05:00-03:00",
+          "timeKnown": true,
+          "durationMin": 40,
+          "timeSources": [
+            {
+              "name": "TC2000 (cronograma oficial)",
+              "url": "https://tc2000.com.ar/noticias.php?accion=detalle&id=56618",
+              "start": "2026-12-13T13:05:00-03:00"
+            }
+          ]
+        }
+      ],
+      "source": "Carga manual · cronograma oficial del TC2000 (tc2000.com.ar, 7/12): Gran Premio Coronación ACA «Copa SKF Vertevo», fecha 12 en el autódromo Oscar Cabalén (Alta Gracia, Córdoba). Sábado 12: shakedown 09:25, práctica 1 11:15 a 12:00 (dos grupos de 20 min), práctica 2 13:25 a 14:10 (dos grupos), clasificación de una vuelta lanzada 16:10 a 16:45; domingo 13: warm-up 09:45, final 13:05 (35 min + 1 vuelta)"
     }
   ]
 }

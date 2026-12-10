@@ -82,6 +82,8 @@ const SIN_FUENTE_DE_HORA = new Set([
   ...[1, 2, 3, 4].flatMap((f) => [1, 2, 3].flatMap((n) => ["gen-1", "gen-2"].map((c) => `ligier-jfc-2026-${f}-carrera-${n}-${c}`))),
   "ligier-jfc-2026-5-carrera-3", // las carreras 1 y 2 de esta fecha sí tienen horario y fuente; la 3 todavía no se corrió
   "ligier-jfc-2026-6-carreras",
+  // TC2000 fecha 11 (Olavarría, ya corrida): la clasificación del sábado 21/11 figura sólo con el día; Campeones no publicó la hora.
+  "tc2000-2026-11-clasificacion",
 ]);
 
 function checkSession(label, s) {
