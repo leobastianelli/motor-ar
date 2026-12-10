@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T23:53:50.192Z",
+  "generatedAt": "2026-12-10T00:00:45.939Z",
   "events": [
     {
       "id": "tcm-2026-1",
@@ -239864,23 +239864,20 @@
           "results": [
             {
               "pos": 1,
-              "number": "6",
               "driver": "Isack Hadjar",
               "code": "HAD",
-              "team": "Red Bull Racing",
+              "team": "Red Bull",
               "gap": "1:23.956"
             },
             {
               "pos": 2,
-              "number": "12",
-              "driver": "Kimi Antonelli",
+              "driver": "Andrea Kimi Antonelli",
               "code": "ANT",
               "team": "Mercedes",
               "gap": "1:24.073"
             },
             {
               "pos": 3,
-              "number": "63",
               "driver": "George Russell",
               "code": "RUS",
               "team": "Mercedes",
@@ -239888,15 +239885,13 @@
             },
             {
               "pos": 4,
-              "number": "3",
               "driver": "Max Verstappen",
               "code": "VER",
-              "team": "Red Bull Racing",
+              "team": "Red Bull",
               "gap": "1:24.164"
             },
             {
               "pos": 5,
-              "number": "81",
               "driver": "Oscar Piastri",
               "code": "PIA",
               "team": "McLaren",
@@ -239904,7 +239899,6 @@
             },
             {
               "pos": 6,
-              "number": "44",
               "driver": "Lewis Hamilton",
               "code": "HAM",
               "team": "Ferrari",
@@ -239912,7 +239906,6 @@
             },
             {
               "pos": 7,
-              "number": "1",
               "driver": "Lando Norris",
               "code": "NOR",
               "team": "McLaren",
@@ -239920,7 +239913,6 @@
             },
             {
               "pos": 8,
-              "number": "16",
               "driver": "Charles Leclerc",
               "code": "LEC",
               "team": "Ferrari",
@@ -239928,31 +239920,27 @@
             },
             {
               "pos": 9,
-              "number": "41",
               "driver": "Arvid Lindblad",
               "code": "LIN",
-              "team": "Racing Bulls",
+              "team": "RB F1 Team",
               "gap": "1:24.966"
             },
             {
               "pos": 10,
-              "number": "30",
               "driver": "Liam Lawson",
               "code": "LAW",
-              "team": "Racing Bulls",
+              "team": "RB F1 Team",
               "gap": "1:25.219"
             },
             {
               "pos": 11,
-              "number": "10",
               "driver": "Pierre Gasly",
               "code": "GAS",
-              "team": "Alpine",
+              "team": "Alpine F1 Team",
               "gap": "1:25.169"
             },
             {
               "pos": 12,
-              "number": "27",
               "driver": "Nico Hülkenberg",
               "code": "HUL",
               "team": "Audi",
@@ -239960,15 +239948,13 @@
             },
             {
               "pos": 13,
-              "number": "43",
               "driver": "Franco Colapinto",
               "code": "COL",
-              "team": "Alpine",
+              "team": "Alpine F1 Team",
               "gap": "1:25.320"
             },
             {
               "pos": 14,
-              "number": "87",
               "driver": "Oliver Bearman",
               "code": "BEA",
               "team": "Haas F1 Team",
@@ -239976,7 +239962,6 @@
             },
             {
               "pos": 15,
-              "number": "55",
               "driver": "Carlos Sainz",
               "code": "SAI",
               "team": "Williams",
@@ -239984,15 +239969,13 @@
             },
             {
               "pos": 16,
-              "number": "5",
               "driver": "Gabriel Bortoleto",
               "code": "BOR",
               "team": "Audi",
-              "gap": "DNF"
+              "gap": "1:25.476"
             },
             {
               "pos": 17,
-              "number": "23",
               "driver": "Alexander Albon",
               "code": "ALB",
               "team": "Williams",
@@ -240000,7 +239983,6 @@
             },
             {
               "pos": 18,
-              "number": "51",
               "driver": "Rafael Camara",
               "code": "CAM",
               "team": "Haas F1 Team",
@@ -240008,7 +239990,6 @@
             },
             {
               "pos": 19,
-              "number": "14",
               "driver": "Fernando Alonso",
               "code": "ALO",
               "team": "Aston Martin",
@@ -240016,7 +239997,6 @@
             },
             {
               "pos": 20,
-              "number": "18",
               "driver": "Lance Stroll",
               "code": "STR",
               "team": "Aston Martin",
@@ -240024,25 +240004,19 @@
             },
             {
               "pos": 21,
-              "number": "77",
               "driver": "Valtteri Bottas",
               "code": "BOT",
-              "team": "Cadillac",
+              "team": "Cadillac F1 Team",
               "gap": "1:26.851"
             },
             {
               "pos": 22,
-              "number": "11",
               "driver": "Sergio Pérez",
               "code": "PER",
-              "team": "Cadillac",
+              "team": "Cadillac F1 Team",
               "gap": "1:26.994"
             }
           ],
-          "resultsSource": {
-            "name": "Fórmula 1 (oficial)",
-            "url": "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/qualifying"
-          },
           "videos": [
             {
               "id": "slwwnfLeQyM",
@@ -240061,231 +240035,227 @@
             {
               "pos": 1,
               "positionText": "1",
-              "number": "3",
               "driver": "Max Verstappen",
               "code": "VER",
-              "team": "Red Bull Racing",
+              "team": "Red Bull",
               "gap": "1:27:36.635",
-              "points": 25
+              "points": 25,
+              "grid": 4
             },
             {
               "pos": 2,
               "positionText": "2",
-              "number": "81",
               "driver": "Oscar Piastri",
               "code": "PIA",
               "team": "McLaren",
               "gap": "+1.672",
-              "points": 18
+              "points": 18,
+              "grid": 5
             },
             {
               "pos": 3,
               "positionText": "3",
-              "number": "12",
               "driver": "Andrea Kimi Antonelli",
               "code": "ANT",
               "team": "Mercedes",
               "gap": "+2.315",
-              "points": 15
+              "points": 15,
+              "grid": 2
             },
             {
               "pos": 4,
               "positionText": "4",
-              "number": "1",
-              "driver": "Lando Norris",
-              "code": "NOR",
-              "team": "McLaren",
-              "gap": "+8.790",
-              "points": 12
-            },
-            {
-              "pos": 5,
-              "positionText": "5",
-              "number": "63",
               "driver": "George Russell",
               "code": "RUS",
               "team": "Mercedes",
               "gap": "+9.533",
-              "points": 10
+              "points": 12,
+              "grid": 3
+            },
+            {
+              "pos": 5,
+              "positionText": "5",
+              "driver": "Lando Norris",
+              "code": "NOR",
+              "team": "McLaren",
+              "gap": "+13.790",
+              "points": 10,
+              "grid": 7
             },
             {
               "pos": 6,
               "positionText": "6",
-              "number": "44",
               "driver": "Lewis Hamilton",
               "code": "HAM",
               "team": "Ferrari",
               "gap": "+15.802",
-              "points": 8
+              "points": 8,
+              "grid": 6
             },
             {
               "pos": 7,
               "positionText": "7",
-              "number": "16",
               "driver": "Charles Leclerc",
               "code": "LEC",
               "team": "Ferrari",
               "gap": "+17.050",
-              "points": 6
+              "points": 6,
+              "grid": 8
             },
             {
               "pos": 8,
               "positionText": "8",
-              "number": "6",
               "driver": "Isack Hadjar",
               "code": "HAD",
-              "team": "Red Bull Racing",
+              "team": "Red Bull",
               "gap": "+23.772",
-              "points": 4
+              "points": 4,
+              "grid": 1
             },
             {
               "pos": 9,
               "positionText": "9",
-              "number": "10",
               "driver": "Pierre Gasly",
               "code": "GAS",
-              "team": "Alpine",
-              "gap": "+74.443",
-              "points": 2
+              "team": "Alpine F1 Team",
+              "gap": "+1:14.443",
+              "points": 2,
+              "grid": 11
             },
             {
               "pos": 10,
               "positionText": "10",
-              "number": "87",
               "driver": "Oliver Bearman",
               "code": "BEA",
               "team": "Haas F1 Team",
-              "gap": "+83.174",
-              "points": 1
+              "gap": "+1:23.174",
+              "points": 1,
+              "grid": 14
             },
             {
               "pos": 11,
               "positionText": "11",
-              "number": "43",
               "driver": "Franco Colapinto",
               "code": "COL",
-              "team": "Alpine",
-              "gap": "+85.366",
-              "points": 0
+              "team": "Alpine F1 Team",
+              "gap": "+1:25.366",
+              "points": 0,
+              "grid": 13
             },
             {
               "pos": 12,
               "positionText": "12",
-              "number": "27",
               "driver": "Nico Hülkenberg",
               "code": "HUL",
               "team": "Audi",
-              "gap": "+86.310",
-              "points": 0
+              "gap": "+1:26.310",
+              "points": 0,
+              "grid": 12
             },
             {
               "pos": 13,
               "positionText": "13",
-              "number": "30",
               "driver": "Liam Lawson",
               "code": "LAW",
-              "team": "Racing Bulls",
-              "gap": "+86.852",
-              "points": 0
+              "team": "RB F1 Team",
+              "gap": "+1:26.852",
+              "points": 0,
+              "grid": 10
             },
             {
               "pos": 14,
               "positionText": "14",
-              "number": "55",
               "driver": "Carlos Sainz",
               "code": "SAI",
               "team": "Williams",
-              "gap": "+1 vuelta",
-              "points": 0
+              "gap": "+25.512",
+              "points": 0,
+              "grid": 15
             },
             {
               "pos": 15,
               "positionText": "15",
-              "number": "51",
               "driver": "Rafael Camara",
               "code": "CAM",
               "team": "Haas F1 Team",
-              "gap": "+1 vuelta",
-              "points": 0
+              "gap": "+27.573",
+              "points": 0,
+              "grid": 18
             },
             {
               "pos": 16,
               "positionText": "16",
-              "number": "14",
               "driver": "Fernando Alonso",
               "code": "ALO",
               "team": "Aston Martin",
-              "gap": "+1 vuelta",
-              "points": 0
+              "gap": "+28.556",
+              "points": 0,
+              "grid": 19
             },
             {
               "pos": 17,
               "positionText": "17",
-              "number": "23",
               "driver": "Alexander Albon",
               "code": "ALB",
               "team": "Williams",
-              "gap": "+1 vuelta",
-              "points": 0
+              "gap": "+29.295",
+              "points": 0,
+              "grid": 17
             },
             {
               "pos": 18,
               "positionText": "18",
-              "number": "18",
               "driver": "Lance Stroll",
               "code": "STR",
               "team": "Aston Martin",
-              "gap": "+1 vuelta",
-              "points": 0
+              "gap": "+47.508",
+              "points": 0,
+              "grid": 20
             },
             {
               "pos": 19,
               "positionText": "19",
-              "number": "11",
               "driver": "Sergio Pérez",
               "code": "PER",
-              "team": "Cadillac",
-              "gap": "+2 vueltas",
-              "points": 0
+              "team": "Cadillac F1 Team",
+              "gap": "+11.733",
+              "points": 0,
+              "grid": 22
             },
             {
               "pos": 20,
-              "positionText": "NC",
-              "number": "5",
+              "positionText": "R",
+              "status": "Abandonó",
               "driver": "Gabriel Bortoleto",
               "code": "BOR",
               "team": "Audi",
               "gap": "",
               "points": 0,
-              "status": "Abandonó"
+              "grid": 16
             },
             {
               "pos": 21,
-              "positionText": "NC",
-              "number": "77",
+              "positionText": "R",
+              "status": "Abandonó",
               "driver": "Valtteri Bottas",
               "code": "BOT",
-              "team": "Cadillac",
+              "team": "Cadillac F1 Team",
               "gap": "",
               "points": 0,
-              "status": "Abandonó"
+              "grid": 21
             },
             {
               "pos": 22,
-              "positionText": "NC",
-              "number": "41",
+              "positionText": "R",
+              "status": "Abandonó",
               "driver": "Arvid Lindblad",
               "code": "LIN",
-              "team": "Racing Bulls",
+              "team": "RB F1 Team",
               "gap": "",
               "points": 0,
-              "status": "Abandonó"
+              "grid": 9
             }
           ],
-          "resultsSource": {
-            "name": "Fórmula 1 (oficial)",
-            "url": "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/race-result"
-          },
           "videos": [
             {
               "id": "gYVEQWkpIMA",
@@ -242994,56 +242964,56 @@
         "pos": 1,
         "driver": "Andrea Kimi Antonelli",
         "team": "Mercedes",
-        "points": 427,
+        "points": 442,
         "wins": 10
       },
       {
         "pos": 2,
         "driver": "Max Verstappen",
         "team": "Red Bull",
-        "points": 316,
-        "wins": 4
+        "points": 341,
+        "wins": 5
       },
       {
         "pos": 3,
         "driver": "George Russell",
         "team": "Mercedes",
-        "points": 282,
+        "points": 294,
         "wins": 3
       },
       {
         "pos": 4,
-        "driver": "Lewis Hamilton",
-        "team": "Ferrari",
-        "points": 275,
-        "wins": 1
+        "driver": "Lando Norris",
+        "team": "McLaren",
+        "points": 284,
+        "wins": 3
       },
       {
         "pos": 5,
-        "driver": "Lando Norris",
-        "team": "McLaren",
-        "points": 274,
-        "wins": 3
+        "driver": "Lewis Hamilton",
+        "team": "Ferrari",
+        "points": 283,
+        "wins": 1
       },
       {
         "pos": 6,
         "driver": "Charles Leclerc",
         "team": "Ferrari",
-        "points": 256,
+        "points": 262,
         "wins": 1
       },
       {
         "pos": 7,
         "driver": "Oscar Piastri",
         "team": "McLaren",
-        "points": 182,
+        "points": 200,
         "wins": 0
       },
       {
         "pos": 8,
         "driver": "Isack Hadjar",
         "team": "Red Bull",
-        "points": 126,
+        "points": 130,
         "wins": 0
       },
       {
@@ -243057,7 +243027,7 @@
         "pos": 10,
         "driver": "Pierre Gasly",
         "team": "Alpine F1 Team",
-        "points": 52,
+        "points": 54,
         "wins": 0
       },
       {
@@ -243078,7 +243048,7 @@
         "pos": 13,
         "driver": "Oliver Bearman",
         "team": "Haas F1 Team",
-        "points": 23,
+        "points": 24,
         "wins": 0
       },
       {
@@ -245128,7 +245098,7 @@
   },
   "meta": {
     "f1": {
-      "standingsAsOfRound": 22,
+      "standingsAsOfRound": 23,
       "progression": [
         {
           "round": 1,
@@ -247749,6 +247719,136 @@
               "points": 0
             }
           ]
+        },
+        {
+          "round": 23,
+          "standings": [
+            {
+              "driver": "Andrea Kimi Antonelli",
+              "pos": 1,
+              "points": 442
+            },
+            {
+              "driver": "Max Verstappen",
+              "pos": 2,
+              "points": 341
+            },
+            {
+              "driver": "George Russell",
+              "pos": 3,
+              "points": 294
+            },
+            {
+              "driver": "Lando Norris",
+              "pos": 4,
+              "points": 284
+            },
+            {
+              "driver": "Lewis Hamilton",
+              "pos": 5,
+              "points": 283
+            },
+            {
+              "driver": "Charles Leclerc",
+              "pos": 6,
+              "points": 262
+            },
+            {
+              "driver": "Oscar Piastri",
+              "pos": 7,
+              "points": 200
+            },
+            {
+              "driver": "Isack Hadjar",
+              "pos": 8,
+              "points": 130
+            },
+            {
+              "driver": "Liam Lawson",
+              "pos": 9,
+              "points": 91
+            },
+            {
+              "driver": "Pierre Gasly",
+              "pos": 10,
+              "points": 54
+            },
+            {
+              "driver": "Arvid Lindblad",
+              "pos": 11,
+              "points": 38
+            },
+            {
+              "driver": "Franco Colapinto",
+              "pos": 12,
+              "points": 35
+            },
+            {
+              "driver": "Oliver Bearman",
+              "pos": 13,
+              "points": 24
+            },
+            {
+              "driver": "Gabriel Bortoleto",
+              "pos": 14,
+              "points": 15
+            },
+            {
+              "driver": "Nico Hülkenberg",
+              "pos": 15,
+              "points": 14
+            },
+            {
+              "driver": "Carlos Sainz",
+              "pos": 16,
+              "points": 11
+            },
+            {
+              "driver": "Esteban Ocon",
+              "pos": 17,
+              "points": 7
+            },
+            {
+              "driver": "Fernando Alonso",
+              "pos": 18,
+              "points": 7
+            },
+            {
+              "driver": "Alexander Albon",
+              "pos": 19,
+              "points": 5
+            },
+            {
+              "driver": "Yuki Tsunoda",
+              "pos": 20,
+              "points": 1
+            },
+            {
+              "driver": "Ryo Hirakawa",
+              "pos": 21,
+              "points": 1
+            },
+            {
+              "driver": "Lance Stroll",
+              "pos": 22,
+              "points": 0
+            },
+            {
+              "driver": "Valtteri Bottas",
+              "pos": 23,
+              "points": 0
+            },
+            {
+              "driver": "Sergio Pérez",
+              "pos": 24,
+              "points": 0
+            },
+            {
+              "driver": "Rafael Camara",
+              "pos": 25,
+              "points": 0
+            }
+          ]
         }
       ]
     },
@@ -250118,7 +250218,6 @@
     }
   },
   "failures": [
-    "F1: No se pudo descargar https://api.jolpi.ca/ergast/f1/2026/9/driverstandings.json?limit=40: HTTP 429 (sin content-type)",
     "F2: Sección no encontrada: Race calendar",
     "F1 oficial: GP de Las Vegas · Práctica 1: la tabla oficial tiene filas pero ninguna coincide con el formato esperado",
     "Se conservaron resultados de 6 sesiones que las fuentes dejaron de traer"
