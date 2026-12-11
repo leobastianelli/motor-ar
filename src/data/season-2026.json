@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T20:17:44.614Z",
+  "generatedAt": "2026-12-11T21:56:55.789Z",
   "events": [
     {
       "id": "tcm-2026-1",
@@ -242764,6 +242764,198 @@
       "source": "nuevocarshow.com.ar (calendario y planillas de cronometraje)"
     },
     {
+      "id": "tcppk-2026-11",
+      "seriesId": "tc-pista-pick-up",
+      "round": 11,
+      "name": "Fecha 11 · La Plata",
+      "circuit": {
+        "name": "Roberto José Mouras",
+        "city": "La Plata",
+        "country": "Argentina",
+        "flag": "AR",
+        "province": "Buenos Aires"
+      },
+      "sessions": [
+        {
+          "id": "tcppk-2026-11-practica-1entrenamiento",
+          "kind": "practica",
+          "name": "1° Entrenamiento",
+          "start": "2026-12-12T10:05:00-03:00",
+          "timeKnown": true,
+          "durationMin": 30,
+          "timeStatus": "tentative",
+          "timeSources": [
+            {
+              "name": "SoloTC",
+              "url": "https://www.solotc.com.ar/tc-pick-up-horarios-tv-cronograma-definicion-la-plata-fecha-11-2026/",
+              "start": "10:05"
+            }
+          ]
+        },
+        {
+          "id": "tcppk-2026-11-practica-2entrenamiento",
+          "kind": "practica",
+          "name": "2° Entrenamiento",
+          "start": "2026-12-12T12:05:00-03:00",
+          "timeKnown": true,
+          "durationMin": 25,
+          "timeStatus": "tentative",
+          "timeSources": [
+            {
+              "name": "SoloTC",
+              "url": "https://www.solotc.com.ar/tc-pick-up-horarios-tv-cronograma-definicion-la-plata-fecha-11-2026/",
+              "start": "12:05"
+            }
+          ]
+        },
+        {
+          "id": "tcppk-2026-11-clasificacion-clasificacion",
+          "kind": "clasificacion",
+          "name": "Clasificación",
+          "start": "2026-12-12T15:29:00-03:00",
+          "timeKnown": true,
+          "durationMin": 38,
+          "timeStatus": "tentative",
+          "timeSources": [
+            {
+              "name": "SoloTC",
+              "url": "https://www.solotc.com.ar/tc-pick-up-horarios-tv-cronograma-definicion-la-plata-fecha-11-2026/",
+              "start": "15:29"
+            }
+          ]
+        },
+        {
+          "id": "tcppk-2026-11-serie-serieunica",
+          "kind": "serie",
+          "name": "Serie única",
+          "start": "2026-12-13T10:10:00-03:00",
+          "timeKnown": true,
+          "durationMin": 10,
+          "timeStatus": "tentative",
+          "timeSources": [
+            {
+              "name": "SoloTC",
+              "url": "https://www.solotc.com.ar/tc-pick-up-horarios-tv-cronograma-definicion-la-plata-fecha-11-2026/",
+              "start": "10:10"
+            }
+          ]
+        },
+        {
+          "id": "tcppk-2026-11-final-final",
+          "kind": "final",
+          "name": "Final",
+          "start": "2026-12-13T12:10:00-03:00",
+          "timeKnown": true,
+          "durationMin": 30,
+          "timeStatus": "tentative",
+          "timeSources": [
+            {
+              "name": "SoloTC",
+              "url": "https://www.solotc.com.ar/tc-pick-up-horarios-tv-cronograma-definicion-la-plata-fecha-11-2026/",
+              "start": "12:10"
+            }
+          ]
+        }
+      ],
+      "source": "ACTC (calendario)"
+    },
+    {
+      "id": "tcpk-2026-11",
+      "seriesId": "tc-pick-up",
+      "round": 11,
+      "name": "Fecha 11 · La Plata",
+      "circuit": {
+        "name": "Roberto José Mouras",
+        "city": "La Plata",
+        "country": "Argentina",
+        "flag": "AR",
+        "province": "Buenos Aires"
+      },
+      "sessions": [
+        {
+          "id": "tcpk-2026-11-practica-1entrenamiento",
+          "kind": "practica",
+          "name": "1° Entrenamiento",
+          "start": "2026-12-12T10:40:00-03:00",
+          "timeKnown": true,
+          "durationMin": 30,
+          "timeStatus": "tentative",
+          "timeSources": [
+            {
+              "name": "SoloTC",
+              "url": "https://www.solotc.com.ar/tc-pick-up-horarios-tv-cronograma-definicion-la-plata-fecha-11-2026/",
+              "start": "10:40"
+            }
+          ]
+        },
+        {
+          "id": "tcpk-2026-11-practica-2entrenamiento",
+          "kind": "practica",
+          "name": "2° Entrenamiento",
+          "start": "2026-12-12T12:35:00-03:00",
+          "timeKnown": true,
+          "durationMin": 25,
+          "timeStatus": "tentative",
+          "timeSources": [
+            {
+              "name": "SoloTC",
+              "url": "https://www.solotc.com.ar/tc-pick-up-horarios-tv-cronograma-definicion-la-plata-fecha-11-2026/",
+              "start": "12:35"
+            }
+          ]
+        },
+        {
+          "id": "tcpk-2026-11-clasificacion-clasificacion",
+          "kind": "clasificacion",
+          "name": "Clasificación",
+          "start": "2026-12-12T16:12:00-03:00",
+          "timeKnown": true,
+          "durationMin": 38,
+          "timeStatus": "tentative",
+          "timeSources": [
+            {
+              "name": "SoloTC",
+              "url": "https://www.solotc.com.ar/tc-pick-up-horarios-tv-cronograma-definicion-la-plata-fecha-11-2026/",
+              "start": "16:12"
+            }
+          ]
+        },
+        {
+          "id": "tcpk-2026-11-serie-serieunica",
+          "kind": "serie",
+          "name": "Serie única",
+          "start": "2026-12-13T10:35:00-03:00",
+          "timeKnown": true,
+          "durationMin": 10,
+          "timeStatus": "tentative",
+          "timeSources": [
+            {
+              "name": "SoloTC",
+              "url": "https://www.solotc.com.ar/tc-pick-up-horarios-tv-cronograma-definicion-la-plata-fecha-11-2026/",
+              "start": "10:35"
+            }
+          ]
+        },
+        {
+          "id": "tcpk-2026-11-final-final",
+          "kind": "final",
+          "name": "Final",
+          "start": "2026-12-13T13:10:00-03:00",
+          "timeKnown": true,
+          "durationMin": 40,
+          "timeStatus": "tentative",
+          "timeSources": [
+            {
+              "name": "SoloTC",
+              "url": "https://www.solotc.com.ar/tc-pick-up-horarios-tv-cronograma-definicion-la-plata-fecha-11-2026/",
+              "start": "13:10"
+            }
+          ]
+        }
+      ],
+      "source": "ACTC (calendario)"
+    },
+    {
       "id": "tcpm-2026-12",
       "seriesId": "tc-pista-mouras",
       "round": 12,
@@ -243052,54 +243244,6 @@
           "durationMin": 30
         }
       ]
-    },
-    {
-      "id": "tcpk-2026-11",
-      "seriesId": "tc-pick-up",
-      "round": 11,
-      "name": "Fecha 11 · La Plata",
-      "circuit": {
-        "name": "Roberto José Mouras",
-        "city": "La Plata",
-        "country": "Argentina",
-        "flag": "AR",
-        "province": "Buenos Aires"
-      },
-      "sessions": [
-        {
-          "id": "tcpk-2026-11-final",
-          "kind": "final",
-          "name": "Final",
-          "start": "2026-12-13T12:00:00-03:00",
-          "timeKnown": false,
-          "durationMin": 35
-        }
-      ],
-      "source": "ACTC (calendario)"
-    },
-    {
-      "id": "tcppk-2026-11",
-      "seriesId": "tc-pista-pick-up",
-      "round": 11,
-      "name": "Fecha 11 · La Plata",
-      "circuit": {
-        "name": "Roberto José Mouras",
-        "city": "La Plata",
-        "country": "Argentina",
-        "flag": "AR",
-        "province": "Buenos Aires"
-      },
-      "sessions": [
-        {
-          "id": "tcppk-2026-11-final",
-          "kind": "final",
-          "name": "Final",
-          "start": "2026-12-13T12:00:00-03:00",
-          "timeKnown": false,
-          "durationMin": 30
-        }
-      ],
-      "source": "ACTC (calendario)"
     }
   ],
   "standings": {
@@ -249801,23 +249945,6 @@
         }
       }
     },
-    "nuevoCarShow": {
-      "events": 10,
-      "pdfs": 0,
-      "calendarioEstatico": false,
-      "rounds": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9
-      ],
-      "errors": []
-    },
     "rallyArgentino": {
       "events": 9,
       "filledResults": 7,
@@ -249867,12 +249994,12 @@
       "standingsSource": "https://actc.org.ar/tcppk/campeonato"
     },
     "schedules": {
-      "notes": 30,
+      "notes": 33,
       "officialPdfs": 0,
-      "sessions": 342,
+      "sessions": 352,
       "confirmed": 20,
       "conflicts": 0,
-      "eventsWithTimes": 52
+      "eventsWithTimes": 54
     },
     "timing": {
       "documents": 1001,
@@ -250361,6 +250488,7 @@
   },
   "failures": [
     "F2: Sección no encontrada: Race calendar",
+    "Nuevo Car Show: Unexpected token '<', \"<html><hea\"... is not valid JSON",
     "Se conservaron resultados de 6 sesiones que las fuentes dejaron de traer"
   ]
 }
