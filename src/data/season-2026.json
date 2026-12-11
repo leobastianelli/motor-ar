@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T02:17:28.200Z",
+  "generatedAt": "2026-12-11T20:17:44.614Z",
   "events": [
     {
       "id": "tcm-2026-1",
@@ -242764,6 +242764,198 @@
       "source": "nuevocarshow.com.ar (calendario y planillas de cronometraje)"
     },
     {
+      "id": "tcpm-2026-12",
+      "seriesId": "tc-pista-mouras",
+      "round": 12,
+      "name": "Fecha 12 · La Plata",
+      "circuit": {
+        "name": "Roberto José Mouras",
+        "city": "La Plata",
+        "country": "Argentina",
+        "flag": "AR",
+        "province": "Buenos Aires"
+      },
+      "sessions": [
+        {
+          "id": "tcpm-2026-12-practica-1entrenamiento",
+          "kind": "practica",
+          "name": "1° Entrenamiento",
+          "start": "2026-12-12T11:15:00-03:00",
+          "timeKnown": true,
+          "durationMin": 20,
+          "timeStatus": "confirmed",
+          "timeSources": [
+            {
+              "name": "ACTC (cronograma oficial)",
+              "url": "https://actc.org.ar/tcm/noticias/horarios-para-el-fin-de-semana-2026-12-11",
+              "start": "11:15"
+            }
+          ]
+        },
+        {
+          "id": "tcpm-2026-12-practica-2entrenamiento",
+          "kind": "practica",
+          "name": "2° Entrenamiento",
+          "start": "2026-12-12T13:52:00-03:00",
+          "timeKnown": true,
+          "durationMin": 20,
+          "timeStatus": "confirmed",
+          "timeSources": [
+            {
+              "name": "ACTC (cronograma oficial)",
+              "url": "https://actc.org.ar/tcm/noticias/horarios-para-el-fin-de-semana-2026-12-11",
+              "start": "13:52"
+            }
+          ]
+        },
+        {
+          "id": "tcpm-2026-12-clasificacion-clasificacion",
+          "kind": "clasificacion",
+          "name": "Clasificación",
+          "start": "2026-12-12T17:00:00-03:00",
+          "timeKnown": true,
+          "durationMin": 8,
+          "timeStatus": "confirmed",
+          "timeSources": [
+            {
+              "name": "ACTC (cronograma oficial)",
+              "url": "https://actc.org.ar/tcm/noticias/horarios-para-el-fin-de-semana-2026-12-11",
+              "start": "17:00"
+            }
+          ]
+        },
+        {
+          "id": "tcpm-2026-12-serie-serieunica",
+          "kind": "serie",
+          "name": "Serie única",
+          "start": "2026-12-13T09:15:00-03:00",
+          "timeKnown": true,
+          "durationMin": 20,
+          "timeStatus": "confirmed",
+          "timeSources": [
+            {
+              "name": "ACTC (cronograma oficial)",
+              "url": "https://actc.org.ar/tcm/noticias/horarios-para-el-fin-de-semana-2026-12-11",
+              "start": "09:15"
+            }
+          ]
+        },
+        {
+          "id": "tcpm-2026-12-final-final",
+          "kind": "final",
+          "name": "Final",
+          "start": "2026-12-13T14:10:00-03:00",
+          "timeKnown": true,
+          "durationMin": 20,
+          "timeStatus": "confirmed",
+          "timeSources": [
+            {
+              "name": "ACTC (cronograma oficial)",
+              "url": "https://actc.org.ar/tcm/noticias/horarios-para-el-fin-de-semana-2026-12-11",
+              "start": "14:10"
+            }
+          ]
+        }
+      ],
+      "source": "ACTC (calendario)"
+    },
+    {
+      "id": "tcm-2026-12",
+      "seriesId": "tc-mouras",
+      "round": 12,
+      "name": "Fecha 12 · La Plata",
+      "circuit": {
+        "name": "Roberto José Mouras",
+        "city": "La Plata",
+        "country": "Argentina",
+        "flag": "AR",
+        "province": "Buenos Aires"
+      },
+      "sessions": [
+        {
+          "id": "tcm-2026-12-practica-1entrenamiento",
+          "kind": "practica",
+          "name": "1° Entrenamiento",
+          "start": "2026-12-12T11:40:00-03:00",
+          "timeKnown": true,
+          "durationMin": 20,
+          "timeStatus": "confirmed",
+          "timeSources": [
+            {
+              "name": "ACTC (cronograma oficial)",
+              "url": "https://actc.org.ar/tcm/noticias/horarios-para-el-fin-de-semana-2026-12-11",
+              "start": "11:40"
+            }
+          ]
+        },
+        {
+          "id": "tcm-2026-12-practica-2entrenamiento",
+          "kind": "practica",
+          "name": "2° Entrenamiento",
+          "start": "2026-12-12T14:16:00-03:00",
+          "timeKnown": true,
+          "durationMin": 20,
+          "timeStatus": "confirmed",
+          "timeSources": [
+            {
+              "name": "ACTC (cronograma oficial)",
+              "url": "https://actc.org.ar/tcm/noticias/horarios-para-el-fin-de-semana-2026-12-11",
+              "start": "14:16"
+            }
+          ]
+        },
+        {
+          "id": "tcm-2026-12-clasificacion-clasificacion",
+          "kind": "clasificacion",
+          "name": "Clasificación",
+          "start": "2026-12-12T17:12:00-03:00",
+          "timeKnown": true,
+          "durationMin": 8,
+          "timeStatus": "confirmed",
+          "timeSources": [
+            {
+              "name": "ACTC (cronograma oficial)",
+              "url": "https://actc.org.ar/tcm/noticias/horarios-para-el-fin-de-semana-2026-12-11",
+              "start": "17:12"
+            }
+          ]
+        },
+        {
+          "id": "tcm-2026-12-serie-serieunica",
+          "kind": "serie",
+          "name": "Serie única",
+          "start": "2026-12-13T09:40:00-03:00",
+          "timeKnown": true,
+          "durationMin": 20,
+          "timeStatus": "confirmed",
+          "timeSources": [
+            {
+              "name": "ACTC (cronograma oficial)",
+              "url": "https://actc.org.ar/tcm/noticias/horarios-para-el-fin-de-semana-2026-12-11",
+              "start": "09:40"
+            }
+          ]
+        },
+        {
+          "id": "tcm-2026-12-final-final",
+          "kind": "final",
+          "name": "Final",
+          "start": "2026-12-13T14:48:00-03:00",
+          "timeKnown": true,
+          "durationMin": 25,
+          "timeStatus": "confirmed",
+          "timeSources": [
+            {
+              "name": "ACTC (cronograma oficial)",
+              "url": "https://actc.org.ar/tcm/noticias/horarios-para-el-fin-de-semana-2026-12-11",
+              "start": "14:48"
+            }
+          ]
+        }
+      ],
+      "source": "ACTC (calendario)"
+    },
+    {
       "id": "formula-nacional-2026-10",
       "seriesId": "formula-nacional",
       "round": 10,
@@ -242860,54 +243052,6 @@
           "durationMin": 30
         }
       ]
-    },
-    {
-      "id": "tcm-2026-12",
-      "seriesId": "tc-mouras",
-      "round": 12,
-      "name": "Fecha 12 · La Plata",
-      "circuit": {
-        "name": "Roberto José Mouras",
-        "city": "La Plata",
-        "country": "Argentina",
-        "flag": "AR",
-        "province": "Buenos Aires"
-      },
-      "sessions": [
-        {
-          "id": "tcm-2026-12-final",
-          "kind": "final",
-          "name": "Final",
-          "start": "2026-12-13T12:00:00-03:00",
-          "timeKnown": false,
-          "durationMin": 35
-        }
-      ],
-      "source": "ACTC (calendario)"
-    },
-    {
-      "id": "tcpm-2026-12",
-      "seriesId": "tc-pista-mouras",
-      "round": 12,
-      "name": "Fecha 12 · La Plata",
-      "circuit": {
-        "name": "Roberto José Mouras",
-        "city": "La Plata",
-        "country": "Argentina",
-        "flag": "AR",
-        "province": "Buenos Aires"
-      },
-      "sessions": [
-        {
-          "id": "tcpm-2026-12-final",
-          "kind": "final",
-          "name": "Final",
-          "start": "2026-12-13T12:00:00-03:00",
-          "timeKnown": false,
-          "durationMin": 30
-        }
-      ],
-      "source": "ACTC (calendario)"
     },
     {
       "id": "tcpk-2026-11",
@@ -249723,12 +249867,12 @@
       "standingsSource": "https://actc.org.ar/tcppk/campeonato"
     },
     "schedules": {
-      "notes": 29,
+      "notes": 30,
       "officialPdfs": 0,
-      "sessions": 332,
-      "confirmed": 10,
+      "sessions": 342,
+      "confirmed": 20,
       "conflicts": 0,
-      "eventsWithTimes": 50
+      "eventsWithTimes": 52
     },
     "timing": {
       "documents": 1001,
