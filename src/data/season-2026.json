@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T22:47:50.615Z",
+  "generatedAt": "2026-12-11T23:37:50.483Z",
   "events": [
     {
       "id": "tcm-2026-1",
@@ -242764,6 +242764,843 @@
       "source": "nuevocarshow.com.ar (calendario y planillas de cronometraje)"
     },
     {
+      "id": "cordoba-pista-2026-7",
+      "seriesId": "cordoba-pista",
+      "round": 7,
+      "name": "Fecha 7 · Río Cuarto",
+      "circuit": {
+        "name": "Autódromo Parque Ciudad de Río Cuarto",
+        "city": "Río Cuarto",
+        "country": "Argentina",
+        "flag": "AR",
+        "province": "Córdoba"
+      },
+      "sessions": [
+        {
+          "id": "cordoba-pista-2026-7-tcp4000-practica1",
+          "classId": "tcp4000",
+          "kind": "practica",
+          "name": "1° Entrenamiento TCP 4000",
+          "start": "2026-12-11T13:29:00-03:00",
+          "timeKnown": true,
+          "timeStatus": "confirmed",
+          "timeSources": [
+            {
+              "name": "Speedhive (cronometraje FRAD)",
+              "url": "https://speedhive.mylaps.com/events/3804992",
+              "start": "2026-12-11T13:29:00-03:00"
+            }
+          ],
+          "durationMin": 25,
+          "results": [
+            {
+              "pos": 1,
+              "number": "1",
+              "driver": "Fernando Lombardi",
+              "team": "",
+              "gap": "1:36.477",
+              "laps": 7
+            },
+            {
+              "pos": 2,
+              "number": "48",
+              "driver": "Pablo Vendrame",
+              "team": "",
+              "gap": "+0.176",
+              "laps": 6
+            },
+            {
+              "pos": 3,
+              "number": "3",
+              "driver": "Esteban Soave",
+              "team": "",
+              "gap": "+0.640",
+              "laps": 5
+            },
+            {
+              "pos": 4,
+              "number": "9",
+              "driver": "Diego A. Martinez",
+              "team": "",
+              "gap": "+1.058",
+              "laps": 8
+            },
+            {
+              "pos": 5,
+              "number": "10",
+              "driver": "Diego Minudri",
+              "team": "",
+              "gap": "+1.211",
+              "laps": 5
+            },
+            {
+              "pos": 6,
+              "number": "58",
+              "driver": "Guillermo Ponce",
+              "team": "",
+              "gap": "+1.672",
+              "laps": 6
+            },
+            {
+              "pos": 7,
+              "number": "57",
+              "driver": "Guillermo Saby",
+              "team": "",
+              "gap": "+2.912",
+              "laps": 2
+            },
+            {
+              "pos": 8,
+              "number": "46",
+              "driver": "Roberto Gomez",
+              "team": "",
+              "gap": "+5.296",
+              "laps": 7
+            },
+            {
+              "pos": 9,
+              "number": "77",
+              "driver": "Jorge A Teppa",
+              "team": "",
+              "gap": "+9.488",
+              "laps": 5
+            }
+          ],
+          "resultsSource": {
+            "name": "Speedhive · cronometraje FRAD (provisorio)",
+            "url": "https://speedhive.mylaps.com/sessions/13169978"
+          }
+        },
+        {
+          "id": "cordoba-pista-2026-7-frplus-practica1",
+          "classId": "frplus",
+          "kind": "practica",
+          "name": "1° Entrenamiento FR Plus",
+          "start": "2026-12-11T13:45:00-03:00",
+          "timeKnown": true,
+          "timeStatus": "confirmed",
+          "timeSources": [
+            {
+              "name": "Speedhive (cronometraje FRAD)",
+              "url": "https://speedhive.mylaps.com/events/3804992",
+              "start": "2026-12-11T13:45:00-03:00"
+            }
+          ],
+          "durationMin": 25,
+          "results": [
+            {
+              "pos": 1,
+              "number": "4",
+              "driver": "Bautista Della Santina",
+              "team": "",
+              "gap": "1:29.522",
+              "laps": 4
+            },
+            {
+              "pos": 2,
+              "number": "7",
+              "driver": "Francisco Olmos",
+              "team": "",
+              "gap": "+0.049",
+              "laps": 5
+            },
+            {
+              "pos": 3,
+              "number": "15",
+              "driver": "Pedro Gastaldi",
+              "team": "",
+              "gap": "+0.364",
+              "laps": 7
+            },
+            {
+              "pos": 4,
+              "number": "28",
+              "driver": "Cristian Albuixech",
+              "team": "",
+              "gap": "+6.179",
+              "laps": 4
+            },
+            {
+              "pos": 5,
+              "number": "77",
+              "driver": "Ignacio A. Herlein",
+              "team": "",
+              "gap": "+9.731",
+              "laps": 1
+            },
+            {
+              "pos": 6,
+              "number": "32",
+              "driver": "Lucas Fornero",
+              "team": "",
+              "gap": "+16.104",
+              "laps": 3
+            },
+            {
+              "pos": 7,
+              "number": "6",
+              "driver": "Nicolas Lombardi",
+              "team": "",
+              "gap": ""
+            }
+          ],
+          "resultsSource": {
+            "name": "Speedhive · cronometraje FRAD (provisorio)",
+            "url": "https://speedhive.mylaps.com/sessions/13169942"
+          }
+        },
+        {
+          "id": "cordoba-pista-2026-7-tc4000-practica1",
+          "classId": "tc4000",
+          "kind": "practica",
+          "name": "1° Entrenamiento TC 4000",
+          "start": "2026-12-11T14:07:00-03:00",
+          "timeKnown": true,
+          "timeStatus": "confirmed",
+          "timeSources": [
+            {
+              "name": "Speedhive (cronometraje FRAD)",
+              "url": "https://speedhive.mylaps.com/events/3804992",
+              "start": "2026-12-11T14:07:00-03:00"
+            }
+          ],
+          "durationMin": 25,
+          "results": [
+            {
+              "pos": 1,
+              "number": "75",
+              "driver": "Gustavo Vaschetti",
+              "team": "",
+              "gap": "1:32.613",
+              "laps": 10
+            },
+            {
+              "pos": 2,
+              "number": "88",
+              "driver": "Dario Dangelo",
+              "team": "",
+              "gap": "+0.363",
+              "laps": 6
+            },
+            {
+              "pos": 3,
+              "number": "66",
+              "driver": "Genaro Rasetto",
+              "team": "",
+              "gap": "+0.418",
+              "laps": 4
+            },
+            {
+              "pos": 4,
+              "number": "17",
+              "driver": "Ricardo Vanini (h)",
+              "team": "",
+              "gap": "+0.787",
+              "laps": 8
+            },
+            {
+              "pos": 5,
+              "number": "7",
+              "driver": "Dario Necochea",
+              "team": "",
+              "gap": "+0.883",
+              "laps": 4
+            },
+            {
+              "pos": 6,
+              "number": "4",
+              "driver": "German Zafra",
+              "team": "",
+              "gap": "+1.086",
+              "laps": 4
+            },
+            {
+              "pos": 7,
+              "number": "1",
+              "driver": "Mauricio Longo",
+              "team": "",
+              "gap": "+1.469",
+              "laps": 7
+            },
+            {
+              "pos": 8,
+              "number": "9",
+              "driver": "Ricardo Vidal",
+              "team": "",
+              "gap": "+1.736",
+              "laps": 7
+            },
+            {
+              "pos": 9,
+              "number": "3",
+              "driver": "Federico Terrier",
+              "team": "",
+              "gap": "+1.744",
+              "laps": 6
+            },
+            {
+              "pos": 10,
+              "number": "46",
+              "driver": "Daniel Santoni",
+              "team": "",
+              "gap": "+2.325",
+              "laps": 4
+            }
+          ],
+          "resultsSource": {
+            "name": "Speedhive · cronometraje FRAD (provisorio)",
+            "url": "https://speedhive.mylaps.com/sessions/13169966"
+          }
+        },
+        {
+          "id": "cordoba-pista-2026-7-tcp4000-practica2",
+          "classId": "tcp4000",
+          "kind": "practica",
+          "name": "2° Entrenamiento TCP 4000",
+          "start": "2026-12-11T15:27:00-03:00",
+          "timeKnown": true,
+          "timeStatus": "confirmed",
+          "timeSources": [
+            {
+              "name": "Speedhive (cronometraje FRAD)",
+              "url": "https://speedhive.mylaps.com/events/3804992",
+              "start": "2026-12-11T15:27:00-03:00"
+            }
+          ],
+          "durationMin": 25,
+          "results": [
+            {
+              "pos": 1,
+              "number": "9",
+              "driver": "Diego A. Martinez",
+              "team": "",
+              "gap": "1:35.457",
+              "laps": 9
+            },
+            {
+              "pos": 2,
+              "number": "10",
+              "driver": "Diego Minudri",
+              "team": "",
+              "gap": "+0.325",
+              "laps": 6
+            },
+            {
+              "pos": 3,
+              "number": "58",
+              "driver": "Guillermo Ponce",
+              "team": "",
+              "gap": "+0.521",
+              "laps": 10
+            },
+            {
+              "pos": 4,
+              "number": "1",
+              "driver": "Fernando Lombardi",
+              "team": "",
+              "gap": "+0.741",
+              "laps": 11
+            },
+            {
+              "pos": 5,
+              "number": "3",
+              "driver": "Esteban Soave",
+              "team": "",
+              "gap": "+0.841",
+              "laps": 6
+            },
+            {
+              "pos": 6,
+              "number": "57",
+              "driver": "Guillermo Saby",
+              "team": "",
+              "gap": "+0.844",
+              "laps": 8
+            },
+            {
+              "pos": 7,
+              "number": "45",
+              "driver": "Gaston Forcheri",
+              "team": "",
+              "gap": "+0.914",
+              "laps": 12
+            },
+            {
+              "pos": 8,
+              "number": "48",
+              "driver": "Pablo Vendrame",
+              "team": "",
+              "gap": "+1.444",
+              "laps": 13
+            },
+            {
+              "pos": 9,
+              "number": "46",
+              "driver": "Roberto Gomez",
+              "team": "",
+              "gap": "+3.564",
+              "laps": 12
+            },
+            {
+              "pos": 10,
+              "number": "4",
+              "driver": "Mario Espina",
+              "team": "",
+              "gap": "+5.065",
+              "laps": 3
+            },
+            {
+              "pos": 11,
+              "number": "77",
+              "driver": "Jorge A Teppa",
+              "team": "",
+              "gap": "+6.494",
+              "laps": 11
+            }
+          ],
+          "resultsSource": {
+            "name": "Speedhive · cronometraje FRAD (provisorio)",
+            "url": "https://speedhive.mylaps.com/sessions/13169981"
+          }
+        },
+        {
+          "id": "cordoba-pista-2026-7-frplus-practica2",
+          "classId": "frplus",
+          "kind": "practica",
+          "name": "2° Entrenamiento FR Plus",
+          "start": "2026-12-11T15:49:00-03:00",
+          "timeKnown": true,
+          "timeStatus": "confirmed",
+          "timeSources": [
+            {
+              "name": "Speedhive (cronometraje FRAD)",
+              "url": "https://speedhive.mylaps.com/events/3804992",
+              "start": "2026-12-11T15:49:00-03:00"
+            }
+          ],
+          "durationMin": 25,
+          "results": [
+            {
+              "pos": 1,
+              "number": "15",
+              "driver": "Pedro Gastaldi",
+              "team": "",
+              "gap": "1:28.873",
+              "laps": 11
+            },
+            {
+              "pos": 2,
+              "number": "4",
+              "driver": "Bautista Della Santina",
+              "team": "",
+              "gap": "+0.406",
+              "laps": 12
+            },
+            {
+              "pos": 3,
+              "number": "7",
+              "driver": "Francisco Olmos",
+              "team": "",
+              "gap": "+0.586",
+              "laps": 6
+            },
+            {
+              "pos": 4,
+              "number": "77",
+              "driver": "Ignacio A. Herlein",
+              "team": "",
+              "gap": "+1.908",
+              "laps": 11
+            },
+            {
+              "pos": 5,
+              "number": "37",
+              "driver": "Joaquin Alzamendi",
+              "team": "",
+              "gap": "+1.914",
+              "laps": 4
+            },
+            {
+              "pos": 6,
+              "number": "6",
+              "driver": "Nicolas Lombardi",
+              "team": "",
+              "gap": "",
+              "laps": 6
+            },
+            {
+              "pos": 7,
+              "number": "32",
+              "driver": "Lucas Fornero",
+              "team": "",
+              "gap": ""
+            }
+          ],
+          "resultsSource": {
+            "name": "Speedhive · cronometraje FRAD (provisorio)",
+            "url": "https://speedhive.mylaps.com/sessions/13169945"
+          }
+        },
+        {
+          "id": "cordoba-pista-2026-7-tc4000-practica2",
+          "classId": "tc4000",
+          "kind": "practica",
+          "name": "2° Entrenamiento TC 4000",
+          "start": "2026-12-11T16:22:00-03:00",
+          "timeKnown": true,
+          "timeStatus": "confirmed",
+          "timeSources": [
+            {
+              "name": "Speedhive (cronometraje FRAD)",
+              "url": "https://speedhive.mylaps.com/events/3804992",
+              "start": "2026-12-11T16:22:00-03:00"
+            }
+          ],
+          "durationMin": 25,
+          "results": [
+            {
+              "pos": 1,
+              "number": "17",
+              "driver": "Ricardo Vanini (h)",
+              "team": "",
+              "gap": "1:32.432",
+              "laps": 4
+            },
+            {
+              "pos": 2,
+              "number": "66",
+              "driver": "Genaro Rasetto",
+              "team": "",
+              "gap": "+0.098",
+              "laps": 11
+            },
+            {
+              "pos": 3,
+              "number": "88",
+              "driver": "Dario Dangelo",
+              "team": "",
+              "gap": "+0.196",
+              "laps": 8
+            },
+            {
+              "pos": 4,
+              "number": "3",
+              "driver": "Federico Terrier",
+              "team": "",
+              "gap": "+0.401",
+              "laps": 8
+            },
+            {
+              "pos": 5,
+              "number": "46",
+              "driver": "Daniel Santoni",
+              "team": "",
+              "gap": "+0.692",
+              "laps": 9
+            },
+            {
+              "pos": 6,
+              "number": "4",
+              "driver": "German Zafra",
+              "team": "",
+              "gap": "+0.736",
+              "laps": 7
+            },
+            {
+              "pos": 7,
+              "number": "7",
+              "driver": "Dario Necochea",
+              "team": "",
+              "gap": "+0.971",
+              "laps": 8
+            },
+            {
+              "pos": 8,
+              "number": "9",
+              "driver": "Ricardo Vidal",
+              "team": "",
+              "gap": "+1.291",
+              "laps": 8
+            },
+            {
+              "pos": 9,
+              "number": "1",
+              "driver": "Mauricio Longo",
+              "team": "",
+              "gap": "+1.499",
+              "laps": 2
+            }
+          ],
+          "resultsSource": {
+            "name": "Speedhive · cronometraje FRAD (provisorio)",
+            "url": "https://speedhive.mylaps.com/sessions/13169969"
+          }
+        },
+        {
+          "id": "cordoba-pista-2026-7-tcp4000-practica3",
+          "classId": "tcp4000",
+          "kind": "practica",
+          "name": "3° Entrenamiento TCP 4000",
+          "start": "2026-12-11T18:02:00-03:00",
+          "timeKnown": true,
+          "timeStatus": "confirmed",
+          "timeSources": [
+            {
+              "name": "Speedhive (cronometraje FRAD)",
+              "url": "https://speedhive.mylaps.com/events/3804992",
+              "start": "2026-12-11T18:02:00-03:00"
+            }
+          ],
+          "durationMin": 25,
+          "results": [
+            {
+              "pos": 1,
+              "number": "45",
+              "driver": "Gaston Forcheri",
+              "team": "",
+              "gap": "1:35.583",
+              "laps": 6
+            },
+            {
+              "pos": 2,
+              "number": "3",
+              "driver": "Esteban Soave",
+              "team": "",
+              "gap": "+0.215",
+              "laps": 7
+            },
+            {
+              "pos": 3,
+              "number": "48",
+              "driver": "Pablo Vendrame",
+              "team": "",
+              "gap": "+0.408",
+              "laps": 8
+            },
+            {
+              "pos": 4,
+              "number": "57",
+              "driver": "Guillermo Saby",
+              "team": "",
+              "gap": "+0.434",
+              "laps": 6
+            },
+            {
+              "pos": 5,
+              "number": "1",
+              "driver": "Fernando Lombardi",
+              "team": "",
+              "gap": "+0.636",
+              "laps": 5
+            },
+            {
+              "pos": 6,
+              "number": "4",
+              "driver": "Mario Espina",
+              "team": "",
+              "gap": "+0.952",
+              "laps": 8
+            },
+            {
+              "pos": 7,
+              "number": "46",
+              "driver": "Roberto Gomez",
+              "team": "",
+              "gap": "+3.056",
+              "laps": 7
+            },
+            {
+              "pos": 8,
+              "number": "77",
+              "driver": "Jorge A Teppa",
+              "team": "",
+              "gap": "+6.171",
+              "laps": 9
+            },
+            {
+              "pos": 9,
+              "number": "9",
+              "driver": "Diego A. Martinez",
+              "team": "",
+              "gap": "+11.797",
+              "laps": 4
+            }
+          ],
+          "resultsSource": {
+            "name": "Speedhive · cronometraje FRAD (provisorio)",
+            "url": "https://speedhive.mylaps.com/sessions/13169984"
+          }
+        },
+        {
+          "id": "cordoba-pista-2026-7-frplus-practica3",
+          "classId": "frplus",
+          "kind": "practica",
+          "name": "3° Entrenamiento FR Plus",
+          "start": "2026-12-11T18:24:00-03:00",
+          "timeKnown": true,
+          "timeStatus": "confirmed",
+          "timeSources": [
+            {
+              "name": "Speedhive (cronometraje FRAD)",
+              "url": "https://speedhive.mylaps.com/events/3804992",
+              "start": "2026-12-11T18:24:00-03:00"
+            }
+          ],
+          "durationMin": 25,
+          "results": [
+            {
+              "pos": 1,
+              "number": "37",
+              "driver": "Joaquin Alzamendi",
+              "team": "",
+              "gap": "1:28.128",
+              "laps": 11
+            },
+            {
+              "pos": 2,
+              "number": "44",
+              "driver": "Angel B. Marino",
+              "team": "",
+              "gap": "+0.022",
+              "laps": 10
+            },
+            {
+              "pos": 3,
+              "number": "4",
+              "driver": "Bautista Della Santina",
+              "team": "",
+              "gap": "+0.027",
+              "laps": 8
+            },
+            {
+              "pos": 4,
+              "number": "15",
+              "driver": "Pedro Gastaldi",
+              "team": "",
+              "gap": "+0.194",
+              "laps": 10
+            },
+            {
+              "pos": 5,
+              "number": "7",
+              "driver": "Francisco Olmos",
+              "team": "",
+              "gap": "+0.330",
+              "laps": 8
+            },
+            {
+              "pos": 6,
+              "number": "32",
+              "driver": "Lucas Fornero",
+              "team": "",
+              "gap": "+1.680",
+              "laps": 12
+            },
+            {
+              "pos": 7,
+              "number": "77",
+              "driver": "Ignacio A. Herlein",
+              "team": "",
+              "gap": "+2.378",
+              "laps": 7
+            },
+            {
+              "pos": 8,
+              "number": "6",
+              "driver": "Nicolas Lombardi",
+              "team": "",
+              "gap": "",
+              "laps": 6
+            },
+            {
+              "pos": 9,
+              "number": "28",
+              "driver": "Cristian Albuixech",
+              "team": "",
+              "gap": ""
+            }
+          ],
+          "resultsSource": {
+            "name": "Speedhive · cronometraje FRAD (provisorio)",
+            "url": "https://speedhive.mylaps.com/sessions/13169948"
+          }
+        },
+        {
+          "id": "cordoba-pista-2026-7-tc4000-practica3",
+          "classId": "tc4000",
+          "kind": "practica",
+          "name": "3° Entrenamiento TC 4000",
+          "start": "2026-12-11T18:34:00-03:00",
+          "timeKnown": true,
+          "timeStatus": "confirmed",
+          "timeSources": [
+            {
+              "name": "Speedhive (cronometraje FRAD)",
+              "url": "https://speedhive.mylaps.com/events/3804992",
+              "start": "2026-12-11T18:34:00-03:00"
+            }
+          ],
+          "durationMin": 25,
+          "results": [
+            {
+              "pos": 1,
+              "number": "4",
+              "driver": "German Zafra",
+              "team": "",
+              "gap": "1:32.104",
+              "laps": 4
+            },
+            {
+              "pos": 2,
+              "number": "1",
+              "driver": "Mauricio Longo",
+              "team": "",
+              "gap": "+0.566",
+              "laps": 7
+            },
+            {
+              "pos": 3,
+              "number": "3",
+              "driver": "Federico Terrier",
+              "team": "",
+              "gap": "+0.688",
+              "laps": 3
+            },
+            {
+              "pos": 4,
+              "number": "66",
+              "driver": "Genaro Rasetto",
+              "team": "",
+              "gap": "+0.723",
+              "laps": 4
+            },
+            {
+              "pos": 5,
+              "number": "9",
+              "driver": "Ricardo Vidal",
+              "team": "",
+              "gap": "+1.496",
+              "laps": 4
+            },
+            {
+              "pos": 6,
+              "number": "46",
+              "driver": "Daniel Santoni",
+              "team": "",
+              "gap": "+1:00.008",
+              "laps": 1
+            }
+          ],
+          "resultsSource": {
+            "name": "Speedhive · cronometraje FRAD (provisorio)",
+            "url": "https://speedhive.mylaps.com/sessions/13169972"
+          }
+        }
+      ],
+      "source": "MyLaps Speedhive (cronometraje de la FRAD)",
+      "speedhiveEventId": 3804992
+    },
+    {
       "id": "tcppk-2026-11",
       "seriesId": "tc-pista-pick-up",
       "round": 11,
@@ -248991,8 +249828,8 @@
       }
     },
     "cordobaPista": {
-      "events": 6,
-      "filledResults": 0,
+      "events": 7,
+      "filledResults": 9,
       "errors": [],
       "ignored": [
         "evento 3611013: sede desconocida «PEDRO DEVALLE»",

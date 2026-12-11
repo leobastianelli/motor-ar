@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T21:07:51.543Z",
+  "generatedAt": "2026-12-11T23:37:51.927Z",
   "drivers": [
     {
       "key": "adrian canavesio",
@@ -843,7 +843,7 @@
       },
       "teams": {},
       "firstSeen": "2026-04-03",
-      "lastSeen": "2026-09-27"
+      "lastSeen": "2026-12-11"
     },
     {
       "key": "antonino garcia",
@@ -1150,7 +1150,7 @@
         "formula-nacional": "Della Santina Competición"
       },
       "firstSeen": "2026-04-03",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-12-11"
     },
     {
       "key": "bautista faccioli",
@@ -1832,7 +1832,7 @@
       },
       "teams": {},
       "firstSeen": "2026-05-09",
-      "lastSeen": "2026-09-27"
+      "lastSeen": "2026-12-11"
     },
     {
       "key": "cristian dezotti",
@@ -2135,7 +2135,7 @@
       },
       "teams": {},
       "firstSeen": "2026-04-03",
-      "lastSeen": "2026-08-23"
+      "lastSeen": "2026-12-11"
     },
     {
       "key": "daniella ore",
@@ -2240,6 +2240,24 @@
       "lastSeen": "2026-11-08"
     },
     {
+      "key": "dangelo dario",
+      "keys": [
+        "dangelo dario"
+      ],
+      "slug": "dario-dangelo",
+      "name": "Dario Dangelo",
+      "aliases": [],
+      "series": [
+        "cordoba-pista"
+      ],
+      "numbers": {
+        "cordoba-pista": "88"
+      },
+      "teams": {},
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11"
+    },
+    {
       "key": "dario giudice",
       "keys": [
         "dario giudice"
@@ -2295,7 +2313,7 @@
       },
       "teams": {},
       "firstSeen": "2026-04-03",
-      "lastSeen": "2026-09-27"
+      "lastSeen": "2026-12-11"
     },
     {
       "key": "delfina villaberde",
@@ -2333,7 +2351,7 @@
       },
       "teams": {},
       "firstSeen": "2026-04-03",
-      "lastSeen": "2026-09-27"
+      "lastSeen": "2026-12-11"
     },
     {
       "key": "azar diego",
@@ -2527,7 +2545,7 @@
       },
       "teams": {},
       "firstSeen": "2026-04-04",
-      "lastSeen": "2026-09-27"
+      "lastSeen": "2026-12-11"
     },
     {
       "key": "diego semper",
@@ -3035,7 +3053,7 @@
       },
       "teams": {},
       "firstSeen": "2026-04-03",
-      "lastSeen": "2026-09-27"
+      "lastSeen": "2026-12-11"
     },
     {
       "key": "eugenio provens",
@@ -3692,7 +3710,7 @@
       },
       "teams": {},
       "firstSeen": "2026-04-03",
-      "lastSeen": "2026-09-27"
+      "lastSeen": "2026-12-11"
     },
     {
       "key": "federico villagra",
@@ -3877,6 +3895,24 @@
       ]
     },
     {
+      "key": "fernando lombardi",
+      "keys": [
+        "fernando lombardi"
+      ],
+      "slug": "fernando-lombardi",
+      "name": "Fernando Lombardi",
+      "aliases": [],
+      "series": [
+        "cordoba-pista"
+      ],
+      "numbers": {
+        "cordoba-pista": "1"
+      },
+      "teams": {},
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11"
+    },
+    {
       "key": "fernando muller",
       "keys": [
         "fernando muller"
@@ -4056,7 +4092,7 @@
       },
       "teams": {},
       "firstSeen": "2026-07-04",
-      "lastSeen": "2026-09-27"
+      "lastSeen": "2026-12-11"
     },
     {
       "key": "bugliotti francisco viel",
@@ -4500,7 +4536,7 @@
       },
       "teams": {},
       "firstSeen": "2026-05-09",
-      "lastSeen": "2026-09-27"
+      "lastSeen": "2026-12-11"
     },
     {
       "key": "gaston giordano",
@@ -4728,7 +4764,7 @@
       },
       "teams": {},
       "firstSeen": "2026-04-03",
-      "lastSeen": "2026-09-27"
+      "lastSeen": "2026-12-11"
     },
     {
       "key": "geraldine ostapovich",
@@ -4885,7 +4921,7 @@
       },
       "teams": {},
       "firstSeen": "2026-05-09",
-      "lastSeen": "2026-09-27"
+      "lastSeen": "2026-12-11"
     },
     {
       "key": "casale geronimo",
@@ -5162,7 +5198,7 @@
       },
       "teams": {},
       "firstSeen": "2026-04-03",
-      "lastSeen": "2026-09-27"
+      "lastSeen": "2026-12-11"
     },
     {
       "key": "guillermo saby",
@@ -5180,7 +5216,7 @@
       },
       "teams": {},
       "firstSeen": "2026-04-03",
-      "lastSeen": "2026-09-27"
+      "lastSeen": "2026-12-11"
     },
     {
       "key": "fernigrini gustavo",
@@ -5280,7 +5316,7 @@
       },
       "teams": {},
       "firstSeen": "2026-04-04",
-      "lastSeen": "2026-09-27"
+      "lastSeen": "2026-12-11"
     },
     {
       "key": "herman ochetti",
@@ -5503,7 +5539,7 @@
       },
       "teams": {},
       "firstSeen": "2026-04-03",
-      "lastSeen": "2026-09-27"
+      "lastSeen": "2026-12-11"
     },
     {
       "key": "anselmi ignacio",
@@ -6163,7 +6199,7 @@
       },
       "teams": {},
       "firstSeen": "2026-04-03",
-      "lastSeen": "2026-09-27"
+      "lastSeen": "2026-12-11"
     },
     {
       "key": "del joaquin pino",
@@ -6452,6 +6488,24 @@
       },
       "firstSeen": "2026-02-07",
       "lastSeen": "2026-12-06"
+    },
+    {
+      "key": "a jorge teppa",
+      "keys": [
+        "a jorge teppa"
+      ],
+      "slug": "jorge-a-teppa",
+      "name": "Jorge A Teppa",
+      "aliases": [],
+      "series": [
+        "cordoba-pista"
+      ],
+      "numbers": {
+        "cordoba-pista": "77"
+      },
+      "teams": {},
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11"
     },
     {
       "key": "barrio jorge",
@@ -8574,7 +8628,7 @@
       },
       "teams": {},
       "firstSeen": "2026-04-03",
-      "lastSeen": "2026-09-27"
+      "lastSeen": "2026-12-11"
     },
     {
       "key": "guerra lucas",
@@ -9640,7 +9694,7 @@
       },
       "teams": {},
       "firstSeen": "2026-04-04",
-      "lastSeen": "2026-09-27"
+      "lastSeen": "2026-12-11"
     },
     {
       "key": "mario massonnat",
@@ -10370,7 +10424,7 @@
       },
       "teams": {},
       "firstSeen": "2026-04-03",
-      "lastSeen": "2026-09-27"
+      "lastSeen": "2026-12-11"
     },
     {
       "key": "luciano mauricio",
@@ -11309,7 +11363,7 @@
       },
       "teams": {},
       "firstSeen": "2026-04-03",
-      "lastSeen": "2026-08-23"
+      "lastSeen": "2026-12-11"
     },
     {
       "key": "masera nicolas",
@@ -11925,7 +11979,7 @@
       },
       "teams": {},
       "firstSeen": "2026-04-03",
-      "lastSeen": "2026-09-27"
+      "lastSeen": "2026-12-11"
     },
     {
       "key": "patricio pierobon",
@@ -11946,6 +12000,24 @@
       },
       "firstSeen": "2026-10-03",
       "lastSeen": "2026-10-04"
+    },
+    {
+      "key": "gastaldi pedro",
+      "keys": [
+        "gastaldi pedro"
+      ],
+      "slug": "pedro-gastaldi",
+      "name": "Pedro Gastaldi",
+      "aliases": [],
+      "series": [
+        "cordoba-pista"
+      ],
+      "numbers": {
+        "cordoba-pista": "15"
+      },
+      "teams": {},
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11"
     },
     {
       "key": "grippo pedro",
@@ -12231,7 +12303,7 @@
       },
       "teams": {},
       "firstSeen": "2026-04-03",
-      "lastSeen": "2026-09-27",
+      "lastSeen": "2026-12-11",
       "formerSlugs": [
         "ricardo-vanini"
       ]
@@ -12270,7 +12342,7 @@
       },
       "teams": {},
       "firstSeen": "2026-04-04",
-      "lastSeen": "2026-09-27"
+      "lastSeen": "2026-12-11"
     },
     {
       "key": "carlos main roberto",
@@ -12325,11 +12397,11 @@
         "cordoba-pista"
       ],
       "numbers": {
-        "cordoba-pista": "146"
+        "cordoba-pista": "46"
       },
       "teams": {},
       "firstSeen": "2026-04-03",
-      "lastSeen": "2026-08-23"
+      "lastSeen": "2026-12-11"
     },
     {
       "key": "llibre roberto",
