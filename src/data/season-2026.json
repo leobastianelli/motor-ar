@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T17:32:06.217Z",
+  "generatedAt": "2026-12-12T18:02:45.809Z",
   "events": [
     {
       "id": "tcm-2026-1",
@@ -244342,7 +244342,69 @@
               "url": "https://actc.org.ar/tcm/noticias/horarios-para-el-fin-de-semana-2026-12-11",
               "start": "14:16"
             }
-          ]
+          ],
+          "results": [
+            {
+              "pos": 1,
+              "number": "26",
+              "driver": "Valentino Alaux",
+              "team": "Dodge",
+              "gap": "1:27.745"
+            },
+            {
+              "pos": 2,
+              "number": "176",
+              "driver": "Nicolás Jaime",
+              "team": "Dodge",
+              "gap": "+0.303"
+            },
+            {
+              "pos": 3,
+              "number": "139",
+              "driver": "Santiago Arrigoni",
+              "team": "Dodge",
+              "gap": "+0.308"
+            },
+            {
+              "pos": 4,
+              "number": "23",
+              "driver": "Alejandro Martínez",
+              "team": "Dodge",
+              "gap": "+0.973"
+            },
+            {
+              "pos": 5,
+              "number": "88",
+              "driver": "Esteban Mancuso",
+              "team": "Dodge",
+              "gap": "+1.101"
+            },
+            {
+              "pos": 6,
+              "number": "221",
+              "driver": "Esteban Luna",
+              "team": "Ford",
+              "gap": "+1.173"
+            },
+            {
+              "pos": 7,
+              "number": "58",
+              "driver": "Aldo Ortiz",
+              "team": "Dodge",
+              "gap": "+1.760"
+            },
+            {
+              "pos": 8,
+              "number": "118",
+              "driver": "Fabrizio Maggini",
+              "team": "Chevrolet",
+              "gap": "+1.824"
+            }
+          ],
+          "resultsSource": {
+            "name": "ACTC · tiempos oficiales",
+            "url": "https://tiempos.actc.org.ar/resultados/1223/ver"
+          }
         },
         {
           "id": "tcm-2026-12-clasificacion-clasificacion",
@@ -251267,8 +251329,8 @@
       "eventsWithTimes": 54
     },
     "timing": {
-      "documents": 1015,
-      "pagesFetched": 95,
+      "documents": 1017,
+      "pagesFetched": 96,
       "eventsWithResults": 75,
       "retagged": {
         "1003": {
