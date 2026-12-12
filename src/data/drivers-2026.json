@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T15:08:04.535Z",
+  "generatedAt": "2026-12-12T15:22:36.269Z",
   "drivers": [
     {
       "key": "adrian canavesio",
@@ -429,7 +429,7 @@
         "tc-mouras": "Dodge"
       },
       "firstSeen": "2026-07-25",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-12-12"
     },
     {
       "key": "alejandro cancio",
@@ -532,7 +532,7 @@
         "tc-pista": "Chevrolet"
       },
       "firstSeen": "2026-01-23",
-      "lastSeen": "2026-12-06"
+      "lastSeen": "2026-12-12"
     },
     {
       "key": "alejandro minem",
@@ -3020,7 +3020,7 @@
         "tc-mouras": "Ford"
       },
       "firstSeen": "2026-01-23",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-12-12"
     },
     {
       "key": "esteban mancuso",
@@ -3040,7 +3040,7 @@
         "tc-mouras": "Dodge"
       },
       "firstSeen": "2026-01-23",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-12-12"
     },
     {
       "key": "esteban postay",
@@ -3377,10 +3377,10 @@
         "tc-mouras": "118"
       },
       "teams": {
-        "tc-mouras": "Ford"
+        "tc-mouras": "Chevrolet"
       },
       "firstSeen": "2026-01-23",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-12-12"
     },
     {
       "key": "aldrighetti facundo",
@@ -11368,7 +11368,7 @@
         "tc-pista": "Ford"
       },
       "firstSeen": "2026-01-23",
-      "lastSeen": "2026-12-06"
+      "lastSeen": "2026-12-12"
     },
     {
       "key": "lombardi nicolas",
@@ -12939,7 +12939,7 @@
         "tc-pista": "Toyota"
       },
       "firstSeen": "2026-01-23",
-      "lastSeen": "2026-12-06"
+      "lastSeen": "2026-12-12"
     },
     {
       "key": "ballesio santiago",
@@ -14473,7 +14473,7 @@
         "f2-arg": "Werner Competición"
       },
       "firstSeen": "2026-01-23",
-      "lastSeen": "2026-12-06"
+      "lastSeen": "2026-12-12"
     },
     {
       "key": "cardoso valentino",

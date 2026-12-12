@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T15:08:03.113Z",
+  "generatedAt": "2026-12-12T15:22:34.859Z",
   "events": [
     {
       "id": "tcm-2026-1",
@@ -244202,7 +244202,70 @@
               "url": "https://actc.org.ar/tcm/noticias/horarios-para-el-fin-de-semana-2026-12-11",
               "start": "11:40"
             }
-          ]
+          ],
+          "results": [
+            {
+              "pos": 1,
+              "number": "26",
+              "driver": "Valentino Alaux",
+              "team": "Dodge",
+              "gap": "",
+              "status": "Sin tiempo"
+            },
+            {
+              "pos": 2,
+              "number": "139",
+              "driver": "Santiago Arrigoni",
+              "team": "Dodge",
+              "gap": ""
+            },
+            {
+              "pos": 3,
+              "number": "176",
+              "driver": "Nicolás Jaime",
+              "team": "Dodge",
+              "gap": ""
+            },
+            {
+              "pos": 4,
+              "number": "88",
+              "driver": "Esteban Mancuso",
+              "team": "Dodge",
+              "gap": ""
+            },
+            {
+              "pos": 5,
+              "number": "118",
+              "driver": "Fabrizio Maggini",
+              "team": "Chevrolet",
+              "gap": ""
+            },
+            {
+              "pos": 6,
+              "number": "221",
+              "driver": "Esteban Luna",
+              "team": "Ford",
+              "gap": ""
+            },
+            {
+              "pos": 7,
+              "number": "23",
+              "driver": "Alejandro Martínez",
+              "team": "Dodge",
+              "gap": ""
+            },
+            {
+              "pos": 8,
+              "number": "58",
+              "driver": "Aldo Ortiz",
+              "team": "Dodge",
+              "gap": ""
+            }
+          ],
+          "resultsSource": {
+            "name": "ACTC · tiempos oficiales",
+            "url": "https://tiempos.actc.org.ar/resultados/1215/ver"
+          }
         },
         {
           "id": "tcm-2026-12-practica-2entrenamiento",
@@ -251143,9 +251206,9 @@
       "eventsWithTimes": 54
     },
     "timing": {
-      "documents": 1007,
-      "pagesFetched": 90,
-      "eventsWithResults": 75,
+      "documents": 1009,
+      "pagesFetched": 92,
+      "eventsWithResults": 76,
       "retagged": {
         "1003": {
           "from": "tc-mouras",
