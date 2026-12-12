@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T18:02:45.809Z",
+  "generatedAt": "2026-12-12T18:12:41.241Z",
   "events": [
     {
       "id": "tcm-2026-1",
@@ -229228,581 +229228,6 @@
       "source": "ACTC (calendario)"
     },
     {
-      "id": "tcpm-2026-11",
-      "seriesId": "tc-pista-mouras",
-      "round": 11,
-      "name": "Fecha 11 · La Plata",
-      "circuit": {
-        "name": "Roberto José Mouras",
-        "city": "La Plata",
-        "country": "Argentina",
-        "flag": "AR",
-        "province": "Buenos Aires"
-      },
-      "sessions": [
-        {
-          "id": "tcpm-2026-11-practica-1entrenamiento",
-          "kind": "practica",
-          "name": "1° Entrenamiento",
-          "start": "2026-11-07T11:15:00-03:00",
-          "timeKnown": true,
-          "durationMin": 20,
-          "timeStatus": "confirmed",
-          "timeSources": [
-            {
-              "name": "ACTC (cronograma oficial)",
-              "url": "https://actc.org.ar/tcm/noticias/horarios-para-el-fin-de-semana-en-la-plata",
-              "start": "11:15"
-            }
-          ]
-        },
-        {
-          "id": "tcpm-2026-11-practica-2entrenamiento",
-          "kind": "practica",
-          "name": "2° Entrenamiento",
-          "start": "2026-11-07T13:36:00-03:00",
-          "timeKnown": true,
-          "durationMin": 30,
-          "timeStatus": "confirmed",
-          "timeSources": [
-            {
-              "name": "ACTC (cronograma oficial)",
-              "url": "https://actc.org.ar/tcm/noticias/horarios-para-el-fin-de-semana-en-la-plata",
-              "start": "13:36"
-            }
-          ],
-          "results": [
-            {
-              "pos": 1,
-              "number": "77",
-              "driver": "Ignacio Vilas",
-              "team": "Dodge",
-              "gap": "1:27.107"
-            },
-            {
-              "pos": 2,
-              "number": "199",
-              "driver": "Damián Pérez",
-              "team": "Dodge",
-              "gap": "+0.087"
-            },
-            {
-              "pos": 3,
-              "number": "63",
-              "driver": "Ignacio Lovich",
-              "team": "Dodge",
-              "gap": "+0.139"
-            },
-            {
-              "pos": 4,
-              "number": "145",
-              "driver": "Arrias Iñlaki",
-              "team": "Ford",
-              "gap": "+0.476"
-            },
-            {
-              "pos": 5,
-              "number": "111",
-              "driver": "Ignacio Quintana",
-              "team": "Torino",
-              "gap": "+0.789"
-            },
-            {
-              "pos": 6,
-              "number": "72",
-              "driver": "Ignacio Diaz",
-              "team": "Dodge",
-              "gap": "+0.844"
-            },
-            {
-              "pos": 7,
-              "number": "44",
-              "driver": "Juan José Conde",
-              "team": "Chevrolet",
-              "gap": "+0.994"
-            },
-            {
-              "pos": 8,
-              "number": "144",
-              "driver": "Martin Taha",
-              "team": "Ford",
-              "gap": "+1.454"
-            },
-            {
-              "pos": 9,
-              "number": "122",
-              "driver": "Dante Rubiera Hainze",
-              "team": "Ford",
-              "gap": "+1.466"
-            },
-            {
-              "pos": 10,
-              "number": "148",
-              "driver": "Daniel Faggiano",
-              "team": "Dodge",
-              "gap": "+3.292"
-            },
-            {
-              "pos": 11,
-              "number": "74",
-              "driver": "Facundo Ludueña",
-              "team": "Chevrolet",
-              "gap": "+3.347"
-            },
-            {
-              "pos": 12,
-              "number": "48",
-              "driver": "Mauricio Etcheverry",
-              "team": "Chevrolet",
-              "gap": "+3.451"
-            },
-            {
-              "pos": 13,
-              "number": "47",
-              "driver": "Bautista Roqueta",
-              "team": "Dodge",
-              "gap": "+4.236"
-            },
-            {
-              "pos": 14,
-              "number": "100",
-              "driver": "Leonardo Forte",
-              "team": "Ford",
-              "gap": "+21.097"
-            }
-          ],
-          "resultsSource": {
-            "name": "ACTC · tiempos oficiales",
-            "url": "https://tiempos.actc.org.ar/resultados/1109/ver"
-          }
-        },
-        {
-          "id": "tcpm-2026-11-clasificacion-clasificacion",
-          "kind": "clasificacion",
-          "name": "Clasificación",
-          "start": "2026-11-07T17:08:00-03:00",
-          "timeKnown": true,
-          "durationMin": 45,
-          "timeStatus": "confirmed",
-          "timeSources": [
-            {
-              "name": "ACTC (cronograma oficial)",
-              "url": "https://actc.org.ar/tcm/noticias/horarios-para-el-fin-de-semana-en-la-plata",
-              "start": "17:08"
-            }
-          ],
-          "results": [
-            {
-              "pos": 1,
-              "number": "77",
-              "driver": "Ignacio Vilas",
-              "team": "Dodge",
-              "gap": "1:26.354"
-            },
-            {
-              "pos": 2,
-              "number": "199",
-              "driver": "Damián Pérez",
-              "team": "Dodge",
-              "gap": "+0.300"
-            },
-            {
-              "pos": 3,
-              "number": "145",
-              "driver": "Arrias Iñlaki",
-              "team": "Ford",
-              "gap": "+0.301"
-            },
-            {
-              "pos": 4,
-              "number": "63",
-              "driver": "Ignacio Lovich",
-              "team": "Dodge",
-              "gap": "+0.403"
-            },
-            {
-              "pos": 5,
-              "number": "44",
-              "driver": "Juan José Conde",
-              "team": "Chevrolet",
-              "gap": "+0.617"
-            },
-            {
-              "pos": 6,
-              "number": "47",
-              "driver": "Bautista Roqueta",
-              "team": "Dodge",
-              "gap": "+0.808"
-            },
-            {
-              "pos": 7,
-              "number": "111",
-              "driver": "Ignacio Quintana",
-              "team": "Torino",
-              "gap": "+1.648"
-            },
-            {
-              "pos": 8,
-              "number": "100",
-              "driver": "Leonardo Forte",
-              "team": "Ford",
-              "gap": "+1.733"
-            },
-            {
-              "pos": 9,
-              "number": "122",
-              "driver": "Dante Rubiera Hainze",
-              "team": "Ford",
-              "gap": "+1.774"
-            },
-            {
-              "pos": 10,
-              "number": "72",
-              "driver": "Ignacio Diaz",
-              "team": "Dodge",
-              "gap": "+1.901"
-            },
-            {
-              "pos": 11,
-              "number": "144",
-              "driver": "Martin Taha",
-              "team": "Ford",
-              "gap": "+2.334"
-            },
-            {
-              "pos": 12,
-              "number": "148",
-              "driver": "Daniel Faggiano",
-              "team": "Dodge",
-              "gap": "+2.586"
-            },
-            {
-              "pos": 13,
-              "number": "74",
-              "driver": "Facundo Ludueña",
-              "team": "Chevrolet",
-              "gap": "+2.589"
-            },
-            {
-              "pos": 14,
-              "number": "48",
-              "driver": "Mauricio Etcheverry",
-              "team": "Chevrolet",
-              "gap": "+3.446"
-            }
-          ],
-          "resultsSource": {
-            "name": "ACTC · tiempos oficiales",
-            "url": "https://tiempos.actc.org.ar/resultados/1124/ver",
-            "provisional": {
-              "url": "https://tiempos.actc.org.ar/resultados/1120/ver",
-              "podium": [
-                {
-                  "pos": 1,
-                  "number": "77",
-                  "driver": "Ignacio Vilas"
-                },
-                {
-                  "pos": 2,
-                  "number": "199",
-                  "driver": "Damián Pérez"
-                },
-                {
-                  "pos": 3,
-                  "number": "145",
-                  "driver": "Arrias Iñlaki"
-                }
-              ]
-            },
-            "note": "Oficial"
-          }
-        },
-        {
-          "id": "tcpm-2026-11-serie-serieunica",
-          "kind": "serie",
-          "name": "Serie única",
-          "start": "2026-11-08T09:25:00-03:00",
-          "timeKnown": true,
-          "durationMin": 20,
-          "timeStatus": "confirmed",
-          "timeSources": [
-            {
-              "name": "ACTC (cronograma oficial)",
-              "url": "https://actc.org.ar/tcm/noticias/horarios-para-el-fin-de-semana-en-la-plata",
-              "start": "09:25"
-            }
-          ],
-          "results": [
-            {
-              "pos": 1,
-              "number": "199",
-              "driver": "Damián Pérez",
-              "team": "Dodge",
-              "gap": "7:22.454"
-            },
-            {
-              "pos": 2,
-              "number": "77",
-              "driver": "Ignacio Vilas",
-              "team": "Dodge",
-              "gap": "+2.003"
-            },
-            {
-              "pos": 3,
-              "number": "63",
-              "driver": "Ignacio Lovich",
-              "team": "Dodge",
-              "gap": "+2.401"
-            },
-            {
-              "pos": 4,
-              "number": "145",
-              "driver": "Arrias Iñlaki",
-              "team": "Ford",
-              "gap": "+2.822"
-            },
-            {
-              "pos": 5,
-              "number": "47",
-              "driver": "Bautista Roqueta",
-              "team": "Dodge",
-              "gap": "+3.870"
-            },
-            {
-              "pos": 6,
-              "number": "44",
-              "driver": "Juan José Conde",
-              "team": "Chevrolet",
-              "gap": "+6.101"
-            },
-            {
-              "pos": 7,
-              "number": "122",
-              "driver": "Dante Rubiera Hainze",
-              "team": "Ford",
-              "gap": "+12.339"
-            },
-            {
-              "pos": 8,
-              "number": "111",
-              "driver": "Ignacio Quintana",
-              "team": "Torino",
-              "gap": "+13.749"
-            },
-            {
-              "pos": 9,
-              "number": "74",
-              "driver": "Facundo Ludueña",
-              "team": "Chevrolet",
-              "gap": "+18.164"
-            },
-            {
-              "pos": 10,
-              "number": "144",
-              "driver": "Martin Taha",
-              "team": "Ford",
-              "gap": "+20.418"
-            },
-            {
-              "pos": 11,
-              "number": "48",
-              "driver": "Mauricio Etcheverry",
-              "team": "Chevrolet",
-              "gap": "+29.241"
-            },
-            {
-              "pos": 12,
-              "number": "100",
-              "driver": "Leonardo Forte",
-              "team": "Ford",
-              "gap": "+2 vueltas"
-            },
-            {
-              "pos": 13,
-              "number": "148",
-              "driver": "Daniel Faggiano",
-              "team": "Dodge",
-              "gap": "+2 vueltas"
-            },
-            {
-              "pos": 14,
-              "number": "72",
-              "driver": "Ignacio Diaz",
-              "team": "Dodge",
-              "gap": "+5 vueltas"
-            }
-          ],
-          "resultsSource": {
-            "name": "ACTC · tiempos oficiales",
-            "url": "https://tiempos.actc.org.ar/resultados/1131/ver",
-            "provisional": {
-              "url": "https://tiempos.actc.org.ar/resultados/1128/ver",
-              "podium": [
-                {
-                  "pos": 1,
-                  "number": "199",
-                  "driver": "Damián Pérez"
-                },
-                {
-                  "pos": 2,
-                  "number": "77",
-                  "driver": "Ignacio Vilas"
-                },
-                {
-                  "pos": 3,
-                  "number": "63",
-                  "driver": "Ignacio Lovich"
-                }
-              ]
-            },
-            "note": "Oficial"
-          }
-        },
-        {
-          "id": "tcpm-2026-11-final-final",
-          "kind": "final",
-          "name": "Final",
-          "start": "2026-11-08T14:10:00-03:00",
-          "timeKnown": true,
-          "durationMin": 20,
-          "timeStatus": "confirmed",
-          "timeSources": [
-            {
-              "name": "ACTC (cronograma oficial)",
-              "url": "https://actc.org.ar/tcm/noticias/horarios-para-el-fin-de-semana-en-la-plata",
-              "start": "14:10"
-            }
-          ],
-          "results": [
-            {
-              "pos": 1,
-              "number": "77",
-              "driver": "Ignacio Vilas",
-              "team": "Dodge",
-              "gap": "17:41.457"
-            },
-            {
-              "pos": 2,
-              "number": "199",
-              "driver": "Damián Pérez",
-              "team": "Dodge",
-              "gap": "+2.182"
-            },
-            {
-              "pos": 3,
-              "number": "63",
-              "driver": "Ignacio Lovich",
-              "team": "Dodge",
-              "gap": "+4.126"
-            },
-            {
-              "pos": 4,
-              "number": "145",
-              "driver": "Arrias Iñlaki",
-              "team": "Ford",
-              "gap": "+4.510"
-            },
-            {
-              "pos": 5,
-              "number": "44",
-              "driver": "Juan José Conde",
-              "team": "Chevrolet",
-              "gap": "+5.441"
-            },
-            {
-              "pos": 6,
-              "number": "47",
-              "driver": "Bautista Roqueta",
-              "team": "Dodge",
-              "gap": "+6.549"
-            },
-            {
-              "pos": 7,
-              "number": "111",
-              "driver": "Ignacio Quintana",
-              "team": "Torino",
-              "gap": "+9.331"
-            },
-            {
-              "pos": 8,
-              "number": "122",
-              "driver": "Dante Rubiera Hainze",
-              "team": "Ford",
-              "gap": "+9.564"
-            },
-            {
-              "pos": 9,
-              "number": "74",
-              "driver": "Facundo Ludueña",
-              "team": "Chevrolet",
-              "gap": "+31.507"
-            },
-            {
-              "pos": 10,
-              "number": "148",
-              "driver": "Daniel Faggiano",
-              "team": "Dodge",
-              "gap": "+31.841"
-            },
-            {
-              "pos": 11,
-              "number": "144",
-              "driver": "Martin Taha",
-              "team": "Ford",
-              "gap": "+32.009"
-            },
-            {
-              "pos": 12,
-              "number": "100",
-              "driver": "Leonardo Forte",
-              "team": "Ford",
-              "gap": "+39.365"
-            },
-            {
-              "pos": 13,
-              "number": "72",
-              "driver": "Ignacio Diaz",
-              "team": "Dodge",
-              "gap": "+2 vueltas"
-            },
-            {
-              "pos": 14,
-              "number": "48",
-              "driver": "Mauricio Etcheverry",
-              "team": "Chevrolet",
-              "gap": "+4 vueltas"
-            }
-          ],
-          "resultsSource": {
-            "name": "ACTC · tiempos oficiales",
-            "url": "https://tiempos.actc.org.ar/resultados/1147/ver",
-            "provisional": {
-              "url": "https://tiempos.actc.org.ar/resultados/1144/ver",
-              "podium": [
-                {
-                  "pos": 1,
-                  "number": "77",
-                  "driver": "Ignacio Vilas"
-                },
-                {
-                  "pos": 2,
-                  "number": "199",
-                  "driver": "Damián Pérez"
-                },
-                {
-                  "pos": 3,
-                  "number": "63",
-                  "driver": "Ignacio Lovich"
-                }
-              ]
-            },
-            "note": "Oficial"
-          }
-        }
-      ],
-      "source": "ACTC (calendario)"
-    },
-    {
       "id": "tcm-2026-11",
       "seriesId": "tc-mouras",
       "round": 11,
@@ -230289,20 +229714,12 @@
           }
         },
         {
-          "id": "tcm-2026-11-final-final",
+          "id": "tcm-2026-11-final",
           "kind": "final",
           "name": "Final",
-          "start": "2026-11-08T14:45:00-03:00",
-          "timeKnown": true,
-          "durationMin": 25,
-          "timeStatus": "confirmed",
-          "timeSources": [
-            {
-              "name": "ACTC (cronograma oficial)",
-              "url": "https://actc.org.ar/tcm/noticias/horarios-para-el-fin-de-semana-en-la-plata",
-              "start": "14:45"
-            }
-          ],
+          "start": "2026-11-08T12:00:00-03:00",
+          "timeKnown": false,
+          "durationMin": 35,
           "results": [
             {
               "pos": 1,
@@ -230728,6 +230145,557 @@
           "durationMin": 30
         }
       ]
+    },
+    {
+      "id": "tcpm-2026-11",
+      "seriesId": "tc-pista-mouras",
+      "round": 11,
+      "name": "Fecha 11 · La Plata",
+      "circuit": {
+        "name": "Roberto José Mouras",
+        "city": "La Plata",
+        "country": "Argentina",
+        "flag": "AR",
+        "province": "Buenos Aires"
+      },
+      "sessions": [
+        {
+          "id": "tcpm-2026-11-practica-2entrenamiento",
+          "kind": "practica",
+          "name": "2° Entrenamiento",
+          "start": "2026-11-07T13:36:00-03:00",
+          "timeKnown": true,
+          "durationMin": 30,
+          "timeStatus": "confirmed",
+          "timeSources": [
+            {
+              "name": "ACTC (cronograma oficial)",
+              "url": "https://actc.org.ar/tcm/noticias/horarios-para-el-fin-de-semana-en-la-plata",
+              "start": "13:36"
+            }
+          ],
+          "results": [
+            {
+              "pos": 1,
+              "number": "77",
+              "driver": "Ignacio Vilas",
+              "team": "Dodge",
+              "gap": "1:27.107"
+            },
+            {
+              "pos": 2,
+              "number": "199",
+              "driver": "Damián Pérez",
+              "team": "Dodge",
+              "gap": "+0.087"
+            },
+            {
+              "pos": 3,
+              "number": "63",
+              "driver": "Ignacio Lovich",
+              "team": "Dodge",
+              "gap": "+0.139"
+            },
+            {
+              "pos": 4,
+              "number": "145",
+              "driver": "Arrias Iñlaki",
+              "team": "Ford",
+              "gap": "+0.476"
+            },
+            {
+              "pos": 5,
+              "number": "111",
+              "driver": "Ignacio Quintana",
+              "team": "Torino",
+              "gap": "+0.789"
+            },
+            {
+              "pos": 6,
+              "number": "72",
+              "driver": "Ignacio Diaz",
+              "team": "Dodge",
+              "gap": "+0.844"
+            },
+            {
+              "pos": 7,
+              "number": "44",
+              "driver": "Juan José Conde",
+              "team": "Chevrolet",
+              "gap": "+0.994"
+            },
+            {
+              "pos": 8,
+              "number": "144",
+              "driver": "Martin Taha",
+              "team": "Ford",
+              "gap": "+1.454"
+            },
+            {
+              "pos": 9,
+              "number": "122",
+              "driver": "Dante Rubiera Hainze",
+              "team": "Ford",
+              "gap": "+1.466"
+            },
+            {
+              "pos": 10,
+              "number": "148",
+              "driver": "Daniel Faggiano",
+              "team": "Dodge",
+              "gap": "+3.292"
+            },
+            {
+              "pos": 11,
+              "number": "74",
+              "driver": "Facundo Ludueña",
+              "team": "Chevrolet",
+              "gap": "+3.347"
+            },
+            {
+              "pos": 12,
+              "number": "48",
+              "driver": "Mauricio Etcheverry",
+              "team": "Chevrolet",
+              "gap": "+3.451"
+            },
+            {
+              "pos": 13,
+              "number": "47",
+              "driver": "Bautista Roqueta",
+              "team": "Dodge",
+              "gap": "+4.236"
+            },
+            {
+              "pos": 14,
+              "number": "100",
+              "driver": "Leonardo Forte",
+              "team": "Ford",
+              "gap": "+21.097"
+            }
+          ],
+          "resultsSource": {
+            "name": "ACTC · tiempos oficiales",
+            "url": "https://tiempos.actc.org.ar/resultados/1109/ver"
+          }
+        },
+        {
+          "id": "tcpm-2026-11-clasificacion-clasificacion",
+          "kind": "clasificacion",
+          "name": "Clasificación",
+          "start": "2026-11-07T17:08:00-03:00",
+          "timeKnown": true,
+          "durationMin": 45,
+          "timeStatus": "confirmed",
+          "timeSources": [
+            {
+              "name": "ACTC (cronograma oficial)",
+              "url": "https://actc.org.ar/tcm/noticias/horarios-para-el-fin-de-semana-en-la-plata",
+              "start": "17:08"
+            }
+          ],
+          "results": [
+            {
+              "pos": 1,
+              "number": "77",
+              "driver": "Ignacio Vilas",
+              "team": "Dodge",
+              "gap": "1:26.354"
+            },
+            {
+              "pos": 2,
+              "number": "199",
+              "driver": "Damián Pérez",
+              "team": "Dodge",
+              "gap": "+0.300"
+            },
+            {
+              "pos": 3,
+              "number": "145",
+              "driver": "Arrias Iñlaki",
+              "team": "Ford",
+              "gap": "+0.301"
+            },
+            {
+              "pos": 4,
+              "number": "63",
+              "driver": "Ignacio Lovich",
+              "team": "Dodge",
+              "gap": "+0.403"
+            },
+            {
+              "pos": 5,
+              "number": "44",
+              "driver": "Juan José Conde",
+              "team": "Chevrolet",
+              "gap": "+0.617"
+            },
+            {
+              "pos": 6,
+              "number": "47",
+              "driver": "Bautista Roqueta",
+              "team": "Dodge",
+              "gap": "+0.808"
+            },
+            {
+              "pos": 7,
+              "number": "111",
+              "driver": "Ignacio Quintana",
+              "team": "Torino",
+              "gap": "+1.648"
+            },
+            {
+              "pos": 8,
+              "number": "100",
+              "driver": "Leonardo Forte",
+              "team": "Ford",
+              "gap": "+1.733"
+            },
+            {
+              "pos": 9,
+              "number": "122",
+              "driver": "Dante Rubiera Hainze",
+              "team": "Ford",
+              "gap": "+1.774"
+            },
+            {
+              "pos": 10,
+              "number": "72",
+              "driver": "Ignacio Diaz",
+              "team": "Dodge",
+              "gap": "+1.901"
+            },
+            {
+              "pos": 11,
+              "number": "144",
+              "driver": "Martin Taha",
+              "team": "Ford",
+              "gap": "+2.334"
+            },
+            {
+              "pos": 12,
+              "number": "148",
+              "driver": "Daniel Faggiano",
+              "team": "Dodge",
+              "gap": "+2.586"
+            },
+            {
+              "pos": 13,
+              "number": "74",
+              "driver": "Facundo Ludueña",
+              "team": "Chevrolet",
+              "gap": "+2.589"
+            },
+            {
+              "pos": 14,
+              "number": "48",
+              "driver": "Mauricio Etcheverry",
+              "team": "Chevrolet",
+              "gap": "+3.446"
+            }
+          ],
+          "resultsSource": {
+            "name": "ACTC · tiempos oficiales",
+            "url": "https://tiempos.actc.org.ar/resultados/1124/ver",
+            "provisional": {
+              "url": "https://tiempos.actc.org.ar/resultados/1120/ver",
+              "podium": [
+                {
+                  "pos": 1,
+                  "number": "77",
+                  "driver": "Ignacio Vilas"
+                },
+                {
+                  "pos": 2,
+                  "number": "199",
+                  "driver": "Damián Pérez"
+                },
+                {
+                  "pos": 3,
+                  "number": "145",
+                  "driver": "Arrias Iñlaki"
+                }
+              ]
+            },
+            "note": "Oficial"
+          }
+        },
+        {
+          "id": "tcpm-2026-11-serie-serieunica",
+          "kind": "serie",
+          "name": "Serie única",
+          "start": "2026-11-08T09:25:00-03:00",
+          "timeKnown": true,
+          "durationMin": 20,
+          "timeStatus": "confirmed",
+          "timeSources": [
+            {
+              "name": "ACTC (cronograma oficial)",
+              "url": "https://actc.org.ar/tcm/noticias/horarios-para-el-fin-de-semana-en-la-plata",
+              "start": "09:25"
+            }
+          ],
+          "results": [
+            {
+              "pos": 1,
+              "number": "199",
+              "driver": "Damián Pérez",
+              "team": "Dodge",
+              "gap": "7:22.454"
+            },
+            {
+              "pos": 2,
+              "number": "77",
+              "driver": "Ignacio Vilas",
+              "team": "Dodge",
+              "gap": "+2.003"
+            },
+            {
+              "pos": 3,
+              "number": "63",
+              "driver": "Ignacio Lovich",
+              "team": "Dodge",
+              "gap": "+2.401"
+            },
+            {
+              "pos": 4,
+              "number": "145",
+              "driver": "Arrias Iñlaki",
+              "team": "Ford",
+              "gap": "+2.822"
+            },
+            {
+              "pos": 5,
+              "number": "47",
+              "driver": "Bautista Roqueta",
+              "team": "Dodge",
+              "gap": "+3.870"
+            },
+            {
+              "pos": 6,
+              "number": "44",
+              "driver": "Juan José Conde",
+              "team": "Chevrolet",
+              "gap": "+6.101"
+            },
+            {
+              "pos": 7,
+              "number": "122",
+              "driver": "Dante Rubiera Hainze",
+              "team": "Ford",
+              "gap": "+12.339"
+            },
+            {
+              "pos": 8,
+              "number": "111",
+              "driver": "Ignacio Quintana",
+              "team": "Torino",
+              "gap": "+13.749"
+            },
+            {
+              "pos": 9,
+              "number": "74",
+              "driver": "Facundo Ludueña",
+              "team": "Chevrolet",
+              "gap": "+18.164"
+            },
+            {
+              "pos": 10,
+              "number": "144",
+              "driver": "Martin Taha",
+              "team": "Ford",
+              "gap": "+20.418"
+            },
+            {
+              "pos": 11,
+              "number": "48",
+              "driver": "Mauricio Etcheverry",
+              "team": "Chevrolet",
+              "gap": "+29.241"
+            },
+            {
+              "pos": 12,
+              "number": "100",
+              "driver": "Leonardo Forte",
+              "team": "Ford",
+              "gap": "+2 vueltas"
+            },
+            {
+              "pos": 13,
+              "number": "148",
+              "driver": "Daniel Faggiano",
+              "team": "Dodge",
+              "gap": "+2 vueltas"
+            },
+            {
+              "pos": 14,
+              "number": "72",
+              "driver": "Ignacio Diaz",
+              "team": "Dodge",
+              "gap": "+5 vueltas"
+            }
+          ],
+          "resultsSource": {
+            "name": "ACTC · tiempos oficiales",
+            "url": "https://tiempos.actc.org.ar/resultados/1131/ver",
+            "provisional": {
+              "url": "https://tiempos.actc.org.ar/resultados/1128/ver",
+              "podium": [
+                {
+                  "pos": 1,
+                  "number": "199",
+                  "driver": "Damián Pérez"
+                },
+                {
+                  "pos": 2,
+                  "number": "77",
+                  "driver": "Ignacio Vilas"
+                },
+                {
+                  "pos": 3,
+                  "number": "63",
+                  "driver": "Ignacio Lovich"
+                }
+              ]
+            },
+            "note": "Oficial"
+          }
+        },
+        {
+          "id": "tcpm-2026-11-final",
+          "kind": "final",
+          "name": "Final",
+          "start": "2026-11-08T12:00:00-03:00",
+          "timeKnown": false,
+          "durationMin": 30,
+          "results": [
+            {
+              "pos": 1,
+              "number": "77",
+              "driver": "Ignacio Vilas",
+              "team": "Dodge",
+              "gap": "17:41.457"
+            },
+            {
+              "pos": 2,
+              "number": "199",
+              "driver": "Damián Pérez",
+              "team": "Dodge",
+              "gap": "+2.182"
+            },
+            {
+              "pos": 3,
+              "number": "63",
+              "driver": "Ignacio Lovich",
+              "team": "Dodge",
+              "gap": "+4.126"
+            },
+            {
+              "pos": 4,
+              "number": "145",
+              "driver": "Arrias Iñlaki",
+              "team": "Ford",
+              "gap": "+4.510"
+            },
+            {
+              "pos": 5,
+              "number": "44",
+              "driver": "Juan José Conde",
+              "team": "Chevrolet",
+              "gap": "+5.441"
+            },
+            {
+              "pos": 6,
+              "number": "47",
+              "driver": "Bautista Roqueta",
+              "team": "Dodge",
+              "gap": "+6.549"
+            },
+            {
+              "pos": 7,
+              "number": "111",
+              "driver": "Ignacio Quintana",
+              "team": "Torino",
+              "gap": "+9.331"
+            },
+            {
+              "pos": 8,
+              "number": "122",
+              "driver": "Dante Rubiera Hainze",
+              "team": "Ford",
+              "gap": "+9.564"
+            },
+            {
+              "pos": 9,
+              "number": "74",
+              "driver": "Facundo Ludueña",
+              "team": "Chevrolet",
+              "gap": "+31.507"
+            },
+            {
+              "pos": 10,
+              "number": "148",
+              "driver": "Daniel Faggiano",
+              "team": "Dodge",
+              "gap": "+31.841"
+            },
+            {
+              "pos": 11,
+              "number": "144",
+              "driver": "Martin Taha",
+              "team": "Ford",
+              "gap": "+32.009"
+            },
+            {
+              "pos": 12,
+              "number": "100",
+              "driver": "Leonardo Forte",
+              "team": "Ford",
+              "gap": "+39.365"
+            },
+            {
+              "pos": 13,
+              "number": "72",
+              "driver": "Ignacio Diaz",
+              "team": "Dodge",
+              "gap": "+2 vueltas"
+            },
+            {
+              "pos": 14,
+              "number": "48",
+              "driver": "Mauricio Etcheverry",
+              "team": "Chevrolet",
+              "gap": "+4 vueltas"
+            }
+          ],
+          "resultsSource": {
+            "name": "ACTC · tiempos oficiales",
+            "url": "https://tiempos.actc.org.ar/resultados/1147/ver",
+            "provisional": {
+              "url": "https://tiempos.actc.org.ar/resultados/1144/ver",
+              "podium": [
+                {
+                  "pos": 1,
+                  "number": "77",
+                  "driver": "Ignacio Vilas"
+                },
+                {
+                  "pos": 2,
+                  "number": "199",
+                  "driver": "Damián Pérez"
+                },
+                {
+                  "pos": 3,
+                  "number": "63",
+                  "driver": "Ignacio Lovich"
+                }
+              ]
+            },
+            "note": "Oficial"
+          }
+        }
+      ],
+      "source": "ACTC (calendario)"
     },
     {
       "id": "tcp-2026-14",
@@ -251321,12 +251289,12 @@
       "standingsSource": "https://actc.org.ar/tcppk/campeonato"
     },
     "schedules": {
-      "notes": 32,
+      "notes": 31,
       "officialPdfs": 0,
-      "sessions": 352,
-      "confirmed": 20,
+      "sessions": 342,
+      "confirmed": 10,
       "conflicts": 0,
-      "eventsWithTimes": 54
+      "eventsWithTimes": 52
     },
     "timing": {
       "documents": 1017,
