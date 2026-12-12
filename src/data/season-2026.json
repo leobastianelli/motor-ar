@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T23:37:50.483Z",
+  "generatedAt": "2026-12-12T13:52:11.585Z",
   "events": [
     {
       "id": "tcm-2026-1",
@@ -243627,7 +243627,83 @@
               "url": "https://www.solotc.com.ar/tc-pick-up-horarios-tv-cronograma-definicion-la-plata-fecha-11-2026/",
               "start": "10:05"
             }
-          ]
+          ],
+          "results": [
+            {
+              "pos": 1,
+              "number": "107",
+              "driver": "Sganga Antonino",
+              "team": "Ford",
+              "gap": "1:31.932"
+            },
+            {
+              "pos": 2,
+              "number": "129",
+              "driver": "Bruno Boccanera",
+              "team": "Ford",
+              "gap": "+0.004"
+            },
+            {
+              "pos": 3,
+              "number": "132",
+              "driver": "Tomas Pellandino",
+              "team": "Ford",
+              "gap": "+0.275"
+            },
+            {
+              "pos": 4,
+              "number": "67",
+              "driver": "Santiago Biagi",
+              "team": "Toyota",
+              "gap": "+0.279"
+            },
+            {
+              "pos": 5,
+              "number": "99",
+              "driver": "Salerno Alessandro",
+              "team": "RAM",
+              "gap": "+0.339"
+            },
+            {
+              "pos": 6,
+              "number": "127",
+              "driver": "Nahuel Cordone",
+              "team": "Ford",
+              "gap": "+0.534"
+            },
+            {
+              "pos": 7,
+              "number": "123",
+              "driver": "Nicanor Santilli Pazos",
+              "team": "Foton",
+              "gap": "+0.758"
+            },
+            {
+              "pos": 8,
+              "number": "10",
+              "driver": "Luis Catelli",
+              "team": "Toyota",
+              "gap": "+1.043"
+            },
+            {
+              "pos": 9,
+              "number": "15",
+              "driver": "Jose Alberto Goya",
+              "team": "Ford",
+              "gap": "+1.416"
+            },
+            {
+              "pos": 10,
+              "number": "14",
+              "driver": "Nestor Omar Goya",
+              "team": "Ford",
+              "gap": "+1.811"
+            }
+          ],
+          "resultsSource": {
+            "name": "ACTC · tiempos oficiales",
+            "url": "https://tiempos.actc.org.ar/resultados/1209/ver"
+          }
         },
         {
           "id": "tcppk-2026-11-practica-2entrenamiento",
@@ -250782,23 +250858,6 @@
         }
       }
     },
-    "nuevoCarShow": {
-      "events": 10,
-      "pdfs": 0,
-      "calendarioEstatico": false,
-      "rounds": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9
-      ],
-      "errors": []
-    },
     "rallyArgentino": {
       "events": 9,
       "filledResults": 7,
@@ -250856,9 +250915,9 @@
       "eventsWithTimes": 54
     },
     "timing": {
-      "documents": 1001,
-      "pagesFetched": 84,
-      "eventsWithResults": 72,
+      "documents": 1003,
+      "pagesFetched": 86,
+      "eventsWithResults": 73,
       "retagged": {
         "1003": {
           "from": "tc-mouras",
@@ -251342,6 +251401,7 @@
   },
   "failures": [
     "F2: Sección no encontrada: Race calendar",
+    "Nuevo Car Show: Unexpected token '<', \"<html><hea\"... is not valid JSON",
     "Se conservaron resultados de 6 sesiones que las fuentes dejaron de traer"
   ]
 }
