@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T13:52:11.585Z",
+  "generatedAt": "2026-12-12T14:37:35.217Z",
   "events": [
     {
       "id": "tcm-2026-1",
@@ -243799,7 +243799,120 @@
               "url": "https://www.solotc.com.ar/tc-pick-up-horarios-tv-cronograma-definicion-la-plata-fecha-11-2026/",
               "start": "10:40"
             }
-          ]
+          ],
+          "results": [
+            {
+              "pos": 1,
+              "number": "11",
+              "driver": "Gaston Mazzacane",
+              "team": "Foton",
+              "gap": "",
+              "status": "Sin tiempo"
+            },
+            {
+              "pos": 2,
+              "number": "147",
+              "driver": "Marco Dianda",
+              "team": "Volkswagen",
+              "gap": ""
+            },
+            {
+              "pos": 3,
+              "number": "256",
+              "driver": "Otto Fritzler",
+              "team": "Ford",
+              "gap": ""
+            },
+            {
+              "pos": 4,
+              "number": "68",
+              "driver": "Julián Santero",
+              "team": "Ford",
+              "gap": ""
+            },
+            {
+              "pos": 5,
+              "number": "86",
+              "driver": "Ignacio Faín",
+              "team": "Ford",
+              "gap": ""
+            },
+            {
+              "pos": 6,
+              "number": "119",
+              "driver": "Hernán Palazzo",
+              "team": "Toyota",
+              "gap": ""
+            },
+            {
+              "pos": 7,
+              "number": "121",
+              "driver": "Omar Martinez",
+              "team": "Toyota",
+              "gap": ""
+            },
+            {
+              "pos": 8,
+              "number": "12",
+              "driver": "Tomás Abdala",
+              "team": "Ford",
+              "gap": ""
+            },
+            {
+              "pos": 9,
+              "number": "112",
+              "driver": "Lucas Valle",
+              "team": "Toyota",
+              "gap": ""
+            },
+            {
+              "pos": 10,
+              "number": "13",
+              "driver": "Diego De Carlo",
+              "team": "Volkswagen",
+              "gap": ""
+            },
+            {
+              "pos": 11,
+              "number": "50",
+              "driver": "Christian Dose",
+              "team": "Chevrolet",
+              "gap": ""
+            },
+            {
+              "pos": 12,
+              "number": "41",
+              "driver": "Bernardo Llaver",
+              "team": "Volkswagen",
+              "gap": ""
+            },
+            {
+              "pos": 13,
+              "number": "1",
+              "driver": "Agustín Canapino",
+              "team": "Chevrolet",
+              "gap": ""
+            },
+            {
+              "pos": 14,
+              "number": "3",
+              "driver": "Mariano Werner",
+              "team": "Foton",
+              "gap": ""
+            },
+            {
+              "pos": 15,
+              "number": "122",
+              "driver": "Andrés Jakos",
+              "team": "Toyota",
+              "gap": "",
+              "status": "Sin tiempo"
+            }
+          ],
+          "resultsSource": {
+            "name": "ACTC · tiempos oficiales",
+            "url": "https://tiempos.actc.org.ar/resultados/1211/ver"
+          }
         },
         {
           "id": "tcpk-2026-11-practica-2entrenamiento",
@@ -250915,9 +251028,9 @@
       "eventsWithTimes": 54
     },
     "timing": {
-      "documents": 1003,
-      "pagesFetched": 86,
-      "eventsWithResults": 73,
+      "documents": 1005,
+      "pagesFetched": 88,
+      "eventsWithResults": 74,
       "retagged": {
         "1003": {
           "from": "tc-mouras",

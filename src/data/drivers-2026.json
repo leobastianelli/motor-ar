@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T13:52:13.620Z",
+  "generatedAt": "2026-12-12T14:37:37.159Z",
   "drivers": [
     {
       "key": "adrian canavesio",
@@ -175,7 +175,7 @@
         "tc-pista-pick-up": "Chevrolet"
       },
       "firstSeen": "2026-02-07",
-      "lastSeen": "2026-12-06"
+      "lastSeen": "2026-12-12"
     },
     {
       "key": "agustin carbo",
@@ -785,7 +785,7 @@
         "tc-pick-up": "Toyota"
       },
       "firstSeen": "2026-02-14",
-      "lastSeen": "2026-12-06"
+      "lastSeen": "2026-12-12"
     },
     {
       "key": "andres maugeri",
@@ -1269,16 +1269,19 @@
       "name": "Bernardo Llaver",
       "aliases": [],
       "series": [
-        "tc"
+        "tc",
+        "tc-pick-up"
       ],
       "numbers": {
-        "tc": "100"
+        "tc": "100",
+        "tc-pick-up": "41"
       },
       "teams": {
-        "tc": "Ford"
+        "tc": "Ford",
+        "tc-pick-up": "Volkswagen"
       },
       "firstSeen": "2026-05-30",
-      "lastSeen": "2026-05-31"
+      "lastSeen": "2026-12-12"
     },
     {
       "key": "blas sefchek",
@@ -1663,6 +1666,26 @@
       },
       "firstSeen": "2026-06-20",
       "lastSeen": "2026-06-21"
+    },
+    {
+      "key": "christian dose",
+      "keys": [
+        "christian dose"
+      ],
+      "slug": "christian-dose",
+      "name": "Christian Dose",
+      "aliases": [],
+      "series": [
+        "tc-pick-up"
+      ],
+      "numbers": {
+        "tc-pick-up": "50"
+      },
+      "teams": {
+        "tc-pick-up": "Chevrolet"
+      },
+      "firstSeen": "2026-12-12",
+      "lastSeen": "2026-12-12"
     },
     {
       "key": "christian ledesma",
@@ -2467,7 +2490,7 @@
         "tc-pista-pick-up": "Volkswagen"
       },
       "firstSeen": "2026-02-21",
-      "lastSeen": "2026-12-06"
+      "lastSeen": "2026-12-12"
     },
     {
       "key": "diego farina",
@@ -4666,7 +4689,7 @@
         "tc-pista-pick-up": "Foton"
       },
       "firstSeen": "2026-02-21",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-12-12"
     },
     {
       "key": "gaston pasten",
@@ -5403,7 +5426,7 @@
         "tc-pista-pick-up": "Toyota"
       },
       "firstSeen": "2026-02-14",
-      "lastSeen": "2026-12-06"
+      "lastSeen": "2026-12-12"
     },
     {
       "key": "hernan pastor",
@@ -5605,7 +5628,7 @@
         "tc-pista-pick-up": "Ford"
       },
       "firstSeen": "2026-02-14",
-      "lastSeen": "2026-12-06"
+      "lastSeen": "2026-12-12"
     },
     {
       "key": "grippo ignacio",
@@ -7995,7 +8018,7 @@
         "tcr-sa": "Honda Racing"
       },
       "firstSeen": "2026-02-07",
-      "lastSeen": "2026-12-06"
+      "lastSeen": "2026-12-12"
     },
     {
       "key": "julio olmedo",
@@ -8734,7 +8757,7 @@
         "tc-pick-up": "Toyota"
       },
       "firstSeen": "2026-02-14",
-      "lastSeen": "2026-12-06"
+      "lastSeen": "2026-12-12"
     },
     {
       "key": "lucas vicino",
@@ -9333,7 +9356,7 @@
         "tc-pista-pick-up": "Ford"
       },
       "firstSeen": "2026-02-14",
-      "lastSeen": "2026-12-06"
+      "lastSeen": "2026-12-12"
     },
     {
       "key": "bobbio marcos",
@@ -9635,7 +9658,7 @@
         "tc-pista-pick-up": "Foton"
       },
       "firstSeen": "2026-02-14",
-      "lastSeen": "2026-12-06"
+      "lastSeen": "2026-12-12"
     },
     {
       "key": "avincetta mario",
@@ -11640,7 +11663,7 @@
         "tc-pick-up": "Toyota"
       },
       "firstSeen": "2026-09-26",
-      "lastSeen": "2026-09-27"
+      "lastSeen": "2026-12-12"
     },
     {
       "key": "omar pata",
@@ -11704,7 +11727,7 @@
         "tc-pista-pick-up": "Ford"
       },
       "firstSeen": "2026-02-14",
-      "lastSeen": "2026-12-06"
+      "lastSeen": "2026-12-12"
     },
     {
       "key": "alejandro ferace pablo",
@@ -14004,7 +14027,7 @@
         "tc-pista-pick-up": "Ford"
       },
       "firstSeen": "2026-02-14",
-      "lastSeen": "2026-12-06"
+      "lastSeen": "2026-12-12"
     },
     {
       "key": "campra tomas",
