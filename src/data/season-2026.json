@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T21:08:06.795Z",
+  "generatedAt": "2026-12-12T22:48:03.316Z",
   "events": [
     {
       "id": "tcm-2026-1",
@@ -107976,7 +107976,7 @@
         "city": "San Nicolás",
         "country": "Argentina",
         "flag": "AR",
-        "province": "Ciudad de Buenos Aires"
+        "province": "Buenos Aires"
       },
       "sessions": [
         {
@@ -141573,7 +141573,7 @@
           }
         }
       ],
-      "source": "Campeones"
+      "source": "Wikipedia · Temporada 2026 de TC2000 · Campeones"
     },
     {
       "id": "nuevo-car-show-2026-6",
@@ -168023,7 +168023,7 @@
           }
         }
       ],
-      "source": "Campeones"
+      "source": "Wikipedia · Temporada 2026 de TC2000 · Campeones"
     },
     {
       "id": "rally-argentino-2026-6",
@@ -192428,7 +192428,7 @@
       "round": 8,
       "name": "Fecha 8 · San Juan",
       "circuit": {
-        "name": "Autódromo El Zonda Eduardo Copello",
+        "name": "Autódromo Eduardo Copello",
         "city": "San Juan",
         "country": "Argentina",
         "flag": "AR",
@@ -192476,7 +192476,7 @@
           }
         }
       ],
-      "source": "Campeones"
+      "source": "Wikipedia · Temporada 2026 de TC2000 · Campeones"
     },
     {
       "id": "f1-2026-16",
@@ -209596,7 +209596,7 @@
           }
         }
       ],
-      "source": "Campeones"
+      "source": "Wikipedia · Temporada 2026 de TC2000 · Campeones"
     },
     {
       "id": "gt3-2026-e5",
@@ -218920,7 +218920,7 @@
           }
         }
       ],
-      "source": "Campeones"
+      "source": "Wikipedia · Temporada 2026 de TC2000 · Campeones"
     },
     {
       "id": "formula-nacional-2026-8",
@@ -235061,6 +235061,30 @@
       "source": "Fórmula Nacional Argentina (sitio oficial)"
     },
     {
+      "id": "tc2000-2026-11",
+      "seriesId": "tc2000",
+      "round": 11,
+      "name": "Fecha 11 · Buenos Aires",
+      "circuit": {
+        "name": "Autódromo Hermanos Emiliozzi",
+        "city": "Buenos Aires",
+        "country": "Argentina",
+        "flag": "AR",
+        "province": "Buenos Aires"
+      },
+      "sessions": [
+        {
+          "id": "tc2000-2026-11-race",
+          "kind": "carrera",
+          "name": "Carrera",
+          "start": "2026-11-22T12:00:00-03:00",
+          "timeKnown": false,
+          "durationMin": 50
+        }
+      ],
+      "source": "Wikipedia · Temporada 2026 de TC2000"
+    },
+    {
       "id": "f2-2026-13",
       "seriesId": "f2",
       "round": 13,
@@ -243563,6 +243587,2820 @@
             "name": "Speedhive · cronometraje FRAD (provisorio)",
             "url": "https://speedhive.mylaps.com/sessions/13169972"
           }
+        },
+        {
+          "id": "cordoba-pista-2026-7-frplus-practica4",
+          "classId": "frplus",
+          "kind": "practica",
+          "name": "4° Entrenamiento FR Plus",
+          "start": "2026-12-12T08:22:00-03:00",
+          "timeKnown": true,
+          "timeStatus": "confirmed",
+          "timeSources": [
+            {
+              "name": "Speedhive (cronometraje FRAD)",
+              "url": "https://speedhive.mylaps.com/events/3804992",
+              "start": "2026-12-12T08:22:00-03:00"
+            }
+          ],
+          "durationMin": 25,
+          "results": [
+            {
+              "pos": 1,
+              "number": "6",
+              "driver": "Nicolas Lombardi",
+              "team": "",
+              "gap": "1:27.557",
+              "laps": 4
+            },
+            {
+              "pos": 2,
+              "number": "4",
+              "driver": "Bautista Della Santina",
+              "team": "",
+              "gap": "+0.596",
+              "laps": 5
+            },
+            {
+              "pos": 3,
+              "number": "37",
+              "driver": "Joaquin Alzamendi",
+              "team": "",
+              "gap": "+0.697",
+              "laps": 5
+            },
+            {
+              "pos": 4,
+              "number": "15",
+              "driver": "Pedro Gastaldi",
+              "team": "",
+              "gap": "+1.485",
+              "laps": 5
+            },
+            {
+              "pos": 5,
+              "number": "7",
+              "driver": "Francisco Olmos",
+              "team": "",
+              "gap": "+1.825",
+              "laps": 4
+            },
+            {
+              "pos": 6,
+              "number": "32",
+              "driver": "Lucas Fornero",
+              "team": "",
+              "gap": "+1.969",
+              "laps": 5
+            },
+            {
+              "pos": 7,
+              "number": "77",
+              "driver": "Ignacio A. Herlein",
+              "team": "",
+              "gap": "+2.571",
+              "laps": 4
+            },
+            {
+              "pos": 8,
+              "number": "44",
+              "driver": "Angel B. Marino",
+              "team": "",
+              "gap": "+42.646",
+              "laps": 1
+            }
+          ],
+          "resultsSource": {
+            "name": "Speedhive · cronometraje FRAD (provisorio)",
+            "url": "https://speedhive.mylaps.com/sessions/13175102"
+          }
+        },
+        {
+          "id": "cordoba-pista-2026-7-tch-practica1",
+          "classId": "tch",
+          "kind": "practica",
+          "name": "1° Entrenamiento T. Histórico",
+          "start": "2026-12-12T08:46:00-03:00",
+          "timeKnown": true,
+          "timeStatus": "confirmed",
+          "timeSources": [
+            {
+              "name": "Speedhive (cronometraje FRAD)",
+              "url": "https://speedhive.mylaps.com/events/3804992",
+              "start": "2026-12-12T08:46:00-03:00"
+            }
+          ],
+          "durationMin": 25,
+          "results": [
+            {
+              "pos": 1,
+              "number": "1",
+              "driver": "Miguel A Garnero",
+              "team": "",
+              "gap": "1:48.329",
+              "laps": 5
+            },
+            {
+              "pos": 2,
+              "number": "42",
+              "driver": "Eduardo Bianchini",
+              "team": "",
+              "gap": "+0.772",
+              "laps": 2
+            },
+            {
+              "pos": 3,
+              "number": "7",
+              "driver": "Jose Luis Domessi",
+              "team": "",
+              "gap": "+1.089",
+              "laps": 5
+            },
+            {
+              "pos": 4,
+              "number": "9",
+              "driver": "Gustavo Gatti",
+              "team": "",
+              "gap": "+1.407",
+              "laps": 4
+            },
+            {
+              "pos": 5,
+              "number": "4",
+              "driver": "Ariel Andrada",
+              "team": "",
+              "gap": "+1.569",
+              "laps": 2
+            },
+            {
+              "pos": 6,
+              "number": "3",
+              "driver": "Oscar Gutierrez",
+              "team": "",
+              "gap": "+1.731",
+              "laps": 5
+            },
+            {
+              "pos": 7,
+              "number": "5",
+              "driver": "Luis Rinaldini",
+              "team": "",
+              "gap": "+1.868",
+              "laps": 3
+            },
+            {
+              "pos": 8,
+              "number": "8",
+              "driver": "Miguel Candela",
+              "team": "",
+              "gap": "+1.961",
+              "laps": 4
+            },
+            {
+              "pos": 9,
+              "number": "2",
+              "driver": "Edgar Pilotto",
+              "team": "",
+              "gap": "+1.996",
+              "laps": 5
+            },
+            {
+              "pos": 10,
+              "number": "31",
+              "driver": "Hector Aguilera",
+              "team": "",
+              "gap": "+2.764",
+              "laps": 4
+            },
+            {
+              "pos": 11,
+              "number": "6",
+              "driver": "Carlos Falvo",
+              "team": "",
+              "gap": "+3.551",
+              "laps": 4
+            },
+            {
+              "pos": 12,
+              "number": "25",
+              "driver": "Jorge Mase",
+              "team": "",
+              "gap": "+6.925",
+              "laps": 3
+            },
+            {
+              "pos": 13,
+              "number": "34",
+              "driver": "Omar D. Monticoli",
+              "team": "",
+              "gap": "+18.378",
+              "laps": 3
+            }
+          ],
+          "resultsSource": {
+            "name": "Speedhive · cronometraje FRAD (provisorio)",
+            "url": "https://speedhive.mylaps.com/sessions/13175168"
+          }
+        },
+        {
+          "id": "cordoba-pista-2026-7-tc4000-practica4",
+          "classId": "tc4000",
+          "kind": "practica",
+          "name": "4° Entrenamiento TC 4000",
+          "start": "2026-12-12T09:13:00-03:00",
+          "timeKnown": true,
+          "timeStatus": "confirmed",
+          "timeSources": [
+            {
+              "name": "Speedhive (cronometraje FRAD)",
+              "url": "https://speedhive.mylaps.com/events/3804992",
+              "start": "2026-12-12T09:13:00-03:00"
+            }
+          ],
+          "durationMin": 25,
+          "results": [
+            {
+              "pos": 1,
+              "number": "66",
+              "driver": "Genaro Rasetto",
+              "team": "",
+              "gap": "1:32.084",
+              "laps": 4
+            },
+            {
+              "pos": 2,
+              "number": "17",
+              "driver": "Ricardo Vanini (h)",
+              "team": "",
+              "gap": "+0.033",
+              "laps": 3
+            },
+            {
+              "pos": 3,
+              "number": "85",
+              "driver": "Dario Dangelo",
+              "team": "",
+              "gap": "+0.528",
+              "laps": 5
+            },
+            {
+              "pos": 4,
+              "number": "1",
+              "driver": "Mauricio Longo",
+              "team": "",
+              "gap": "+0.679",
+              "laps": 6
+            },
+            {
+              "pos": 5,
+              "number": "4",
+              "driver": "German Zafra",
+              "team": "",
+              "gap": "+0.796",
+              "laps": 8
+            },
+            {
+              "pos": 6,
+              "number": "3",
+              "driver": "Federico Terrier",
+              "team": "",
+              "gap": "+0.816",
+              "laps": 7
+            },
+            {
+              "pos": 7,
+              "number": "46",
+              "driver": "Daniel Santoni",
+              "team": "",
+              "gap": "+0.887",
+              "laps": 6
+            },
+            {
+              "pos": 8,
+              "number": "9",
+              "driver": "Ricardo Vidal",
+              "team": "",
+              "gap": "+0.920",
+              "laps": 3
+            },
+            {
+              "pos": 9,
+              "number": "7",
+              "driver": "Dario Necochea",
+              "team": "",
+              "gap": "+3.599",
+              "laps": 3
+            },
+            {
+              "pos": 10,
+              "number": "60",
+              "driver": "Marcelo Ballario",
+              "team": "",
+              "gap": "+8.235",
+              "laps": 5
+            }
+          ],
+          "resultsSource": {
+            "name": "Speedhive · cronometraje FRAD (provisorio)",
+            "url": "https://speedhive.mylaps.com/sessions/13175144"
+          }
+        },
+        {
+          "id": "cordoba-pista-2026-7-fiat-practica1",
+          "classId": "fiat",
+          "kind": "practica",
+          "name": "1° Entrenamiento T. Fiat",
+          "start": "2026-12-12T09:42:00-03:00",
+          "timeKnown": true,
+          "timeStatus": "confirmed",
+          "timeSources": [
+            {
+              "name": "Speedhive (cronometraje FRAD)",
+              "url": "https://speedhive.mylaps.com/events/3804992",
+              "start": "2026-12-12T09:42:00-03:00"
+            }
+          ],
+          "durationMin": 25,
+          "results": [
+            {
+              "pos": 1,
+              "number": "21",
+              "driver": "Gonzalo Viel",
+              "team": "",
+              "gap": "1:43.236",
+              "laps": 7
+            },
+            {
+              "pos": 2,
+              "number": "2",
+              "driver": "Ariel E Pavon",
+              "team": "",
+              "gap": "+0.452",
+              "laps": 7
+            },
+            {
+              "pos": 3,
+              "number": "99",
+              "driver": "Christian Rovira",
+              "team": "",
+              "gap": "+0.664",
+              "laps": 7
+            },
+            {
+              "pos": 4,
+              "number": "72",
+              "driver": "Juan Manuel Valdivia",
+              "team": "",
+              "gap": "+0.813",
+              "laps": 2
+            },
+            {
+              "pos": 5,
+              "number": "1",
+              "driver": "German Spinace",
+              "team": "",
+              "gap": "+0.828",
+              "laps": 7
+            },
+            {
+              "pos": 6,
+              "number": "12",
+              "driver": "Rodrigo Viel",
+              "team": "",
+              "gap": "+1.192",
+              "laps": 6
+            },
+            {
+              "pos": 7,
+              "number": "93",
+              "driver": "Ismael Re",
+              "team": "",
+              "gap": "+1.960",
+              "laps": 6
+            },
+            {
+              "pos": 8,
+              "number": "19",
+              "driver": "Stefano Cagnolo",
+              "team": "",
+              "gap": "+2.065",
+              "laps": 6
+            },
+            {
+              "pos": 9,
+              "number": "50",
+              "driver": "Hernan Ochetti",
+              "team": "",
+              "gap": "+3.589",
+              "laps": 4
+            },
+            {
+              "pos": 10,
+              "number": "26",
+              "driver": "Nicolas Masera",
+              "team": "",
+              "gap": "+3.867",
+              "laps": 6
+            },
+            {
+              "pos": 11,
+              "number": "31",
+              "driver": "Agustin Muesa",
+              "team": "",
+              "gap": "+6.091",
+              "laps": 2
+            },
+            {
+              "pos": 12,
+              "number": "18",
+              "driver": "Federico Carosella",
+              "team": "",
+              "gap": "+7.892",
+              "laps": 2
+            },
+            {
+              "pos": 13,
+              "number": "6",
+              "driver": "Agustin Lingua",
+              "team": "",
+              "gap": "+8.938",
+              "laps": 5
+            },
+            {
+              "pos": 14,
+              "number": "48",
+              "driver": "Gaston Giordano",
+              "team": "",
+              "gap": "+24.630",
+              "laps": 1
+            }
+          ],
+          "resultsSource": {
+            "name": "Speedhive · cronometraje FRAD (provisorio)",
+            "url": "https://speedhive.mylaps.com/sessions/13175180"
+          }
+        },
+        {
+          "id": "cordoba-pista-2026-7-fiat128-practica1",
+          "classId": "fiat128",
+          "kind": "practica",
+          "name": "1° Entrenamiento T. Fiat 128",
+          "start": "2026-12-12T10:01:00-03:00",
+          "timeKnown": true,
+          "timeStatus": "confirmed",
+          "timeSources": [
+            {
+              "name": "Speedhive (cronometraje FRAD)",
+              "url": "https://speedhive.mylaps.com/events/3804992",
+              "start": "2026-12-12T10:01:00-03:00"
+            }
+          ],
+          "durationMin": 25,
+          "results": [
+            {
+              "pos": 1,
+              "number": "41",
+              "driver": "Exequiel Ronga",
+              "team": "",
+              "gap": "1:46.450",
+              "laps": 3
+            },
+            {
+              "pos": 2,
+              "number": "29",
+              "driver": "Claudio Mahl",
+              "team": "",
+              "gap": "+1.298",
+              "laps": 3
+            },
+            {
+              "pos": 3,
+              "number": "87",
+              "driver": "Bautista Del Bianco",
+              "team": "",
+              "gap": "+1.338",
+              "laps": 3
+            },
+            {
+              "pos": 4,
+              "number": "97",
+              "driver": "Maximiliano Varela",
+              "team": "",
+              "gap": "+1.790",
+              "laps": 4
+            },
+            {
+              "pos": 5,
+              "number": "2",
+              "driver": "Matias Castro",
+              "team": "",
+              "gap": "+1.964",
+              "laps": 3
+            },
+            {
+              "pos": 6,
+              "number": "99",
+              "driver": "Luis Pavon",
+              "team": "",
+              "gap": "+2.228",
+              "laps": 4
+            },
+            {
+              "pos": 7,
+              "number": "79",
+              "driver": "Santiago Gianre",
+              "team": "",
+              "gap": "+2.288",
+              "laps": 3
+            },
+            {
+              "pos": 8,
+              "number": "19",
+              "driver": "Claudio M Robledo",
+              "team": "",
+              "gap": "+3.246",
+              "laps": 4
+            },
+            {
+              "pos": 9,
+              "number": "26",
+              "driver": "Javier Bianchini",
+              "team": "",
+              "gap": "+3.311",
+              "laps": 4
+            },
+            {
+              "pos": 10,
+              "number": "70",
+              "driver": "David Manzur",
+              "team": "",
+              "gap": "+3.518",
+              "laps": 4
+            },
+            {
+              "pos": 11,
+              "number": "34",
+              "driver": "Haziel L. Traschel",
+              "team": "",
+              "gap": "+4.308",
+              "laps": 3
+            },
+            {
+              "pos": 12,
+              "number": "66",
+              "driver": "Jose Torretta",
+              "team": "",
+              "gap": "+5.165",
+              "laps": 3
+            },
+            {
+              "pos": 13,
+              "number": "88",
+              "driver": "Esteban Postay",
+              "team": "",
+              "gap": "+5.282",
+              "laps": 4
+            },
+            {
+              "pos": 14,
+              "number": "33",
+              "driver": "Leonardo Zubiri",
+              "team": "",
+              "gap": "+5.787",
+              "laps": 3
+            },
+            {
+              "pos": 15,
+              "number": "77",
+              "driver": "Lautaro Pagliero",
+              "team": "",
+              "gap": "+7.525",
+              "laps": 3
+            },
+            {
+              "pos": 16,
+              "number": "14",
+              "driver": "Miguel Ruffino",
+              "team": "",
+              "gap": "+11.311",
+              "laps": 2
+            },
+            {
+              "pos": 17,
+              "number": "30",
+              "driver": "Gustavo Pancello",
+              "team": "",
+              "gap": "+29.109",
+              "laps": 1
+            },
+            {
+              "pos": 18,
+              "number": "12",
+              "driver": "Agustin Canovas",
+              "team": "",
+              "gap": "+4:22.399",
+              "laps": 1
+            },
+            {
+              "pos": 19,
+              "number": "54",
+              "driver": "Ignacio Alvarez",
+              "team": "",
+              "gap": "+6:44.060",
+              "laps": 1
+            },
+            {
+              "pos": 20,
+              "number": "67",
+              "driver": "German Pagliero",
+              "team": "",
+              "gap": ""
+            }
+          ],
+          "resultsSource": {
+            "name": "Speedhive · cronometraje FRAD (provisorio)",
+            "url": "https://speedhive.mylaps.com/sessions/13175192"
+          }
+        },
+        {
+          "id": "cordoba-pista-2026-7-clase3-practica1",
+          "classId": "clase3",
+          "kind": "practica",
+          "name": "1° Entrenamiento Clase 3",
+          "start": "2026-12-12T10:16:00-03:00",
+          "timeKnown": true,
+          "timeStatus": "confirmed",
+          "timeSources": [
+            {
+              "name": "Speedhive (cronometraje FRAD)",
+              "url": "https://speedhive.mylaps.com/events/3804992",
+              "start": "2026-12-12T10:16:00-03:00"
+            }
+          ],
+          "durationMin": 25,
+          "results": [
+            {
+              "pos": 1,
+              "number": "6",
+              "driver": "Luciano Bosio",
+              "team": "",
+              "gap": "1:40.797",
+              "laps": 6
+            },
+            {
+              "pos": 2,
+              "number": "3",
+              "driver": "Luciano Pacciaroni",
+              "team": "",
+              "gap": "+0.515",
+              "laps": 7
+            },
+            {
+              "pos": 3,
+              "number": "33",
+              "driver": "Rafael Montironi",
+              "team": "",
+              "gap": "+0.530",
+              "laps": 8
+            },
+            {
+              "pos": 4,
+              "number": "2",
+              "driver": "Nicolas Del Bianco",
+              "team": "",
+              "gap": "+0.586",
+              "laps": 7
+            },
+            {
+              "pos": 5,
+              "number": "83",
+              "driver": "Nicolas Herrera",
+              "team": "",
+              "gap": "+0.817",
+              "laps": 4
+            },
+            {
+              "pos": 6,
+              "number": "23",
+              "driver": "Ulises Martinez",
+              "team": "",
+              "gap": "+0.846",
+              "laps": 6
+            },
+            {
+              "pos": 7,
+              "number": "24",
+              "driver": "Esteban Garcia",
+              "team": "",
+              "gap": "+1.041",
+              "laps": 7
+            },
+            {
+              "pos": 8,
+              "number": "4",
+              "driver": "Adrian Cassina",
+              "team": "",
+              "gap": "+1.075",
+              "laps": 7
+            },
+            {
+              "pos": 9,
+              "number": "53",
+              "driver": "Tomas Tasca",
+              "team": "",
+              "gap": "+2.375",
+              "laps": 8
+            },
+            {
+              "pos": 10,
+              "number": "7",
+              "driver": "Juan R Prado",
+              "team": "",
+              "gap": "+2.575",
+              "laps": 8
+            },
+            {
+              "pos": 11,
+              "number": "12",
+              "driver": "Gustavo Fernigrini",
+              "team": "",
+              "gap": "+3.959",
+              "laps": 5
+            },
+            {
+              "pos": 12,
+              "number": "16",
+              "driver": "Jose Gago",
+              "team": "",
+              "gap": "+4.064",
+              "laps": 7
+            },
+            {
+              "pos": 13,
+              "number": "1",
+              "driver": "Juan Gianre",
+              "team": "",
+              "gap": "+5.247",
+              "laps": 3
+            },
+            {
+              "pos": 14,
+              "number": "11",
+              "driver": "Juan Lucas Olmos",
+              "team": "",
+              "gap": "+14.144",
+              "laps": 4
+            }
+          ],
+          "resultsSource": {
+            "name": "Speedhive · cronometraje FRAD (provisorio)",
+            "url": "https://speedhive.mylaps.com/sessions/13175120"
+          }
+        },
+        {
+          "id": "cordoba-pista-2026-7-tcp4000-practica4",
+          "classId": "tcp4000",
+          "kind": "practica",
+          "name": "4° Entrenamiento TCP 4000",
+          "start": "2026-12-12T10:28:00-03:00",
+          "timeKnown": true,
+          "timeStatus": "confirmed",
+          "timeSources": [
+            {
+              "name": "Speedhive (cronometraje FRAD)",
+              "url": "https://speedhive.mylaps.com/events/3804992",
+              "start": "2026-12-12T10:28:00-03:00"
+            }
+          ],
+          "durationMin": 25,
+          "results": [
+            {
+              "pos": 1,
+              "number": "3",
+              "driver": "Esteban Soave",
+              "team": "",
+              "gap": "1:35.259",
+              "laps": 6
+            },
+            {
+              "pos": 2,
+              "number": "1",
+              "driver": "Fernando Lombardi",
+              "team": "",
+              "gap": "+0.161",
+              "laps": 4
+            },
+            {
+              "pos": 3,
+              "number": "58",
+              "driver": "Guillermo Ponce",
+              "team": "",
+              "gap": "+0.260",
+              "laps": 6
+            },
+            {
+              "pos": 4,
+              "number": "57",
+              "driver": "Guillermo Saby",
+              "team": "",
+              "gap": "+0.492",
+              "laps": 5
+            },
+            {
+              "pos": 5,
+              "number": "10",
+              "driver": "Diego Minudri",
+              "team": "",
+              "gap": "+0.857",
+              "laps": 5
+            },
+            {
+              "pos": 6,
+              "number": "45",
+              "driver": "Gaston Forcheri",
+              "team": "",
+              "gap": "+0.949",
+              "laps": 6
+            },
+            {
+              "pos": 7,
+              "number": "48",
+              "driver": "Pablo Vendrame",
+              "team": "",
+              "gap": "+1.289",
+              "laps": 3
+            },
+            {
+              "pos": 8,
+              "number": "11",
+              "driver": "Sergio Raparo",
+              "team": "",
+              "gap": "+1.648",
+              "laps": 3
+            },
+            {
+              "pos": 9,
+              "number": "9",
+              "driver": "Diego A. Martinez",
+              "team": "",
+              "gap": "+1.677",
+              "laps": 5
+            },
+            {
+              "pos": 10,
+              "number": "4",
+              "driver": "Mario Espina",
+              "team": "",
+              "gap": "+2.056",
+              "laps": 5
+            },
+            {
+              "pos": 11,
+              "number": "46",
+              "driver": "Roberto Gomez",
+              "team": "",
+              "gap": "+4.498",
+              "laps": 6
+            },
+            {
+              "pos": 12,
+              "number": "77",
+              "driver": "Jorge A Teppa",
+              "team": "",
+              "gap": "+6.358",
+              "laps": 5
+            }
+          ],
+          "resultsSource": {
+            "name": "Speedhive · cronometraje FRAD (provisorio)",
+            "url": "https://speedhive.mylaps.com/sessions/13175156"
+          }
+        },
+        {
+          "id": "cordoba-pista-2026-7-frplus-practica5",
+          "classId": "frplus",
+          "kind": "practica",
+          "name": "5° Entrenamiento FR Plus",
+          "start": "2026-12-12T11:30:00-03:00",
+          "timeKnown": true,
+          "timeStatus": "confirmed",
+          "timeSources": [
+            {
+              "name": "Speedhive (cronometraje FRAD)",
+              "url": "https://speedhive.mylaps.com/events/3804992",
+              "start": "2026-12-12T11:30:00-03:00"
+            }
+          ],
+          "durationMin": 25,
+          "results": [
+            {
+              "pos": 1,
+              "number": "6",
+              "driver": "Nicolas Lombardi",
+              "team": "",
+              "gap": "1:28.189",
+              "laps": 6
+            },
+            {
+              "pos": 2,
+              "number": "37",
+              "driver": "Joaquin Alzamendi",
+              "team": "",
+              "gap": "+0.109",
+              "laps": 5
+            },
+            {
+              "pos": 3,
+              "number": "4",
+              "driver": "Bautista Della Santina",
+              "team": "",
+              "gap": "+0.272",
+              "laps": 9
+            },
+            {
+              "pos": 4,
+              "number": "7",
+              "driver": "Francisco Olmos",
+              "team": "",
+              "gap": "+0.840",
+              "laps": 8
+            },
+            {
+              "pos": 5,
+              "number": "15",
+              "driver": "Pedro Gastaldi",
+              "team": "",
+              "gap": "+1.305",
+              "laps": 8
+            },
+            {
+              "pos": 6,
+              "number": "32",
+              "driver": "Lucas Fornero",
+              "team": "",
+              "gap": "+1.411",
+              "laps": 9
+            },
+            {
+              "pos": 7,
+              "number": "44",
+              "driver": "Angel B. Marino",
+              "team": "",
+              "gap": "+1.613",
+              "laps": 5
+            },
+            {
+              "pos": 8,
+              "number": "77",
+              "driver": "Ignacio A. Herlein",
+              "team": "",
+              "gap": "+2.351",
+              "laps": 7
+            }
+          ],
+          "resultsSource": {
+            "name": "Speedhive · cronometraje FRAD (provisorio)",
+            "url": "https://speedhive.mylaps.com/sessions/13175105"
+          }
+        },
+        {
+          "id": "cordoba-pista-2026-7-tch-practica2",
+          "classId": "tch",
+          "kind": "practica",
+          "name": "2° Entrenamiento T. Histórico",
+          "start": "2026-12-12T12:01:00-03:00",
+          "timeKnown": true,
+          "timeStatus": "confirmed",
+          "timeSources": [
+            {
+              "name": "Speedhive (cronometraje FRAD)",
+              "url": "https://speedhive.mylaps.com/events/3804992",
+              "start": "2026-12-12T12:01:00-03:00"
+            }
+          ],
+          "durationMin": 25,
+          "results": [
+            {
+              "pos": 1,
+              "number": "9",
+              "driver": "Gustavo Gatti",
+              "team": "",
+              "gap": "1:48.594",
+              "laps": 8
+            },
+            {
+              "pos": 2,
+              "number": "8",
+              "driver": "Miguel Candela",
+              "team": "",
+              "gap": "+0.018",
+              "laps": 4
+            },
+            {
+              "pos": 3,
+              "number": "7",
+              "driver": "Jose Luis Domessi",
+              "team": "",
+              "gap": "+0.117",
+              "laps": 5
+            },
+            {
+              "pos": 4,
+              "number": "6",
+              "driver": "Carlos Falvo",
+              "team": "",
+              "gap": "+0.150",
+              "laps": 5
+            },
+            {
+              "pos": 5,
+              "number": "42",
+              "driver": "Eduardo Bianchini",
+              "team": "",
+              "gap": "+0.270",
+              "laps": 3
+            },
+            {
+              "pos": 6,
+              "number": "5",
+              "driver": "Luis Rinaldini",
+              "team": "",
+              "gap": "+0.332",
+              "laps": 5
+            },
+            {
+              "pos": 7,
+              "number": "4",
+              "driver": "Ariel Andrada",
+              "team": "",
+              "gap": "+1.048",
+              "laps": 4
+            },
+            {
+              "pos": 8,
+              "number": "2",
+              "driver": "Edgar Pilotto",
+              "team": "",
+              "gap": "+1.085",
+              "laps": 5
+            },
+            {
+              "pos": 9,
+              "number": "1",
+              "driver": "Miguel A Garnero",
+              "team": "",
+              "gap": "+1.151",
+              "laps": 5
+            },
+            {
+              "pos": 10,
+              "number": "31",
+              "driver": "Hector Aguilera",
+              "team": "",
+              "gap": "+1.419",
+              "laps": 6
+            },
+            {
+              "pos": 11,
+              "number": "3",
+              "driver": "Oscar Gutierrez",
+              "team": "",
+              "gap": "+2.742",
+              "laps": 6
+            },
+            {
+              "pos": 12,
+              "number": "25",
+              "driver": "Jorge Mase",
+              "team": "",
+              "gap": "+5.574",
+              "laps": 6
+            },
+            {
+              "pos": 13,
+              "number": "34",
+              "driver": "Omar D. Monticoli",
+              "team": "",
+              "gap": "+10.446",
+              "laps": 7
+            }
+          ],
+          "resultsSource": {
+            "name": "Speedhive · cronometraje FRAD (provisorio)",
+            "url": "https://speedhive.mylaps.com/sessions/13175171"
+          }
+        },
+        {
+          "id": "cordoba-pista-2026-7-tc4000-practica5",
+          "classId": "tc4000",
+          "kind": "practica",
+          "name": "5° Entrenamiento TC 4000",
+          "start": "2026-12-12T12:25:00-03:00",
+          "timeKnown": true,
+          "timeStatus": "confirmed",
+          "timeSources": [
+            {
+              "name": "Speedhive (cronometraje FRAD)",
+              "url": "https://speedhive.mylaps.com/events/3804992",
+              "start": "2026-12-12T12:25:00-03:00"
+            }
+          ],
+          "durationMin": 25,
+          "results": [
+            {
+              "pos": 1,
+              "number": "17",
+              "driver": "Ricardo Vanini (h)",
+              "team": "",
+              "gap": "1:31.840",
+              "laps": 5
+            },
+            {
+              "pos": 2,
+              "number": "85",
+              "driver": "Dario Dangelo",
+              "team": "",
+              "gap": "+0.372",
+              "laps": 4
+            },
+            {
+              "pos": 3,
+              "number": "75",
+              "driver": "Gustavo Vaschetti",
+              "team": "",
+              "gap": "+0.631",
+              "laps": 6
+            },
+            {
+              "pos": 4,
+              "number": "1",
+              "driver": "Mauricio Longo",
+              "team": "",
+              "gap": "+0.736",
+              "laps": 4
+            },
+            {
+              "pos": 5,
+              "number": "7",
+              "driver": "Dario Necochea",
+              "team": "",
+              "gap": "+0.780",
+              "laps": 5
+            },
+            {
+              "pos": 6,
+              "number": "66",
+              "driver": "Genaro Rasetto",
+              "team": "",
+              "gap": "+0.802",
+              "laps": 3
+            },
+            {
+              "pos": 7,
+              "number": "3",
+              "driver": "Federico Terrier",
+              "team": "",
+              "gap": "+0.981",
+              "laps": 5
+            },
+            {
+              "pos": 8,
+              "number": "4",
+              "driver": "German Zafra",
+              "team": "",
+              "gap": "+1.319",
+              "laps": 6
+            },
+            {
+              "pos": 9,
+              "number": "46",
+              "driver": "Daniel Santoni",
+              "team": "",
+              "gap": "+1.844",
+              "laps": 3
+            },
+            {
+              "pos": 10,
+              "number": "9",
+              "driver": "Ricardo Vidal",
+              "team": "",
+              "gap": "+2.438",
+              "laps": 5
+            },
+            {
+              "pos": 11,
+              "number": "60",
+              "driver": "Marcelo Ballario",
+              "team": "",
+              "gap": "+6.965",
+              "laps": 5
+            }
+          ],
+          "resultsSource": {
+            "name": "Speedhive · cronometraje FRAD (provisorio)",
+            "url": "https://speedhive.mylaps.com/sessions/13175147"
+          }
+        },
+        {
+          "id": "cordoba-pista-2026-7-fiat-practica2",
+          "classId": "fiat",
+          "kind": "practica",
+          "name": "2° Entrenamiento T. Fiat",
+          "start": "2026-12-12T12:41:00-03:00",
+          "timeKnown": true,
+          "timeStatus": "confirmed",
+          "timeSources": [
+            {
+              "name": "Speedhive (cronometraje FRAD)",
+              "url": "https://speedhive.mylaps.com/events/3804992",
+              "start": "2026-12-12T12:41:00-03:00"
+            }
+          ],
+          "durationMin": 25,
+          "results": [
+            {
+              "pos": 1,
+              "number": "12",
+              "driver": "Rodrigo Viel",
+              "team": "",
+              "gap": "1:43.130",
+              "laps": 6
+            },
+            {
+              "pos": 2,
+              "number": "21",
+              "driver": "Gonzalo Viel",
+              "team": "",
+              "gap": "+0.099",
+              "laps": 5
+            },
+            {
+              "pos": 3,
+              "number": "2",
+              "driver": "Ariel E Pavon",
+              "team": "",
+              "gap": "+0.237",
+              "laps": 5
+            },
+            {
+              "pos": 4,
+              "number": "48",
+              "driver": "Gaston Giordano",
+              "team": "",
+              "gap": "+0.373",
+              "laps": 3
+            },
+            {
+              "pos": 5,
+              "number": "1",
+              "driver": "German Spinace",
+              "team": "",
+              "gap": "+0.412",
+              "laps": 7
+            },
+            {
+              "pos": 6,
+              "number": "19",
+              "driver": "Stefano Cagnolo",
+              "team": "",
+              "gap": "+0.548",
+              "laps": 5
+            },
+            {
+              "pos": 7,
+              "number": "93",
+              "driver": "Ismael Re",
+              "team": "",
+              "gap": "+2.114",
+              "laps": 7
+            },
+            {
+              "pos": 8,
+              "number": "99",
+              "driver": "Christian Rovira",
+              "team": "",
+              "gap": "+2.190",
+              "laps": 6
+            },
+            {
+              "pos": 9,
+              "number": "50",
+              "driver": "Hernan Ochetti",
+              "team": "",
+              "gap": "+2.359",
+              "laps": 3
+            },
+            {
+              "pos": 10,
+              "number": "26",
+              "driver": "Nicolas Masera",
+              "team": "",
+              "gap": "+3.352",
+              "laps": 8
+            },
+            {
+              "pos": 11,
+              "number": "31",
+              "driver": "Agustin Muesa",
+              "team": "",
+              "gap": "+4.805",
+              "laps": 4
+            },
+            {
+              "pos": 12,
+              "number": "18",
+              "driver": "Federico Carosella",
+              "team": "",
+              "gap": "+5.043",
+              "laps": 3
+            },
+            {
+              "pos": 13,
+              "number": "6",
+              "driver": "Agustin Lingua",
+              "team": "",
+              "gap": "+5.415",
+              "laps": 7
+            }
+          ],
+          "resultsSource": {
+            "name": "Speedhive · cronometraje FRAD (provisorio)",
+            "url": "https://speedhive.mylaps.com/sessions/13175183"
+          }
+        },
+        {
+          "id": "cordoba-pista-2026-7-fiat128-practica2",
+          "classId": "fiat128",
+          "kind": "practica",
+          "name": "2° Entrenamiento T. Fiat 128",
+          "start": "2026-12-12T13:14:00-03:00",
+          "timeKnown": true,
+          "timeStatus": "confirmed",
+          "timeSources": [
+            {
+              "name": "Speedhive (cronometraje FRAD)",
+              "url": "https://speedhive.mylaps.com/events/3804992",
+              "start": "2026-12-12T13:14:00-03:00"
+            }
+          ],
+          "durationMin": 25,
+          "results": [
+            {
+              "pos": 1,
+              "number": "2",
+              "driver": "Matias Castro",
+              "team": "",
+              "gap": "1:46.820",
+              "laps": 3
+            },
+            {
+              "pos": 2,
+              "number": "41",
+              "driver": "Exequiel Ronga",
+              "team": "",
+              "gap": "+0.237",
+              "laps": 4
+            },
+            {
+              "pos": 3,
+              "number": "87",
+              "driver": "Bautista Del Bianco",
+              "team": "",
+              "gap": "+0.720",
+              "laps": 6
+            },
+            {
+              "pos": 4,
+              "number": "97",
+              "driver": "Maximiliano Varela",
+              "team": "",
+              "gap": "+0.735",
+              "laps": 7
+            },
+            {
+              "pos": 5,
+              "number": "29",
+              "driver": "Claudio Mahl",
+              "team": "",
+              "gap": "+1.016",
+              "laps": 5
+            },
+            {
+              "pos": 6,
+              "number": "34",
+              "driver": "Haziel L. Traschel",
+              "team": "",
+              "gap": "+1.445",
+              "laps": 6
+            },
+            {
+              "pos": 7,
+              "number": "79",
+              "driver": "Santiago Gianre",
+              "team": "",
+              "gap": "+1.565",
+              "laps": 4
+            },
+            {
+              "pos": 8,
+              "number": "19",
+              "driver": "Claudio M Robledo",
+              "team": "",
+              "gap": "+1.879",
+              "laps": 7
+            },
+            {
+              "pos": 9,
+              "number": "70",
+              "driver": "David Manzur",
+              "team": "",
+              "gap": "+2.108",
+              "laps": 7
+            },
+            {
+              "pos": 10,
+              "number": "12",
+              "driver": "Agustin Canovas",
+              "team": "",
+              "gap": "+2.237",
+              "laps": 6
+            },
+            {
+              "pos": 11,
+              "number": "26",
+              "driver": "Javier Bianchini",
+              "team": "",
+              "gap": "+2.568",
+              "laps": 7
+            },
+            {
+              "pos": 12,
+              "number": "33",
+              "driver": "Leonardo Zubiri",
+              "team": "",
+              "gap": "+3.137",
+              "laps": 6
+            },
+            {
+              "pos": 13,
+              "number": "66",
+              "driver": "Jose Torretta",
+              "team": "",
+              "gap": "+4.029",
+              "laps": 6
+            },
+            {
+              "pos": 14,
+              "number": "88",
+              "driver": "Esteban Postay",
+              "team": "",
+              "gap": "+4.232",
+              "laps": 6
+            },
+            {
+              "pos": 15,
+              "number": "99",
+              "driver": "Luis Pavon",
+              "team": "",
+              "gap": "+4.539",
+              "laps": 4
+            },
+            {
+              "pos": 16,
+              "number": "77",
+              "driver": "Lautaro Pagliero",
+              "team": "",
+              "gap": "+4.631",
+              "laps": 6
+            }
+          ],
+          "resultsSource": {
+            "name": "Speedhive · cronometraje FRAD (provisorio)",
+            "url": "https://speedhive.mylaps.com/sessions/13175195"
+          }
+        },
+        {
+          "id": "cordoba-pista-2026-7-tcp4000-practica5",
+          "classId": "tcp4000",
+          "kind": "practica",
+          "name": "5° Entrenamiento TCP 4000",
+          "start": "2026-12-12T13:21:00-03:00",
+          "timeKnown": true,
+          "timeStatus": "confirmed",
+          "timeSources": [
+            {
+              "name": "Speedhive (cronometraje FRAD)",
+              "url": "https://speedhive.mylaps.com/events/3804992",
+              "start": "2026-12-12T13:21:00-03:00"
+            }
+          ],
+          "durationMin": 25,
+          "results": [
+            {
+              "pos": 1,
+              "number": "9",
+              "driver": "Diego A. Martinez",
+              "team": "",
+              "gap": "1:35.672",
+              "laps": 7
+            },
+            {
+              "pos": 2,
+              "number": "58",
+              "driver": "Guillermo Ponce",
+              "team": "",
+              "gap": "+0.303",
+              "laps": 6
+            },
+            {
+              "pos": 3,
+              "number": "45",
+              "driver": "Gaston Forcheri",
+              "team": "",
+              "gap": "+0.350",
+              "laps": 7
+            },
+            {
+              "pos": 4,
+              "number": "10",
+              "driver": "Diego Minudri",
+              "team": "",
+              "gap": "+0.394",
+              "laps": 8
+            },
+            {
+              "pos": 5,
+              "number": "3",
+              "driver": "Esteban Soave",
+              "team": "",
+              "gap": "+0.623",
+              "laps": 6
+            },
+            {
+              "pos": 6,
+              "number": "1",
+              "driver": "Fernando Lombardi",
+              "team": "",
+              "gap": "+0.672",
+              "laps": 4
+            },
+            {
+              "pos": 7,
+              "number": "48",
+              "driver": "Pablo Vendrame",
+              "team": "",
+              "gap": "+0.723",
+              "laps": 8
+            },
+            {
+              "pos": 8,
+              "number": "4",
+              "driver": "Mario Espina",
+              "team": "",
+              "gap": "+1.520",
+              "laps": 5
+            },
+            {
+              "pos": 9,
+              "number": "11",
+              "driver": "Sergio Raparo",
+              "team": "",
+              "gap": "+1.813",
+              "laps": 8
+            },
+            {
+              "pos": 10,
+              "number": "46",
+              "driver": "Roberto Gomez",
+              "team": "",
+              "gap": "+2.600",
+              "laps": 8
+            },
+            {
+              "pos": 11,
+              "number": "77",
+              "driver": "Jorge A Teppa",
+              "team": "",
+              "gap": "+4.274",
+              "laps": 7
+            },
+            {
+              "pos": 12,
+              "number": "57",
+              "driver": "Guillermo Saby",
+              "team": "",
+              "gap": ""
+            }
+          ],
+          "resultsSource": {
+            "name": "Speedhive · cronometraje FRAD (provisorio)",
+            "url": "https://speedhive.mylaps.com/sessions/13175159"
+          }
+        },
+        {
+          "id": "cordoba-pista-2026-7-clase3-practica2",
+          "classId": "clase3",
+          "kind": "practica",
+          "name": "2° Entrenamiento Clase 3",
+          "start": "2026-12-12T13:50:00-03:00",
+          "timeKnown": true,
+          "timeStatus": "confirmed",
+          "timeSources": [
+            {
+              "name": "Speedhive (cronometraje FRAD)",
+              "url": "https://speedhive.mylaps.com/events/3804992",
+              "start": "2026-12-12T13:50:00-03:00"
+            }
+          ],
+          "durationMin": 25,
+          "results": [
+            {
+              "pos": 1,
+              "number": "83",
+              "driver": "Nicolas Herrera",
+              "team": "",
+              "gap": "1:40.187",
+              "laps": 6
+            },
+            {
+              "pos": 2,
+              "number": "23",
+              "driver": "Ulises Martinez",
+              "team": "",
+              "gap": "+0.201",
+              "laps": 6
+            },
+            {
+              "pos": 3,
+              "number": "3",
+              "driver": "Luciano Pacciaroni",
+              "team": "",
+              "gap": "+0.664",
+              "laps": 7
+            },
+            {
+              "pos": 4,
+              "number": "6",
+              "driver": "Luciano Bosio",
+              "team": "",
+              "gap": "+0.832",
+              "laps": 6
+            },
+            {
+              "pos": 5,
+              "number": "71",
+              "driver": "David Manzur",
+              "team": "",
+              "gap": "+1.191",
+              "laps": 7
+            },
+            {
+              "pos": 6,
+              "number": "33",
+              "driver": "Rafael Montironi",
+              "team": "",
+              "gap": "+1.230",
+              "laps": 7
+            },
+            {
+              "pos": 7,
+              "number": "11",
+              "driver": "Juan Lucas Olmos",
+              "team": "",
+              "gap": "+1.600",
+              "laps": 6
+            },
+            {
+              "pos": 8,
+              "number": "4",
+              "driver": "Adrian Cassina",
+              "team": "",
+              "gap": "+1.727",
+              "laps": 7
+            },
+            {
+              "pos": 9,
+              "number": "53",
+              "driver": "Tomas Tasca",
+              "team": "",
+              "gap": "+1.853",
+              "laps": 7
+            },
+            {
+              "pos": 10,
+              "number": "1",
+              "driver": "Juan Gianre",
+              "team": "",
+              "gap": "+1.939",
+              "laps": 4
+            },
+            {
+              "pos": 11,
+              "number": "24",
+              "driver": "Esteban Garcia",
+              "team": "",
+              "gap": "+2.145",
+              "laps": 7
+            },
+            {
+              "pos": 12,
+              "number": "7",
+              "driver": "Juan R Prado",
+              "team": "",
+              "gap": "+2.432",
+              "laps": 6
+            },
+            {
+              "pos": 13,
+              "number": "16",
+              "driver": "Jose Gago",
+              "team": "",
+              "gap": "+4.171",
+              "laps": 7
+            },
+            {
+              "pos": 14,
+              "number": "12",
+              "driver": "Gustavo Fernigrini",
+              "team": "",
+              "gap": "+31.295",
+              "laps": 2
+            },
+            {
+              "pos": 15,
+              "number": "2",
+              "driver": "Nicolas Del Bianco",
+              "team": "",
+              "gap": ""
+            }
+          ],
+          "resultsSource": {
+            "name": "Speedhive · cronometraje FRAD (provisorio)",
+            "url": "https://speedhive.mylaps.com/sessions/13175123"
+          }
+        },
+        {
+          "id": "cordoba-pista-2026-7-frplus-clasificacion",
+          "classId": "frplus",
+          "kind": "clasificacion",
+          "name": "Clasificación FR Plus",
+          "start": "2026-12-12T14:39:00-03:00",
+          "timeKnown": true,
+          "timeStatus": "confirmed",
+          "timeSources": [
+            {
+              "name": "Speedhive (cronometraje FRAD)",
+              "url": "https://speedhive.mylaps.com/events/3804992",
+              "start": "2026-12-12T14:39:00-03:00"
+            }
+          ],
+          "durationMin": 20,
+          "results": [
+            {
+              "pos": 1,
+              "number": "6",
+              "driver": "Nicolas Lombardi",
+              "team": "",
+              "gap": "1:28.665",
+              "laps": 6
+            },
+            {
+              "pos": 2,
+              "number": "4",
+              "driver": "Bautista Della Santina",
+              "team": "",
+              "gap": "+0.424",
+              "laps": 4
+            },
+            {
+              "pos": 3,
+              "number": "7",
+              "driver": "Francisco Olmos",
+              "team": "",
+              "gap": "+0.550",
+              "laps": 5
+            },
+            {
+              "pos": 4,
+              "number": "37",
+              "driver": "Joaquin Alzamendi",
+              "team": "",
+              "gap": "+1.003",
+              "laps": 5
+            },
+            {
+              "pos": 5,
+              "number": "77",
+              "driver": "Ignacio A. Herlein",
+              "team": "",
+              "gap": "+1.043",
+              "laps": 5
+            },
+            {
+              "pos": 6,
+              "number": "44",
+              "driver": "Angel B. Marino",
+              "team": "",
+              "gap": "+1.533",
+              "laps": 5
+            },
+            {
+              "pos": 7,
+              "number": "15",
+              "driver": "Pedro Gastaldi",
+              "team": "",
+              "gap": "+1.617",
+              "laps": 6
+            },
+            {
+              "pos": 8,
+              "number": "32",
+              "driver": "Lucas Fornero",
+              "team": "",
+              "gap": "+1.813",
+              "laps": 5
+            }
+          ],
+          "resultsSource": {
+            "name": "Speedhive · cronometraje FRAD (provisorio)",
+            "url": "https://speedhive.mylaps.com/sessions/13175108"
+          }
+        },
+        {
+          "id": "cordoba-pista-2026-7-frplus-clasificacion-super",
+          "classId": "frplus",
+          "kind": "clasificacion",
+          "name": "Súper clasificación FR Plus",
+          "start": "2026-12-12T14:39:00-03:00",
+          "timeKnown": true,
+          "timeStatus": "confirmed",
+          "timeSources": [
+            {
+              "name": "Speedhive (cronometraje FRAD)",
+              "url": "https://speedhive.mylaps.com/events/3804992",
+              "start": "2026-12-12T14:39:00-03:00"
+            }
+          ],
+          "durationMin": 20,
+          "results": [
+            {
+              "pos": 1,
+              "number": "6",
+              "driver": "Nicolas Lombardi",
+              "team": "",
+              "gap": "1:28.589",
+              "laps": 1
+            },
+            {
+              "pos": 2,
+              "number": "7",
+              "driver": "Francisco Olmos",
+              "team": "",
+              "gap": "+0.463",
+              "laps": 1
+            },
+            {
+              "pos": 3,
+              "number": "4",
+              "driver": "Bautista Della Santina",
+              "team": "",
+              "gap": "+0.819",
+              "laps": 1
+            },
+            {
+              "pos": 4,
+              "number": "77",
+              "driver": "Ignacio A. Herlein",
+              "team": "",
+              "gap": "+0.996",
+              "laps": 1
+            },
+            {
+              "pos": 5,
+              "number": "37",
+              "driver": "Joaquin Alzamendi",
+              "team": "",
+              "gap": "+1.203",
+              "laps": 1
+            },
+            {
+              "pos": 6,
+              "number": "44",
+              "driver": "Angel B. Marino",
+              "team": "",
+              "gap": "+1.457",
+              "laps": 1
+            }
+          ],
+          "resultsSource": {
+            "name": "Speedhive · cronometraje FRAD (provisorio)",
+            "url": "https://speedhive.mylaps.com/sessions/13175111"
+          }
+        },
+        {
+          "id": "cordoba-pista-2026-7-tch-clasificacion",
+          "classId": "tch",
+          "kind": "clasificacion",
+          "name": "Clasificación T. Histórico",
+          "start": "2026-12-12T15:20:00-03:00",
+          "timeKnown": true,
+          "timeStatus": "confirmed",
+          "timeSources": [
+            {
+              "name": "Speedhive (cronometraje FRAD)",
+              "url": "https://speedhive.mylaps.com/events/3804992",
+              "start": "2026-12-12T15:20:00-03:00"
+            }
+          ],
+          "durationMin": 20,
+          "results": [
+            {
+              "pos": 1,
+              "number": "3",
+              "driver": "Oscar Gutierrez",
+              "team": "",
+              "gap": "1:47.571",
+              "laps": 4
+            },
+            {
+              "pos": 2,
+              "number": "4",
+              "driver": "Ariel Andrada",
+              "team": "",
+              "gap": "+0.744",
+              "laps": 3
+            },
+            {
+              "pos": 3,
+              "number": "8",
+              "driver": "Miguel Candela",
+              "team": "",
+              "gap": "+0.848",
+              "laps": 5
+            },
+            {
+              "pos": 4,
+              "number": "42",
+              "driver": "Eduardo Bianchini",
+              "team": "",
+              "gap": "+0.857",
+              "laps": 4
+            },
+            {
+              "pos": 5,
+              "number": "6",
+              "driver": "Carlos Falvo",
+              "team": "",
+              "gap": "+0.913",
+              "laps": 3
+            },
+            {
+              "pos": 6,
+              "number": "7",
+              "driver": "Jose Luis Domessi",
+              "team": "",
+              "gap": "+1.183",
+              "laps": 3
+            },
+            {
+              "pos": 7,
+              "number": "5",
+              "driver": "Luis Rinaldini",
+              "team": "",
+              "gap": "+1.276",
+              "laps": 5
+            },
+            {
+              "pos": 8,
+              "number": "2",
+              "driver": "Edgar Pilotto",
+              "team": "",
+              "gap": "+1.712",
+              "laps": 5
+            },
+            {
+              "pos": 9,
+              "number": "9",
+              "driver": "Gustavo Gatti",
+              "team": "",
+              "gap": "+1.797",
+              "laps": 5
+            },
+            {
+              "pos": 10,
+              "number": "31",
+              "driver": "Hector Aguilera",
+              "team": "",
+              "gap": "+3.192",
+              "laps": 4
+            },
+            {
+              "pos": 11,
+              "number": "25",
+              "driver": "Jorge Mase",
+              "team": "",
+              "gap": "+5.205",
+              "laps": 4
+            },
+            {
+              "pos": 12,
+              "number": "34",
+              "driver": "Omar D. Monticoli",
+              "team": "",
+              "gap": "+9.207",
+              "laps": 4
+            },
+            {
+              "pos": 13,
+              "positionText": "DSQ",
+              "status": "Descalificado",
+              "number": "1",
+              "driver": "Miguel A Garnero",
+              "team": "",
+              "gap": "",
+              "laps": 5
+            }
+          ],
+          "resultsSource": {
+            "name": "Speedhive · cronometraje FRAD (provisorio)",
+            "url": "https://speedhive.mylaps.com/sessions/13175174"
+          }
+        },
+        {
+          "id": "cordoba-pista-2026-7-tc4000-clasificacion",
+          "classId": "tc4000",
+          "kind": "clasificacion",
+          "name": "Clasificación TC 4000",
+          "start": "2026-12-12T15:50:00-03:00",
+          "timeKnown": true,
+          "timeStatus": "confirmed",
+          "timeSources": [
+            {
+              "name": "Speedhive (cronometraje FRAD)",
+              "url": "https://speedhive.mylaps.com/events/3804992",
+              "start": "2026-12-12T15:50:00-03:00"
+            }
+          ],
+          "durationMin": 20,
+          "results": [
+            {
+              "pos": 1,
+              "number": "17",
+              "driver": "Ricardo Vanini (h)",
+              "team": "",
+              "gap": "1:31.982",
+              "laps": 5
+            },
+            {
+              "pos": 2,
+              "number": "1",
+              "driver": "Mauricio Longo",
+              "team": "",
+              "gap": "+0.343",
+              "laps": 5
+            },
+            {
+              "pos": 3,
+              "number": "85",
+              "driver": "Dario Dangelo",
+              "team": "",
+              "gap": "+0.518",
+              "laps": 4
+            },
+            {
+              "pos": 4,
+              "number": "3",
+              "driver": "Federico Terrier",
+              "team": "",
+              "gap": "+0.751",
+              "laps": 4
+            },
+            {
+              "pos": 5,
+              "number": "75",
+              "driver": "Gustavo Vaschetti",
+              "team": "",
+              "gap": "+0.957",
+              "laps": 5
+            },
+            {
+              "pos": 6,
+              "number": "7",
+              "driver": "Dario Necochea",
+              "team": "",
+              "gap": "+1.450",
+              "laps": 5
+            },
+            {
+              "pos": 7,
+              "number": "46",
+              "driver": "Daniel Santoni",
+              "team": "",
+              "gap": "+1.457",
+              "laps": 5
+            },
+            {
+              "pos": 8,
+              "number": "4",
+              "driver": "German Zafra",
+              "team": "",
+              "gap": "+1.468",
+              "laps": 5
+            },
+            {
+              "pos": 9,
+              "number": "9",
+              "driver": "Ricardo Vidal",
+              "team": "",
+              "gap": "+1.548",
+              "laps": 5
+            },
+            {
+              "pos": 10,
+              "number": "60",
+              "driver": "Marcelo Ballario",
+              "team": "",
+              "gap": "+7.055",
+              "laps": 5
+            },
+            {
+              "pos": 11,
+              "number": "66",
+              "driver": "Genaro Rasetto",
+              "team": "",
+              "gap": ""
+            }
+          ],
+          "resultsSource": {
+            "name": "Speedhive · cronometraje FRAD (provisorio)",
+            "url": "https://speedhive.mylaps.com/sessions/13175150"
+          }
+        },
+        {
+          "id": "cordoba-pista-2026-7-fiat-clasificacion",
+          "classId": "fiat",
+          "kind": "clasificacion",
+          "name": "Clasificación T. Fiat",
+          "start": "2026-12-12T16:05:00-03:00",
+          "timeKnown": true,
+          "timeStatus": "confirmed",
+          "timeSources": [
+            {
+              "name": "Speedhive (cronometraje FRAD)",
+              "url": "https://speedhive.mylaps.com/events/3804992",
+              "start": "2026-12-12T16:05:00-03:00"
+            }
+          ],
+          "durationMin": 20,
+          "results": [
+            {
+              "pos": 1,
+              "number": "48",
+              "driver": "Gaston Giordano",
+              "team": "",
+              "gap": "1:42.425",
+              "laps": 2
+            },
+            {
+              "pos": 2,
+              "number": "12",
+              "driver": "Rodrigo Viel",
+              "team": "",
+              "gap": "+0.337",
+              "laps": 4
+            },
+            {
+              "pos": 3,
+              "number": "2",
+              "driver": "Ariel E Pavon",
+              "team": "",
+              "gap": "+0.662",
+              "laps": 3
+            },
+            {
+              "pos": 4,
+              "number": "1",
+              "driver": "German Spinace",
+              "team": "",
+              "gap": "+1.010",
+              "laps": 4
+            },
+            {
+              "pos": 5,
+              "number": "21",
+              "driver": "Gonzalo Viel",
+              "team": "",
+              "gap": "+1.745",
+              "laps": 3
+            },
+            {
+              "pos": 6,
+              "number": "19",
+              "driver": "Stefano Cagnolo",
+              "team": "",
+              "gap": "+2.090",
+              "laps": 3
+            },
+            {
+              "pos": 7,
+              "number": "50",
+              "driver": "Hernan Ochetti",
+              "team": "",
+              "gap": "+2.285",
+              "laps": 3
+            },
+            {
+              "pos": 8,
+              "number": "99",
+              "driver": "Christian Rovira",
+              "team": "",
+              "gap": "+3.155",
+              "laps": 4
+            },
+            {
+              "pos": 9,
+              "number": "93",
+              "driver": "Ismael Re",
+              "team": "",
+              "gap": "+3.788",
+              "laps": 4
+            },
+            {
+              "pos": 10,
+              "number": "26",
+              "driver": "Nicolas Masera",
+              "team": "",
+              "gap": "+3.895",
+              "laps": 2
+            },
+            {
+              "pos": 11,
+              "number": "31",
+              "driver": "Agustin Muesa",
+              "team": "",
+              "gap": "+5.851",
+              "laps": 4
+            },
+            {
+              "pos": 12,
+              "number": "18",
+              "driver": "Federico Carosella",
+              "team": "",
+              "gap": "+6.568",
+              "laps": 3
+            },
+            {
+              "pos": 13,
+              "number": "6",
+              "driver": "Agustin Lingua",
+              "team": "",
+              "gap": ""
+            },
+            {
+              "pos": 14,
+              "number": "72",
+              "driver": "Juan Manuel Valdivia",
+              "team": "",
+              "gap": ""
+            }
+          ],
+          "resultsSource": {
+            "name": "Speedhive · cronometraje FRAD (provisorio)",
+            "url": "https://speedhive.mylaps.com/sessions/13175186"
+          }
+        },
+        {
+          "id": "cordoba-pista-2026-7-fiat128-clasificacion",
+          "classId": "fiat128",
+          "kind": "clasificacion",
+          "name": "Clasificación T. Fiat 128",
+          "start": "2026-12-12T16:26:00-03:00",
+          "timeKnown": true,
+          "timeStatus": "confirmed",
+          "timeSources": [
+            {
+              "name": "Speedhive (cronometraje FRAD)",
+              "url": "https://speedhive.mylaps.com/events/3804992",
+              "start": "2026-12-12T16:26:00-03:00"
+            }
+          ],
+          "durationMin": 20,
+          "results": [
+            {
+              "pos": 1,
+              "number": "2",
+              "driver": "Matias Castro",
+              "team": "",
+              "gap": "1:46.317",
+              "laps": 3
+            },
+            {
+              "pos": 2,
+              "number": "97",
+              "driver": "Maximiliano Varela",
+              "team": "",
+              "gap": "+0.873",
+              "laps": 4
+            },
+            {
+              "pos": 3,
+              "number": "12",
+              "driver": "Agustin Canovas",
+              "team": "",
+              "gap": "+1.198",
+              "laps": 3
+            },
+            {
+              "pos": 4,
+              "number": "29",
+              "driver": "Claudio Mahl",
+              "team": "",
+              "gap": "+1.250",
+              "laps": 4
+            },
+            {
+              "pos": 5,
+              "number": "34",
+              "driver": "Haziel L. Traschel",
+              "team": "",
+              "gap": "+1.402",
+              "laps": 4
+            },
+            {
+              "pos": 6,
+              "number": "19",
+              "driver": "Claudio M Robledo",
+              "team": "",
+              "gap": "+1.481",
+              "laps": 4
+            },
+            {
+              "pos": 7,
+              "number": "79",
+              "driver": "Santiago Gianre",
+              "team": "",
+              "gap": "+2.101",
+              "laps": 3
+            },
+            {
+              "pos": 8,
+              "number": "41",
+              "driver": "Exequiel Ronga",
+              "team": "",
+              "gap": "+2.496",
+              "laps": 1
+            },
+            {
+              "pos": 9,
+              "number": "26",
+              "driver": "Javier Bianchini",
+              "team": "",
+              "gap": "+2.594",
+              "laps": 5
+            },
+            {
+              "pos": 10,
+              "number": "70",
+              "driver": "David Manzur",
+              "team": "",
+              "gap": "+3.263",
+              "laps": 3
+            },
+            {
+              "pos": 11,
+              "number": "33",
+              "driver": "Leonardo Zubiri",
+              "team": "",
+              "gap": "+3.303",
+              "laps": 2
+            },
+            {
+              "pos": 12,
+              "number": "67",
+              "driver": "German Pagliero",
+              "team": "",
+              "gap": "+3.319",
+              "laps": 3
+            },
+            {
+              "pos": 13,
+              "number": "77",
+              "driver": "Lautaro Pagliero",
+              "team": "",
+              "gap": "+4.292",
+              "laps": 3
+            },
+            {
+              "pos": 14,
+              "number": "88",
+              "driver": "Esteban Postay",
+              "team": "",
+              "gap": "+4.299",
+              "laps": 5
+            },
+            {
+              "pos": 15,
+              "number": "66",
+              "driver": "Jose Torretta",
+              "team": "",
+              "gap": "+4.528",
+              "laps": 4
+            },
+            {
+              "pos": 16,
+              "number": "54",
+              "driver": "Ignacio Alvarez",
+              "team": "",
+              "gap": "+5.913",
+              "laps": 5
+            },
+            {
+              "pos": 17,
+              "number": "99",
+              "driver": "Luis Pavon",
+              "team": "",
+              "gap": ""
+            },
+            {
+              "pos": 18,
+              "number": "14",
+              "driver": "Miguel Ruffino",
+              "team": "",
+              "gap": ""
+            },
+            {
+              "pos": 19,
+              "number": "30",
+              "driver": "Gustavo Pancello",
+              "team": "",
+              "gap": ""
+            },
+            {
+              "pos": 20,
+              "positionText": "DSQ",
+              "status": "Descalificado",
+              "number": "87",
+              "driver": "Bautista Del Bianco",
+              "team": "",
+              "gap": "",
+              "laps": 1
+            }
+          ],
+          "resultsSource": {
+            "name": "Speedhive · cronometraje FRAD (provisorio)",
+            "url": "https://speedhive.mylaps.com/sessions/13175198"
+          }
+        },
+        {
+          "id": "cordoba-pista-2026-7-tcp4000-clasificacion",
+          "classId": "tcp4000",
+          "kind": "clasificacion",
+          "name": "Clasificación TCP 4000",
+          "start": "2026-12-12T16:50:00-03:00",
+          "timeKnown": true,
+          "timeStatus": "confirmed",
+          "timeSources": [
+            {
+              "name": "Speedhive (cronometraje FRAD)",
+              "url": "https://speedhive.mylaps.com/events/3804992",
+              "start": "2026-12-12T16:50:00-03:00"
+            }
+          ],
+          "durationMin": 20,
+          "results": [
+            {
+              "pos": 1,
+              "number": "9",
+              "driver": "Diego A. Martinez",
+              "team": "",
+              "gap": "1:34.817",
+              "laps": 4
+            },
+            {
+              "pos": 2,
+              "number": "3",
+              "driver": "Esteban Soave",
+              "team": "",
+              "gap": "+0.530",
+              "laps": 4
+            },
+            {
+              "pos": 3,
+              "number": "57",
+              "driver": "Guillermo Saby",
+              "team": "",
+              "gap": "+0.828",
+              "laps": 4
+            },
+            {
+              "pos": 4,
+              "number": "1",
+              "driver": "Fernando Lombardi",
+              "team": "",
+              "gap": "+0.879",
+              "laps": 5
+            },
+            {
+              "pos": 5,
+              "number": "10",
+              "driver": "Diego Minudri",
+              "team": "",
+              "gap": "+0.960",
+              "laps": 5
+            },
+            {
+              "pos": 6,
+              "number": "45",
+              "driver": "Gaston Forcheri",
+              "team": "",
+              "gap": "+1.230",
+              "laps": 4
+            },
+            {
+              "pos": 7,
+              "number": "58",
+              "driver": "Guillermo Ponce",
+              "team": "",
+              "gap": "+1.540",
+              "laps": 1
+            },
+            {
+              "pos": 8,
+              "number": "11",
+              "driver": "Sergio Raparo",
+              "team": "",
+              "gap": "+2.365",
+              "laps": 5
+            },
+            {
+              "pos": 9,
+              "number": "48",
+              "driver": "Pablo Vendrame",
+              "team": "",
+              "gap": "+2.392",
+              "laps": 1
+            },
+            {
+              "pos": 10,
+              "number": "4",
+              "driver": "Mario Espina",
+              "team": "",
+              "gap": "+2.757",
+              "laps": 5
+            },
+            {
+              "pos": 11,
+              "number": "46",
+              "driver": "Roberto Gomez",
+              "team": "",
+              "gap": "+4.108",
+              "laps": 5
+            },
+            {
+              "pos": 12,
+              "number": "77",
+              "driver": "Jorge A Teppa",
+              "team": "",
+              "gap": "+6.647",
+              "laps": 4
+            }
+          ],
+          "resultsSource": {
+            "name": "Speedhive · cronometraje FRAD (provisorio)",
+            "url": "https://speedhive.mylaps.com/sessions/13175162"
+          }
+        },
+        {
+          "id": "cordoba-pista-2026-7-clase3-clasificacion",
+          "classId": "clase3",
+          "kind": "clasificacion",
+          "name": "Clasificación Clase 3",
+          "start": "2026-12-12T17:22:00-03:00",
+          "timeKnown": true,
+          "timeStatus": "confirmed",
+          "timeSources": [
+            {
+              "name": "Speedhive (cronometraje FRAD)",
+              "url": "https://speedhive.mylaps.com/events/3804992",
+              "start": "2026-12-12T17:22:00-03:00"
+            }
+          ],
+          "durationMin": 20,
+          "results": [
+            {
+              "pos": 1,
+              "number": "23",
+              "driver": "Ulises Martinez",
+              "team": "",
+              "gap": "1:39.920",
+              "laps": 2
+            },
+            {
+              "pos": 2,
+              "number": "83",
+              "driver": "Nicolas Herrera",
+              "team": "",
+              "gap": "+0.308",
+              "laps": 4
+            },
+            {
+              "pos": 3,
+              "number": "1",
+              "driver": "Juan Gianre",
+              "team": "",
+              "gap": "+0.457",
+              "laps": 5
+            },
+            {
+              "pos": 4,
+              "number": "6",
+              "driver": "Luciano Bosio",
+              "team": "",
+              "gap": "+0.492",
+              "laps": 5
+            },
+            {
+              "pos": 5,
+              "number": "3",
+              "driver": "Luciano Pacciaroni",
+              "team": "",
+              "gap": "+1.146",
+              "laps": 3
+            },
+            {
+              "pos": 6,
+              "number": "53",
+              "driver": "Tomas Tasca",
+              "team": "",
+              "gap": "+1.538",
+              "laps": 5
+            },
+            {
+              "pos": 7,
+              "number": "4",
+              "driver": "Adrian Cassina",
+              "team": "",
+              "gap": "+1.607",
+              "laps": 5
+            },
+            {
+              "pos": 8,
+              "number": "71",
+              "driver": "David Manzur",
+              "team": "",
+              "gap": "+2.133",
+              "laps": 4
+            },
+            {
+              "pos": 9,
+              "number": "11",
+              "driver": "Juan Lucas Olmos",
+              "team": "",
+              "gap": "+2.428",
+              "laps": 1
+            },
+            {
+              "pos": 10,
+              "number": "7",
+              "driver": "Juan R Prado",
+              "team": "",
+              "gap": "+2.762",
+              "laps": 5
+            },
+            {
+              "pos": 11,
+              "number": "16",
+              "driver": "Jose Gago",
+              "team": "",
+              "gap": "+3.678",
+              "laps": 4
+            },
+            {
+              "pos": 12,
+              "number": "33",
+              "driver": "Rafael Montironi",
+              "team": "",
+              "gap": "+5.409",
+              "laps": 4
+            },
+            {
+              "pos": 13,
+              "number": "2",
+              "driver": "Nicolas Del Bianco",
+              "team": "",
+              "gap": ""
+            },
+            {
+              "pos": 14,
+              "number": "24",
+              "driver": "Esteban Garcia",
+              "team": "",
+              "gap": ""
+            },
+            {
+              "pos": 15,
+              "positionText": "DSQ",
+              "status": "Descalificado",
+              "number": "12",
+              "driver": "Gustavo Fernigrini",
+              "team": "",
+              "gap": ""
+            }
+          ],
+          "resultsSource": {
+            "name": "Speedhive · cronometraje FRAD (provisorio)",
+            "url": "https://speedhive.mylaps.com/sessions/13175126"
+          }
+        },
+        {
+          "id": "cordoba-pista-2026-7-frplus-final",
+          "classId": "frplus",
+          "kind": "final",
+          "name": "Final FR Plus",
+          "start": "2026-12-12T18:00:00-03:00",
+          "timeKnown": true,
+          "timeStatus": "confirmed",
+          "timeSources": [
+            {
+              "name": "Speedhive (cronometraje FRAD)",
+              "url": "https://speedhive.mylaps.com/events/3804992",
+              "start": "2026-12-12T18:00:00-03:00"
+            }
+          ],
+          "durationMin": 30,
+          "results": [
+            {
+              "pos": 1,
+              "number": "37",
+              "driver": "Joaquin Alzamendi",
+              "team": "",
+              "gap": "14:40.074",
+              "laps": 10
+            },
+            {
+              "pos": 2,
+              "number": "6",
+              "driver": "Nicolas Lombardi",
+              "team": "",
+              "gap": "+7.214",
+              "laps": 10
+            },
+            {
+              "pos": 3,
+              "number": "4",
+              "driver": "Bautista Della Santina",
+              "team": "",
+              "gap": "+15.136",
+              "laps": 10
+            },
+            {
+              "pos": 4,
+              "number": "7",
+              "driver": "Francisco Olmos",
+              "team": "",
+              "gap": "+15.733",
+              "laps": 10
+            },
+            {
+              "pos": 5,
+              "number": "77",
+              "driver": "Ignacio A. Herlein",
+              "team": "",
+              "gap": "+20.757",
+              "laps": 10
+            },
+            {
+              "pos": 6,
+              "number": "32",
+              "driver": "Lucas Fornero",
+              "team": "",
+              "gap": "+39.032",
+              "laps": 10
+            },
+            {
+              "pos": 7,
+              "positionText": "NC",
+              "status": "No clasificado",
+              "number": "44",
+              "driver": "Angel B. Marino",
+              "team": "",
+              "gap": "+9 vueltas",
+              "laps": 1
+            },
+            {
+              "pos": 8,
+              "positionText": "NC",
+              "status": "No clasificado",
+              "number": "15",
+              "driver": "Pedro Gastaldi",
+              "team": "",
+              "gap": ""
+            }
+          ],
+          "resultsSource": {
+            "name": "Speedhive · cronometraje FRAD (provisorio)",
+            "url": "https://speedhive.mylaps.com/sessions/13175114"
+          }
         }
       ],
       "source": "MyLaps Speedhive (cronometraje de la FRAD)",
@@ -244495,6 +247333,30 @@
           "durationMin": 30
         }
       ]
+    },
+    {
+      "id": "tc2000-2026-12",
+      "seriesId": "tc2000",
+      "round": 12,
+      "name": "Fecha 12 · Córdoba (Argentina)",
+      "circuit": {
+        "name": "Autódromo Oscar Cabalén",
+        "city": "Córdoba (Argentina)",
+        "country": "Argentina",
+        "flag": "AR",
+        "province": "Córdoba (Argentina)"
+      },
+      "sessions": [
+        {
+          "id": "tc2000-2026-12-race",
+          "kind": "carrera",
+          "name": "Carrera",
+          "start": "2026-12-13T12:00:00-03:00",
+          "timeKnown": false,
+          "durationMin": 50
+        }
+      ],
+      "source": "Wikipedia · Temporada 2026 de TC2000"
     }
   ],
   "standings": {
@@ -250243,7 +253105,7 @@
     },
     "cordobaPista": {
       "events": 7,
-      "filledResults": 9,
+      "filledResults": 32,
       "errors": [],
       "ignored": [
         "evento 3611013: sede desconocida «PEDRO DEVALLE»",
