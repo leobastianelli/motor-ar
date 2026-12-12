@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T15:22:34.859Z",
+  "generatedAt": "2026-12-12T15:53:20.399Z",
   "events": [
     {
       "id": "tcm-2026-1",
@@ -243719,7 +243719,84 @@
               "url": "https://www.solotc.com.ar/tc-pick-up-horarios-tv-cronograma-definicion-la-plata-fecha-11-2026/",
               "start": "12:05"
             }
-          ]
+          ],
+          "results": [
+            {
+              "pos": 1,
+              "number": "132",
+              "driver": "Tomas Pellandino",
+              "team": "Ford",
+              "gap": "",
+              "status": "Sin tiempo"
+            },
+            {
+              "pos": 2,
+              "number": "67",
+              "driver": "Santiago Biagi",
+              "team": "Toyota",
+              "gap": ""
+            },
+            {
+              "pos": 3,
+              "number": "129",
+              "driver": "Bruno Boccanera",
+              "team": "Ford",
+              "gap": ""
+            },
+            {
+              "pos": 4,
+              "number": "123",
+              "driver": "Nicanor Santilli Pazos",
+              "team": "Foton",
+              "gap": ""
+            },
+            {
+              "pos": 5,
+              "number": "127",
+              "driver": "Nahuel Cordone",
+              "team": "Ford",
+              "gap": ""
+            },
+            {
+              "pos": 6,
+              "number": "107",
+              "driver": "Sganga Antonino",
+              "team": "Ford",
+              "gap": ""
+            },
+            {
+              "pos": 7,
+              "number": "99",
+              "driver": "Salerno Alessandro",
+              "team": "RAM",
+              "gap": ""
+            },
+            {
+              "pos": 8,
+              "number": "14",
+              "driver": "Nestor Omar Goya",
+              "team": "Ford",
+              "gap": ""
+            },
+            {
+              "pos": 9,
+              "number": "15",
+              "driver": "Jose Alberto Goya",
+              "team": "Ford",
+              "gap": ""
+            },
+            {
+              "pos": 10,
+              "number": "10",
+              "driver": "Luis Catelli",
+              "team": "Toyota",
+              "gap": ""
+            }
+          ],
+          "resultsSource": {
+            "name": "ACTC · tiempos oficiales",
+            "url": "https://tiempos.actc.org.ar/resultados/1217/ver"
+          }
         },
         {
           "id": "tcppk-2026-11-clasificacion-clasificacion",
@@ -251206,8 +251283,8 @@
       "eventsWithTimes": 54
     },
     "timing": {
-      "documents": 1009,
-      "pagesFetched": 92,
+      "documents": 1011,
+      "pagesFetched": 93,
       "eventsWithResults": 76,
       "retagged": {
         "1003": {
