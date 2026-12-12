@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T19:57:27.553Z",
+  "generatedAt": "2026-12-12T20:47:38.984Z",
   "events": [
     {
       "id": "tcm-2026-1",
@@ -244167,7 +244167,105 @@
               "url": "https://actc.org.ar/tcm/noticias/horarios-para-el-fin-de-semana-2026-12-11",
               "start": "17:00"
             }
-          ]
+          ],
+          "results": [
+            {
+              "pos": 1,
+              "number": "77",
+              "driver": "Ignacio Vilas",
+              "team": "Dodge",
+              "gap": "1:27.453"
+            },
+            {
+              "pos": 2,
+              "number": "122",
+              "driver": "Dante Rubiera Hainze",
+              "team": "Ford",
+              "gap": "+0.346"
+            },
+            {
+              "pos": 3,
+              "number": "63",
+              "driver": "Ignacio Lovich",
+              "team": "Dodge",
+              "gap": "+0.391"
+            },
+            {
+              "pos": 4,
+              "number": "145",
+              "driver": "Arrias Iñlaki",
+              "team": "Ford",
+              "gap": "+0.511"
+            },
+            {
+              "pos": 5,
+              "number": "115",
+              "driver": "Luca De Carlo",
+              "team": "Chevrolet",
+              "gap": "+0.574"
+            },
+            {
+              "pos": 6,
+              "number": "199",
+              "driver": "Damián Pérez",
+              "team": "Dodge",
+              "gap": "+0.930"
+            },
+            {
+              "pos": 7,
+              "number": "44",
+              "driver": "Juan José Conde",
+              "team": "Chevrolet",
+              "gap": "+0.931"
+            },
+            {
+              "pos": 8,
+              "number": "111",
+              "driver": "Ignacio Quintana",
+              "team": "Torino",
+              "gap": "+1.062"
+            },
+            {
+              "pos": 9,
+              "number": "47",
+              "driver": "Bautista Roqueta",
+              "team": "Dodge",
+              "gap": "+1.415"
+            },
+            {
+              "pos": 10,
+              "number": "100",
+              "driver": "Leonardo Forte",
+              "team": "Ford",
+              "gap": "+1.508"
+            },
+            {
+              "pos": 11,
+              "number": "72",
+              "driver": "Ignacio Diaz",
+              "team": "Dodge",
+              "gap": "+1.654"
+            },
+            {
+              "pos": 12,
+              "number": "74",
+              "driver": "Facundo Ludueña",
+              "team": "Chevrolet",
+              "gap": "+1.809"
+            },
+            {
+              "pos": 13,
+              "number": "148",
+              "driver": "Daniel Faggiano",
+              "team": "Dodge",
+              "gap": "+2.378"
+            }
+          ],
+          "resultsSource": {
+            "name": "ACTC · tiempos oficiales",
+            "url": "https://tiempos.actc.org.ar/resultados/1231/ver",
+            "status": "provisional"
+          }
         },
         {
           "id": "tcpm-2026-12-serie-serieunica",
@@ -244231,70 +244329,7 @@
               "url": "https://actc.org.ar/tcm/noticias/horarios-para-el-fin-de-semana-2026-12-11",
               "start": "11:40"
             }
-          ],
-          "results": [
-            {
-              "pos": 1,
-              "number": "26",
-              "driver": "Valentino Alaux",
-              "team": "Dodge",
-              "gap": "",
-              "status": "Sin tiempo"
-            },
-            {
-              "pos": 2,
-              "number": "139",
-              "driver": "Santiago Arrigoni",
-              "team": "Dodge",
-              "gap": ""
-            },
-            {
-              "pos": 3,
-              "number": "176",
-              "driver": "Nicolás Jaime",
-              "team": "Dodge",
-              "gap": ""
-            },
-            {
-              "pos": 4,
-              "number": "88",
-              "driver": "Esteban Mancuso",
-              "team": "Dodge",
-              "gap": ""
-            },
-            {
-              "pos": 5,
-              "number": "118",
-              "driver": "Fabrizio Maggini",
-              "team": "Chevrolet",
-              "gap": ""
-            },
-            {
-              "pos": 6,
-              "number": "221",
-              "driver": "Esteban Luna",
-              "team": "Ford",
-              "gap": ""
-            },
-            {
-              "pos": 7,
-              "number": "23",
-              "driver": "Alejandro Martínez",
-              "team": "Dodge",
-              "gap": ""
-            },
-            {
-              "pos": 8,
-              "number": "58",
-              "driver": "Aldo Ortiz",
-              "team": "Dodge",
-              "gap": ""
-            }
-          ],
-          "resultsSource": {
-            "name": "ACTC · tiempos oficiales",
-            "url": "https://tiempos.actc.org.ar/resultados/1215/ver"
-          }
+          ]
         },
         {
           "id": "tcm-2026-12-practica-2entrenamiento",
@@ -244310,69 +244345,7 @@
               "url": "https://actc.org.ar/tcm/noticias/horarios-para-el-fin-de-semana-2026-12-11",
               "start": "14:16"
             }
-          ],
-          "results": [
-            {
-              "pos": 1,
-              "number": "26",
-              "driver": "Valentino Alaux",
-              "team": "Dodge",
-              "gap": "1:27.745"
-            },
-            {
-              "pos": 2,
-              "number": "176",
-              "driver": "Nicolás Jaime",
-              "team": "Dodge",
-              "gap": "+0.303"
-            },
-            {
-              "pos": 3,
-              "number": "139",
-              "driver": "Santiago Arrigoni",
-              "team": "Dodge",
-              "gap": "+0.308"
-            },
-            {
-              "pos": 4,
-              "number": "23",
-              "driver": "Alejandro Martínez",
-              "team": "Dodge",
-              "gap": "+0.973"
-            },
-            {
-              "pos": 5,
-              "number": "88",
-              "driver": "Esteban Mancuso",
-              "team": "Dodge",
-              "gap": "+1.101"
-            },
-            {
-              "pos": 6,
-              "number": "221",
-              "driver": "Esteban Luna",
-              "team": "Ford",
-              "gap": "+1.173"
-            },
-            {
-              "pos": 7,
-              "number": "58",
-              "driver": "Aldo Ortiz",
-              "team": "Dodge",
-              "gap": "+1.760"
-            },
-            {
-              "pos": 8,
-              "number": "118",
-              "driver": "Fabrizio Maggini",
-              "team": "Chevrolet",
-              "gap": "+1.824"
-            }
-          ],
-          "resultsSource": {
-            "name": "ACTC · tiempos oficiales",
-            "url": "https://tiempos.actc.org.ar/resultados/1223/ver"
-          }
+          ]
         },
         {
           "id": "tcm-2026-12-clasificacion-clasificacion",
@@ -246126,8 +246099,8 @@
         "pos": 4,
         "driver": "Santiago Arrigoni",
         "team": "",
-        "points": 356.5,
-        "wins": 1
+        "points": 359.5,
+        "wins": 2
       },
       {
         "pos": 5,
@@ -246254,8 +246227,8 @@
         "pos": 3,
         "driver": "Ignacio Vilas",
         "team": "",
-        "points": 379.5,
-        "wins": 2
+        "points": 382.5,
+        "wins": 3
       },
       {
         "pos": 4,
@@ -246382,8 +246355,8 @@
         "pos": 1,
         "driver": "Agustín Canapino",
         "team": "",
-        "points": 378.5,
-        "wins": 3
+        "points": 381.5,
+        "wins": 4
       },
       {
         "pos": 2,
@@ -251223,6 +251196,23 @@
         }
       }
     },
+    "nuevoCarShow": {
+      "events": 10,
+      "pdfs": 0,
+      "calendarioEstatico": false,
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "errors": []
+    },
     "rallyArgentino": {
       "events": 9,
       "filledResults": 7,
@@ -251280,9 +251270,9 @@
       "eventsWithTimes": 52
     },
     "timing": {
-      "documents": 1024,
+      "documents": 1026,
       "pagesFetched": 96,
-      "eventsWithResults": 75,
+      "eventsWithResults": 74,
       "retagged": {
         "1003": {
           "from": "tc-mouras",
@@ -251380,6 +251370,14 @@
           "from": "tc-pick-up",
           "to": "tc-pista-pick-up"
         },
+        "1214": {
+          "from": "tc-mouras",
+          "to": "tc-pista-mouras"
+        },
+        "1215": {
+          "from": "tc-mouras",
+          "to": "tc-pista-mouras"
+        },
         "1218": {
           "from": "tc-pick-up",
           "to": "tc-pista-pick-up"
@@ -251387,6 +251385,18 @@
         "1219": {
           "from": "tc-pick-up",
           "to": "tc-pista-pick-up"
+        },
+        "1222": {
+          "from": "tc-mouras",
+          "to": "tc-pista-mouras"
+        },
+        "1223": {
+          "from": "tc-mouras",
+          "to": "tc-pista-mouras"
+        },
+        "1232": {
+          "from": "tc-mouras",
+          "to": "tc-pista-mouras"
         }
       }
     },
@@ -251782,7 +251792,6 @@
   },
   "failures": [
     "F2: Sección no encontrada: Race calendar",
-    "Nuevo Car Show: Unexpected token '<', \"<html><hea\"... is not valid JSON",
     "Se conservaron resultados de 6 sesiones que las fuentes dejaron de traer"
   ]
 }
