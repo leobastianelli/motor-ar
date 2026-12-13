@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T12:58:10.263Z",
+  "generatedAt": "2026-12-13T13:08:40.006Z",
   "events": [
     {
       "id": "tcm-2026-1",
@@ -249100,7 +249100,7 @@
         "pos": 1,
         "driver": "Nicolás Jaime",
         "team": "",
-        "points": 446,
+        "points": 452.75,
         "wins": 4
       },
       {
@@ -249112,23 +249112,23 @@
       },
       {
         "pos": 3,
-        "driver": "Valentino Alaux",
+        "driver": "Santiago Arrigoni",
         "team": "",
-        "points": 362,
-        "wins": 1
+        "points": 367,
+        "wins": 2
       },
       {
         "pos": 4,
-        "driver": "Santiago Arrigoni",
+        "driver": "Valentino Alaux",
         "team": "",
-        "points": 359.5,
-        "wins": 2
+        "points": 366.5,
+        "wins": 1
       },
       {
         "pos": 5,
         "driver": "Fabrizio Maggini",
         "team": "",
-        "points": 325.5,
+        "points": 330.75,
         "wins": 2
       },
       {
@@ -249142,21 +249142,21 @@
         "pos": 7,
         "driver": "Alejandro Martínez",
         "team": "",
-        "points": 285,
+        "points": 291,
         "wins": 0
       },
       {
         "pos": 8,
         "driver": "Esteban Mancuso",
         "team": "",
-        "points": 269.5,
+        "points": 272.5,
         "wins": 0
       },
       {
         "pos": 9,
         "driver": "Esteban Luna",
         "team": "",
-        "points": 263.5,
+        "points": 265.75,
         "wins": 0
       },
       {
@@ -249184,7 +249184,7 @@
         "pos": 13,
         "driver": "Aldo Ortiz",
         "team": "",
-        "points": 153.5,
+        "points": 157.25,
         "wins": 0
       },
       {
@@ -249235,28 +249235,28 @@
         "pos": 1,
         "driver": "Iñaki Arrias",
         "team": "",
-        "points": 420.5,
+        "points": 426.5,
         "wins": 6
       },
       {
         "pos": 2,
         "driver": "Ignacio Lovich",
         "team": "",
-        "points": 401.5,
+        "points": 408.25,
         "wins": 1
       },
       {
         "pos": 3,
         "driver": "Ignacio Vilas",
         "team": "",
-        "points": 382.5,
+        "points": 387,
         "wins": 3
       },
       {
         "pos": 4,
         "driver": "Damian Pérez",
         "team": "",
-        "points": 378,
+        "points": 381.75,
         "wins": 1
       },
       {
@@ -249270,22 +249270,22 @@
         "pos": 6,
         "driver": "Juan Conde",
         "team": "",
-        "points": 347,
+        "points": 350,
         "wins": 0
       },
       {
         "pos": 7,
         "driver": "Ignacio Quintana",
         "team": "",
-        "points": 344,
+        "points": 346.25,
         "wins": 0
       },
       {
         "pos": 8,
         "driver": "Hainze Dante Rubiera",
         "team": "",
-        "points": 258.5,
-        "wins": 0
+        "points": 266,
+        "wins": 1
       },
       {
         "pos": 9,
@@ -249305,7 +249305,7 @@
         "pos": 11,
         "driver": "Leonardo Forte",
         "team": "",
-        "points": 193.5,
+        "points": 195,
         "wins": 0
       },
       {
@@ -249319,7 +249319,7 @@
         "pos": 13,
         "driver": "Daniel Faggiano",
         "team": "",
-        "points": 100.5,
+        "points": 101.25,
         "wins": 0
       },
       {
@@ -249340,7 +249340,7 @@
         "pos": 16,
         "driver": "Luca De Carlo",
         "team": "",
-        "points": 35.5,
+        "points": 40.75,
         "wins": 0
       },
       {
