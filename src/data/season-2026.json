@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T16:27:49.211Z",
+  "generatedAt": "2026-12-13T17:18:19.988Z",
   "events": [
     {
       "id": "tcm-2026-1",
@@ -249377,70 +249377,70 @@
         "pos": 1,
         "driver": "Agustín Canapino",
         "team": "",
-        "points": 387.5,
-        "wins": 3
+        "points": 643.75,
+        "wins": 4
       },
       {
         "pos": 2,
         "driver": "Otto Fritzler",
         "team": "",
-        "points": 379.5,
-        "wins": 1
+        "points": 440.25,
+        "wins": 2
       },
       {
         "pos": 3,
         "driver": "Mariano Werner",
         "team": "",
-        "points": 354,
+        "points": 388.5,
         "wins": 2
       },
       {
         "pos": 4,
-        "driver": "Hernán Palazzo",
+        "driver": "Marco Dianda",
         "team": "",
-        "points": 345,
+        "points": 363,
         "wins": 1
       },
       {
         "pos": 5,
         "driver": "Gastón Mazzacane",
         "team": "",
-        "points": 324.25,
+        "points": 361,
         "wins": 0
       },
       {
         "pos": 6,
+        "driver": "Ignacio Faín",
+        "team": "",
+        "points": 352.5,
+        "wins": 0
+      },
+      {
+        "pos": 7,
+        "driver": "Hernán Palazzo",
+        "team": "",
+        "points": 345,
+        "wins": 1
+      },
+      {
+        "pos": 8,
+        "driver": "Diego De Carlo",
+        "team": "",
+        "points": 325.25,
+        "wins": 0
+      },
+      {
+        "pos": 9,
         "driver": "Diego Azar",
         "team": "",
         "points": 316,
         "wins": 1
       },
       {
-        "pos": 7,
-        "driver": "Marco Dianda",
-        "team": "",
-        "points": 312,
-        "wins": 1
-      },
-      {
-        "pos": 8,
-        "driver": "Ignacio Faín",
-        "team": "",
-        "points": 308.25,
-        "wins": 0
-      },
-      {
-        "pos": 9,
-        "driver": "Diego De Carlo",
-        "team": "",
-        "points": 284.75,
-        "wins": 0
-      },
-      {
         "pos": 10,
         "driver": "Tomás Abdala",
         "team": "",
-        "points": 268.5,
+        "points": 305.25,
         "wins": 0
       },
       {
@@ -249459,37 +249459,37 @@
       },
       {
         "pos": 13,
+        "driver": "Julian Santero",
+        "team": "",
+        "points": 144,
+        "wins": 0
+      },
+      {
+        "pos": 14,
+        "driver": "Andres Jakos",
+        "team": "",
+        "points": 135.5,
+        "wins": 0
+      },
+      {
+        "pos": 15,
         "driver": "Facundo Ardusso",
         "team": "",
         "points": 128.5,
         "wins": 0
       },
       {
-        "pos": 14,
-        "driver": "Juan José Ebarlín",
-        "team": "",
-        "points": 115,
-        "wins": 0
-      },
-      {
-        "pos": 15,
-        "driver": "Julian Santero",
-        "team": "",
-        "points": 96.75,
-        "wins": 0
-      },
-      {
         "pos": 16,
-        "driver": "Andres Jakos",
+        "driver": "Lucas Valle",
         "team": "",
-        "points": 89.75,
+        "points": 127.75,
         "wins": 0
       },
       {
         "pos": 17,
-        "driver": "Lucas Valle",
+        "driver": "Juan José Ebarlín",
         "team": "",
-        "points": 85,
+        "points": 115,
         "wins": 0
       },
       {
@@ -249519,63 +249519,63 @@
         "pos": 1,
         "driver": "Tomás Pellandino",
         "team": "",
-        "points": 413.25,
-        "wins": 3
+        "points": 668.75,
+        "wins": 4
       },
       {
         "pos": 2,
         "driver": "Santiago Biagi",
         "team": "",
-        "points": 405.25,
+        "points": 457,
         "wins": 3
       },
       {
         "pos": 3,
         "driver": "Antonino Sganga",
         "team": "",
-        "points": 341,
+        "points": 380,
         "wins": 1
       },
       {
         "pos": 4,
-        "driver": "Nicanor Santilli Pazos",
+        "driver": "Nahuel Cordone",
         "team": "",
-        "points": 312,
-        "wins": 0
+        "points": 357.25,
+        "wins": 1
       },
       {
         "pos": 5,
-        "driver": "Nahuel Cordone",
+        "driver": "Nicanor Santilli Pazos",
         "team": "",
-        "points": 311.5,
-        "wins": 1
+        "points": 354,
+        "wins": 0
       },
       {
         "pos": 6,
         "driver": "Luis Catelli",
         "team": "",
-        "points": 306.5,
+        "points": 350.75,
         "wins": 0
       },
       {
         "pos": 7,
+        "driver": "Néstor Omar Goya",
+        "team": "",
+        "points": 301,
+        "wins": 0
+      },
+      {
+        "pos": 8,
         "driver": "Faustino Cifre",
         "team": "",
         "points": 289.5,
         "wins": 1
       },
       {
-        "pos": 8,
-        "driver": "Néstor Omar Goya",
-        "team": "",
-        "points": 262.75,
-        "wins": 0
-      },
-      {
         "pos": 9,
         "driver": "José Alberto Goya",
         "team": "",
-        "points": 240.25,
+        "points": 279.25,
         "wins": 0
       },
       {
@@ -249629,30 +249629,30 @@
       },
       {
         "pos": 17,
+        "driver": "Bruno Boccanera",
+        "team": "",
+        "points": 103,
+        "wins": 1
+      },
+      {
+        "pos": 18,
         "driver": "Hernán Sala",
         "team": "",
         "points": 96,
         "wins": 0
       },
       {
-        "pos": 18,
+        "pos": 19,
         "driver": "Joaquin Rossoti",
         "team": "—",
         "points": 94,
         "wins": 0
       },
       {
-        "pos": 19,
+        "pos": 20,
         "driver": "Joaquín Rossotti",
         "team": "—",
         "points": 94,
-        "wins": 0
-      },
-      {
-        "pos": 20,
-        "driver": "José Carlos Montanari",
-        "team": "",
-        "points": 89.5,
         "wins": 0
       }
     ]
@@ -254814,6 +254814,7 @@
   },
   "failures": [
     "F2: Sección no encontrada: Race calendar",
+    "Fórmula 2 Argentina: No se pudo descargar https://formula2.com.ar/calendario-2026/: fetch failed",
     "Se conservaron resultados de 6 sesiones que las fuentes dejaron de traer"
   ]
 }
