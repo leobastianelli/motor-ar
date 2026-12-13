@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T13:57:38.987Z",
+  "generatedAt": "2026-12-13T14:48:08.386Z",
   "events": [
     {
       "id": "tcm-2026-1",
@@ -249115,7 +249115,7 @@
         "driver": "Santiago Arrigoni",
         "team": "",
         "points": 367,
-        "wins": 2
+        "wins": 1
       },
       {
         "pos": 4,
@@ -249250,7 +249250,7 @@
         "driver": "Ignacio Vilas",
         "team": "",
         "points": 387,
-        "wins": 3
+        "wins": 2
       },
       {
         "pos": 4,
@@ -249285,7 +249285,7 @@
         "driver": "Hainze Dante Rubiera",
         "team": "",
         "points": 266,
-        "wins": 1
+        "wins": 0
       },
       {
         "pos": 9,
@@ -249378,7 +249378,7 @@
         "driver": "Agustín Canapino",
         "team": "",
         "points": 381.5,
-        "wins": 4
+        "wins": 3
       },
       {
         "pos": 2,
