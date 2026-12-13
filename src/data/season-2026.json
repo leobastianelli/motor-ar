@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T14:48:08.386Z",
+  "generatedAt": "2026-12-13T16:27:49.211Z",
   "events": [
     {
       "id": "tcm-2026-1",
@@ -249377,21 +249377,21 @@
         "pos": 1,
         "driver": "Agustín Canapino",
         "team": "",
-        "points": 381.5,
+        "points": 387.5,
         "wins": 3
       },
       {
         "pos": 2,
         "driver": "Otto Fritzler",
         "team": "",
-        "points": 375,
+        "points": 379.5,
         "wins": 1
       },
       {
         "pos": 3,
         "driver": "Mariano Werner",
         "team": "",
-        "points": 346.5,
+        "points": 354,
         "wins": 2
       },
       {
@@ -249405,7 +249405,7 @@
         "pos": 5,
         "driver": "Gastón Mazzacane",
         "team": "",
-        "points": 319,
+        "points": 324.25,
         "wins": 0
       },
       {
@@ -249426,21 +249426,21 @@
         "pos": 8,
         "driver": "Ignacio Faín",
         "team": "",
-        "points": 306,
+        "points": 308.25,
         "wins": 0
       },
       {
         "pos": 9,
         "driver": "Diego De Carlo",
         "team": "",
-        "points": 281,
+        "points": 284.75,
         "wins": 0
       },
       {
         "pos": 10,
         "driver": "Tomás Abdala",
         "team": "",
-        "points": 265.5,
+        "points": 268.5,
         "wins": 0
       },
       {
@@ -249475,21 +249475,21 @@
         "pos": 15,
         "driver": "Julian Santero",
         "team": "",
-        "points": 90,
+        "points": 96.75,
         "wins": 0
       },
       {
         "pos": 16,
         "driver": "Andres Jakos",
         "team": "",
-        "points": 89,
+        "points": 89.75,
         "wins": 0
       },
       {
         "pos": 17,
         "driver": "Lucas Valle",
         "team": "",
-        "points": 83.5,
+        "points": 85,
         "wins": 0
       },
       {
