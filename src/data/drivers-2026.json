@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T12:47:47.935Z",
+  "generatedAt": "2026-12-13T12:58:12.410Z",
   "drivers": [
     {
       "key": "adrian canavesio",
@@ -465,7 +465,7 @@
         "tc-mouras": "Dodge"
       },
       "firstSeen": "2026-07-25",
-      "lastSeen": "2026-12-12"
+      "lastSeen": "2026-12-13"
     },
     {
       "key": "alejandro cancio",
@@ -568,7 +568,7 @@
         "tc-pista": "Chevrolet"
       },
       "firstSeen": "2026-01-23",
-      "lastSeen": "2026-12-12"
+      "lastSeen": "2026-12-13"
     },
     {
       "key": "alejandro minem",
@@ -3092,7 +3092,7 @@
         "tc-mouras": "Ford"
       },
       "firstSeen": "2026-01-23",
-      "lastSeen": "2026-12-12"
+      "lastSeen": "2026-12-13"
     },
     {
       "key": "esteban mancuso",
@@ -3112,7 +3112,7 @@
         "tc-mouras": "Dodge"
       },
       "firstSeen": "2026-01-23",
-      "lastSeen": "2026-12-12"
+      "lastSeen": "2026-12-13"
     },
     {
       "key": "esteban postay",
@@ -3452,7 +3452,7 @@
         "tc-mouras": "Ford"
       },
       "firstSeen": "2026-01-23",
-      "lastSeen": "2026-12-12"
+      "lastSeen": "2026-12-13"
     },
     {
       "key": "aldrighetti facundo",
@@ -5965,9 +5965,7 @@
       ],
       "slug": "ignacio-vilas",
       "name": "Ignacio Vilas",
-      "aliases": [
-        "Ignacio Vilas Recargo"
-      ],
+      "aliases": [],
       "series": [
         "tc-pista-mouras",
         "tc-pista-pick-up"
@@ -11625,7 +11623,7 @@
         "tc-pista": "Ford"
       },
       "firstSeen": "2026-01-23",
-      "lastSeen": "2026-12-12"
+      "lastSeen": "2026-12-13"
     },
     {
       "key": "lombardi nicolas",
@@ -13214,7 +13212,7 @@
         "tc-pista": "Toyota"
       },
       "firstSeen": "2026-01-23",
-      "lastSeen": "2026-12-12"
+      "lastSeen": "2026-12-13"
     },
     {
       "key": "ballesio santiago",
@@ -14748,7 +14746,7 @@
         "f2-arg": "Werner Competición"
       },
       "firstSeen": "2026-01-23",
-      "lastSeen": "2026-12-12"
+      "lastSeen": "2026-12-13"
     },
     {
       "key": "cardoso valentino",
