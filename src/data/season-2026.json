@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T22:17:12.881Z",
+  "generatedAt": "2026-12-13T23:08:47.707Z",
   "events": [
     {
       "id": "tcm-2026-1",
@@ -254218,6 +254218,23 @@
         }
       }
     },
+    "nuevoCarShow": {
+      "events": 10,
+      "pdfs": 0,
+      "calendarioEstatico": false,
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "errors": []
+    },
     "rallyArgentino": {
       "events": 9,
       "filledResults": 7,
@@ -254797,7 +254814,6 @@
   },
   "failures": [
     "F2: Sección no encontrada: Race calendar",
-    "Nuevo Car Show: Unexpected token '<', \"<html><hea\"... is not valid JSON",
     "Se conservaron resultados de 6 sesiones que las fuentes dejaron de traer"
   ]
 }
