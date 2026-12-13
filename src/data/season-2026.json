@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T18:08:27.768Z",
+  "generatedAt": "2026-12-13T18:58:06.385Z",
   "events": [
     {
       "id": "tcm-2026-1",
@@ -249112,37 +249112,37 @@
       },
       {
         "pos": 3,
+        "driver": "Valentino Alaux",
+        "team": "",
+        "points": 417.5,
+        "wins": 1
+      },
+      {
+        "pos": 4,
         "driver": "Francisco Luengo",
         "team": "",
         "points": 416,
         "wins": 2
       },
       {
-        "pos": 4,
-        "driver": "Valentino Alaux",
-        "team": "",
-        "points": 413,
-        "wins": 1
-      },
-      {
         "pos": 5,
         "driver": "Fabrizio Maggini",
         "team": "",
-        "points": 371.25,
+        "points": 377.25,
         "wins": 2
       },
       {
         "pos": 6,
         "driver": "Alejandro Martínez",
         "team": "",
-        "points": 342,
+        "points": 333,
         "wins": 0
       },
       {
         "pos": 7,
         "driver": "Esteban Mancuso",
         "team": "",
-        "points": 314.5,
+        "points": 317.5,
         "wins": 0
       },
       {
@@ -249170,7 +249170,7 @@
         "pos": 11,
         "driver": "Aldo Ortiz",
         "team": "",
-        "points": 202.25,
+        "points": 197.75,
         "wins": 0
       },
       {
@@ -254814,7 +254814,6 @@
   },
   "failures": [
     "F2: Sección no encontrada: Race calendar",
-    "Fórmula 2 Argentina: No se pudo descargar https://formula2.com.ar/calendario-2026/: fetch failed",
     "Se conservaron resultados de 6 sesiones que las fuentes dejaron de traer"
   ]
 }
