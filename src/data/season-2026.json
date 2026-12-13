@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T13:08:40.006Z",
+  "generatedAt": "2026-12-13T13:57:38.987Z",
   "events": [
     {
       "id": "tcm-2026-1",
@@ -249519,42 +249519,42 @@
         "pos": 1,
         "driver": "Tomás Pellandino",
         "team": "",
-        "points": 406.5,
+        "points": 413.25,
         "wins": 3
       },
       {
         "pos": 2,
         "driver": "Santiago Biagi",
         "team": "",
-        "points": 401.5,
+        "points": 405.25,
         "wins": 3
       },
       {
         "pos": 3,
         "driver": "Antonino Sganga",
         "team": "",
-        "points": 335,
+        "points": 341,
         "wins": 1
       },
       {
         "pos": 4,
         "driver": "Nicanor Santilli Pazos",
         "team": "",
-        "points": 309,
+        "points": 312,
         "wins": 0
       },
       {
         "pos": 5,
         "driver": "Nahuel Cordone",
         "team": "",
-        "points": 307,
+        "points": 311.5,
         "wins": 1
       },
       {
         "pos": 6,
         "driver": "Luis Catelli",
         "team": "",
-        "points": 305,
+        "points": 306.5,
         "wins": 0
       },
       {
@@ -249568,14 +249568,14 @@
         "pos": 8,
         "driver": "Néstor Omar Goya",
         "team": "",
-        "points": 262,
+        "points": 262.75,
         "wins": 0
       },
       {
         "pos": 9,
         "driver": "José Alberto Goya",
         "team": "",
-        "points": 238,
+        "points": 240.25,
         "wins": 0
       },
       {
