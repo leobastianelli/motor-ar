@@ -113,7 +113,7 @@ const shift = ({ y, m, d }, days) => {
  */
 export function parseHeading(text) {
   const t = plain(text);
-  const m = t.match(/^(.*?)\s*\b(lunes|martes|mi[eé]rcoles|jueves|viernes|s[aá]bado|domingo)\s+(\d{1,2})\s+de\s+([a-záéíóú]+)[^\d]*?(\d{4})?\s*[,;:.]?\s*(\d{1,2}):(\d{2})(?:\s*a\s*(\d{1,2}):(\d{2}))?/i);
+  const m = t.match(/^(.*?)\s*\b(lunes|martes|mi[eé]rcoles|jueves|viernes|s[aá]bado|domingo)\s+(\d{1,2})\s+de\s+([a-záéíóú]+)[^\d]*?(\d{4})?\s*[,;:.]?\s*(\d{1,2})[:;.](\d{2})(?:\s*a\s*(\d{1,2})[:;.](\d{2}))?/i);
   if (!m) return { title: t, weekday: null };
   return {
     title: m[1].trim(),
