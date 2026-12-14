@@ -339,6 +339,131 @@
         "name": "TC2000 oficial (Rossi consiguió en Olavarría su 7.º título)",
         "url": "https://tc2000.com.ar/noticias.php?accion=detalle&id=56619"
       }
+    },
+    {
+      "seriesId": "tc-mouras",
+      "year": 2026,
+      "driver": "Nicolás Jaime",
+      "team": "Dodge · Galarza Racing",
+      "decidedAt": "2026-12-13",
+      "source": {
+        "name": "Acción Deportiva (Domingo de coronaciones en La Plata)",
+        "url": "https://www.acciondeportiva.net/2026/12/deporte-motor-domingo-de-coronaciones/"
+      }
+    },
+    {
+      "seriesId": "tc-pista-mouras",
+      "year": 2026,
+      "driver": "Iñaki Arrias",
+      "team": "Ford · Candela Competición",
+      "decidedAt": "2026-12-13",
+      "source": {
+        "name": "Acción Deportiva (Domingo de coronaciones en La Plata)",
+        "url": "https://www.acciondeportiva.net/2026/12/deporte-motor-domingo-de-coronaciones/"
+      }
+    },
+    {
+      "seriesId": "tc-pick-up",
+      "year": 2026,
+      "driver": "Agustín Canapino",
+      "team": "Chevrolet S10 · Canning Motorsports",
+      "decidedAt": "2026-12-13",
+      "source": {
+        "name": "Elonce (Canapino campeón de TC Pick Up en La Plata)",
+        "url": "https://www.elonce.com/deportes/canapino-campeon-tc-pick-up-werner-abandono-la-plata.htm"
+      }
+    },
+    {
+      "seriesId": "tc-pista-pick-up",
+      "year": 2026,
+      "driver": "Tomás Pellandino",
+      "team": "Ford Ranger · SAP Team",
+      "decidedAt": "2026-12-13",
+      "source": {
+        "name": "Acción Deportiva (Domingo de coronaciones en La Plata)",
+        "url": "https://www.acciondeportiva.net/2026/12/deporte-motor-domingo-de-coronaciones/"
+      }
+    },
+    {
+      "seriesId": "formula-nacional",
+      "year": 2026,
+      "driver": "Tomás Campra",
+      "team": "Giavedoni Motor Sport",
+      "decidedAt": "2026-11-21",
+      "anticipado": true,
+      "source": {
+        "name": "Fórmula Nacional oficial (posiciones finales: Campra 351, Sabatini 197)",
+        "url": "https://formulanacional.com.ar/estadisticas.php?accion=posiciones"
+      }
+    },
+    {
+      "seriesId": "f2-arg",
+      "year": 2026,
+      "driver": "Lautaro Videla",
+      "team": "Martínez Competición",
+      "decidedAt": "2026-12-06",
+      "source": {
+        "name": "La Arena (Videla, campeón de la F2 en La Plata)",
+        "url": "https://www.laarena.com.ar/deportes/videla-campeon-de-la-f2-20261270190"
+      }
+    },
+    {
+      "seriesId": "rally-argentino",
+      "year": 2026,
+      "clase": "rc2",
+      "driver": "Federico Villagra",
+      "team": "Skoda Fabia · copiloto Diego Curletto",
+      "decidedAt": "2026-12-13",
+      "source": {
+        "name": "Córdoba Competición (Villagra, campeón en San Luis)",
+        "url": "https://cordobacompeticion.com/nacionales/rally-argentino/un-coyote-legendario/"
+      }
+    },
+    {
+      "seriesId": "rally-argentino",
+      "year": 2026,
+      "clase": "maxi-rally",
+      "driver": "Rubén Montoro",
+      "team": "Volkswagen",
+      "decidedAt": "2026-12-13",
+      "source": {
+        "name": "Campeones (Rally Argentino: Villagra se coronó en San Luis)",
+        "url": "https://campeones.com.ar/rally-argentino-villagra-se-corono-en-san-luis-tierra-del-ganador-baldoni/"
+      }
+    },
+    {
+      "seriesId": "rally-argentino",
+      "year": 2026,
+      "clase": "rc3",
+      "driver": "Ignacio Villa",
+      "decidedAt": "2026-12-13",
+      "source": {
+        "name": "Campeones (Rally Argentino: Villagra se coronó en San Luis)",
+        "url": "https://campeones.com.ar/rally-argentino-villagra-se-corono-en-san-luis-tierra-del-ganador-baldoni/"
+      }
+    },
+    {
+      "seriesId": "rally-argentino",
+      "year": 2026,
+      "clase": "rc4",
+      "driver": "Guillermo Ambrosio",
+      "team": "Peugeot",
+      "decidedAt": "2026-12-13",
+      "source": {
+        "name": "Campeones (Rally Argentino: Villagra se coronó en San Luis)",
+        "url": "https://campeones.com.ar/rally-argentino-villagra-se-corono-en-san-luis-tierra-del-ganador-baldoni/"
+      }
+    },
+    {
+      "seriesId": "rally-argentino",
+      "year": 2026,
+      "clase": "rc5",
+      "driver": "Fernando Muller",
+      "decidedAt": "2026-12-13",
+      "source": {
+        "name": "Campeones (Rally Argentino: Villagra se coronó en San Luis)",
+        "url": "https://campeones.com.ar/rally-argentino-villagra-se-corono-en-san-luis-tierra-del-ganador-baldoni/"
+      }
     }
   ],
   "_ayuda_standings": "Campeonato cargado a mano por categoría. 'asOfRound' es la última fecha que incluye: gana sobre la fuente automática sólo si la fuente no cubre más fechas. Cuando la fuente se ponga al día, se usa la fuente.",
@@ -366,39 +491,40 @@
       ]
     },
     "tc2000": {
-      "asOfRound": 11,
-      "source": "TC2000 oficial (https://tc2000.com.ar/estadisticas.php?accion=posiciones, 'Campeonato con descarte', 30 pilotos), posiciones tras la fecha 11 en Olavarría (22/11); coincide con Campeones (https://campeones.com.ar/en-olavarria-matias-rossi-se-corono-por-septima-vez-campeon-argentino-de-tc2000/): Rossi sumó 209, descartó 12 y quedó con 197, 33 sobre Vivian, que no descarta. Los puntos son los netos de la tabla oficial (con descarte), por eso no coinciden con la suma simple de la carga anterior. La marca de cada piloto se mantiene de la carga anterior, salvo Rodríguez (Chevrolet), Iribarne (Nissan), Alé y Villamayor (Honda), según Campeones",
+      "asOfRound": 12,
+      "source": "TC2000 oficial (https://tc2000.com.ar/estadisticas.php?accion=posiciones, 'Campeonato con descarte', 31 pilotos), posiciones finales tras la fecha 12 en Alta Gracia (13/12): Rossi pasó de 197 a 216. Coincide con Uno Santa Fe (https://www.unosantafe.com.ar/ovacion/gabriel-ponce-leon-gano-cordoba-y-matias-rossi-festejo-el-campeonato-n10297360.html) en Rossi, Vivian y Carabajal; esa nota da Stang 152 y Ponce de León 128, se usa la tabla oficial. La marca de cada piloto se mantiene de la carga anterior",
       "rows": [
-        { "pos": 1, "driver": "Matías Rossi", "team": "Toyota", "points": 197 },
-        { "pos": 2, "driver": "Franco Vivian", "team": "Chevrolet", "points": 164 },
-        { "pos": 3, "driver": "Emiliano Stang", "team": "Toyota", "points": 134 },
-        { "pos": 4, "driver": "Lucas Carabajal", "team": "Volkswagen", "points": 123 },
-        { "pos": 5, "driver": "Gabriel Ponce de León", "team": "Toyota", "points": 106 },
-        { "pos": 6, "driver": "Valentín Yankelevich", "team": "Toyota", "points": 91 },
+        { "pos": 1, "driver": "Matías Rossi", "team": "Toyota", "points": 216 },
+        { "pos": 2, "driver": "Franco Vivian", "team": "Chevrolet", "points": 182 },
+        { "pos": 3, "driver": "Emiliano Stang", "team": "Toyota", "points": 148 },
+        { "pos": 4, "driver": "Lucas Carabajal", "team": "Volkswagen", "points": 127 },
+        { "pos": 5, "driver": "Gabriel Ponce de León", "team": "Toyota", "points": 126 },
+        { "pos": 6, "driver": "Valentín Yankelevich", "team": "Toyota", "points": 94 },
         { "pos": 7, "driver": "Franco Morillo", "team": "Chevrolet", "points": 80 },
-        { "pos": 8, "driver": "Marcelo Ciarrocchi", "team": "Fiat", "points": 56 },
-        { "pos": 9, "driver": "Facundo Aldrighetti", "team": "Honda", "points": 52 },
+        { "pos": 8, "driver": "Marcelo Ciarrocchi", "team": "Fiat", "points": 72 },
+        { "pos": 9, "driver": "Facundo Aldrighetti", "team": "Honda", "points": 54 },
         { "pos": 10, "driver": "Franco Riva", "team": "Chevrolet", "points": 51 },
         { "pos": 11, "driver": "Francisco Monarca", "team": "Chevrolet", "points": 30 },
         { "pos": 12, "driver": "Nicolás Traut", "team": "Chevrolet", "points": 30 },
         { "pos": 13, "driver": "Benjamín Squaglia", "team": "Fiat", "points": 28 },
-        { "pos": 14, "driver": "Tomás Fernández", "team": "Toyota", "points": 23 },
-        { "pos": 15, "driver": "Nicolás Palau", "team": "Honda", "points": 22 },
-        { "pos": 16, "driver": "Diego Ciantini", "team": "Nissan", "points": 20 },
-        { "pos": 17, "driver": "Lucas Vicino", "team": "Honda", "points": 16 },
-        { "pos": 18, "driver": "Matías Rodríguez", "team": "Chevrolet", "points": 10 },
+        { "pos": 14, "driver": "Matías Rodríguez", "team": "Chevrolet", "points": 25 },
+        { "pos": 15, "driver": "Tomás Fernández", "team": "Toyota", "points": 23 },
+        { "pos": 16, "driver": "Nicolás Palau", "team": "Honda", "points": 22 },
+        { "pos": 17, "driver": "Diego Ciantini", "team": "Nissan", "points": 20 },
+        { "pos": 18, "driver": "Lucas Vicino", "team": "Honda", "points": 16 },
         { "pos": 19, "driver": "Figgo Bessone", "team": "Honda", "points": 8 },
         { "pos": 20, "driver": "Carlos Javier Merlo", "team": "Honda", "points": 6 },
         { "pos": 21, "driver": "Matías Capurro", "team": "Volkswagen", "points": 6 },
         { "pos": 22, "driver": "Nicolás Gines", "team": "Toyota", "points": 1 },
-        { "pos": 23, "driver": "Agustín Roberi", "team": "Chevrolet", "points": 0 },
-        { "pos": 24, "driver": "Evgenii Leonov", "team": "Toyota", "points": 0 },
-        { "pos": 25, "driver": "Federico Iribarne", "team": "Nissan", "points": 0 },
-        { "pos": 26, "driver": "Henry Martin", "team": "Toyota", "points": 0 },
-        { "pos": 27, "driver": "Juan Pablo Alé", "team": "Honda", "points": 0 },
-        { "pos": 28, "driver": "Juan Pablo Traverso", "team": "Toyota", "points": 0 },
-        { "pos": 29, "driver": "Mateo Polakovich", "team": "Nissan", "points": 0 },
-        { "pos": 30, "driver": "Nicolás Villamayor", "team": "Honda", "points": 0 }
+        { "pos": 23, "driver": "Ramiro Goenaga", "team": "", "points": 1 },
+        { "pos": 24, "driver": "Agustín Roberi", "team": "Chevrolet", "points": 0 },
+        { "pos": 25, "driver": "Evgenii Leonov", "team": "Toyota", "points": 0 },
+        { "pos": 26, "driver": "Federico Iribarne", "team": "Nissan", "points": 0 },
+        { "pos": 27, "driver": "Henry Martin", "team": "Toyota", "points": 0 },
+        { "pos": 28, "driver": "Juan Pablo Alé", "team": "Honda", "points": 0 },
+        { "pos": 29, "driver": "Juan Pablo Traverso", "team": "Toyota", "points": 0 },
+        { "pos": 30, "driver": "Mateo Polakovich", "team": "Nissan", "points": 0 },
+        { "pos": 31, "driver": "Nicolás Villamayor", "team": "Honda", "points": 0 }
       ]
     }
   },
@@ -1117,7 +1243,73 @@
               "url": "https://tc2000.com.ar/noticias.php?accion=detalle&id=56618",
               "start": "2026-12-13T13:05:00-03:00"
             }
-          ]
+          ],
+          "results": [
+            {
+              "pos": 1,
+              "driver": "Gabriel Ponce de León",
+              "team": "Toyota · Corsi Sport",
+              "gap": "36:59.804"
+            },
+            {
+              "pos": 2,
+              "driver": "Marcelo Ciarrocchi",
+              "team": "Fiat · ATR Racing",
+              "gap": "+1.980"
+            },
+            {
+              "pos": 3,
+              "driver": "Matías Rodríguez",
+              "team": "Chevrolet · Lincoln Motorsport",
+              "gap": ""
+            },
+            {
+              "pos": 4,
+              "driver": "Matías Rossi",
+              "team": "Toyota Gazoo Racing YPF INFINIA",
+              "gap": ""
+            },
+            {
+              "pos": 5,
+              "driver": "Emiliano Stang",
+              "team": "Toyota",
+              "gap": ""
+            },
+            {
+              "pos": 6,
+              "driver": "Franco Vivian",
+              "team": "Chevrolet · Pro Racing",
+              "gap": ""
+            },
+            {
+              "pos": 7,
+              "driver": "Lucas Carabajal",
+              "team": "Volkswagen · Halcón Motorsport",
+              "gap": ""
+            },
+            {
+              "pos": 8,
+              "driver": "Valentín Yankelevich",
+              "team": "Toyota",
+              "gap": ""
+            },
+            {
+              "pos": 9,
+              "driver": "Facundo Aldrighetti",
+              "team": "Honda",
+              "gap": ""
+            },
+            {
+              "pos": 10,
+              "driver": "Ramiro Goenaga",
+              "team": "Honda",
+              "gap": ""
+            }
+          ],
+          "resultsSource": {
+            "name": "Uno Santa Fe (Ponce de León ganó en Córdoba y Rossi festejó el campeonato)",
+            "url": "https://www.unosantafe.com.ar/ovacion/gabriel-ponce-leon-gano-cordoba-y-matias-rossi-festejo-el-campeonato-n10297360.html"
+          }
         }
       ],
       "source": "Carga manual · cronograma oficial del TC2000 (tc2000.com.ar, 7/12): Gran Premio Coronación ACA «Copa SKF Vertevo», fecha 12 en el autódromo Oscar Cabalén (Alta Gracia, Córdoba). Sábado 12: shakedown 09:25, práctica 1 11:15 a 12:00 (dos grupos de 20 min), práctica 2 13:25 a 14:10 (dos grupos), clasificación de una vuelta lanzada 16:10 a 16:45; domingo 13: warm-up 09:45, final 13:05 (35 min + 1 vuelta)"

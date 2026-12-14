@@ -292,3 +292,8 @@ test("la diferencia sale de los tiempos: la columna rota del sitio (Toay, fecha 
     ["15:32.468", "+0.349", "+1.057", "+1:02.500", "+2 vueltas"],
   );
 });
+
+test("encabezado con punto y coma en la hora (tipeo del sitio, fecha 10 de 2026)", () => {
+  const h = parseHeading("1° Entrenamiento Sábado 12 de diciembre de 2026, 08;55 a 09:20hs");
+  assert.deepEqual([h.title, h.start, h.end], ["1° Entrenamiento", { h: 8, min: 55 }, { h: 9, min: 20 }]);
+});
