@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T16:38:05.131Z",
+  "generatedAt": "2026-12-14T16:45:37.055Z",
   "events": [
     {
       "id": "tcm-2026-1",
@@ -247791,6 +247791,822 @@
       "source": "Fórmula Nacional Argentina (sitio oficial)"
     },
     {
+      "id": "tcppk-2026-11",
+      "seriesId": "tc-pista-pick-up",
+      "round": 11,
+      "name": "Fecha 11 · La Plata",
+      "circuit": {
+        "name": "Autódromo Oscar Cabalén",
+        "city": "Alta Gracia",
+        "country": "Argentina",
+        "flag": "AR",
+        "province": "Cordoba"
+      },
+      "sessions": [
+        {
+          "id": "formula-nacional-2026-10-p1",
+          "kind": "practica",
+          "name": "1° Entrenamiento",
+          "start": "2026-12-12T08:55:00-03:00",
+          "timeKnown": true,
+          "durationMin": 25,
+          "results": [
+            {
+              "pos": 1,
+              "driver": "Bautista Faccioli",
+              "team": "MR Racing",
+              "number": "46",
+              "gap": "1:40.390",
+              "laps": 8
+            },
+            {
+              "pos": 2,
+              "driver": "Alejandro Guttlein",
+              "team": "Giavedoni Motor Sport",
+              "number": "33",
+              "gap": "+0.071",
+              "laps": 7
+            },
+            {
+              "pos": 3,
+              "driver": "Tomás Campra",
+              "team": "Giavedoni Motor Sport",
+              "number": "2",
+              "gap": "+0.282",
+              "laps": 8
+            },
+            {
+              "pos": 4,
+              "driver": "Manuel Duarte",
+              "team": "MR Racing",
+              "number": "28",
+              "gap": "+0.599",
+              "laps": 8
+            },
+            {
+              "pos": 5,
+              "driver": "Ayrton Perez",
+              "team": "ARUS PEREZ Racing Team",
+              "number": "61",
+              "gap": "+0.974",
+              "laps": 8
+            },
+            {
+              "pos": 6,
+              "driver": "Renzo Sabatini",
+              "team": "Ferreira Motorsport",
+              "number": "36",
+              "gap": "+1.034",
+              "laps": 8
+            },
+            {
+              "pos": 7,
+              "driver": "Santino Roberi",
+              "team": "Buenos Aires Racing",
+              "number": "95",
+              "gap": "+1.200",
+              "laps": 8
+            },
+            {
+              "pos": 8,
+              "driver": "Manuel Costan",
+              "team": "Pieraligi Sprint",
+              "number": "44",
+              "gap": "+1.599",
+              "laps": 6
+            },
+            {
+              "pos": 9,
+              "driver": "Facundo Gutierrez",
+              "team": "Soncini Team",
+              "number": "113",
+              "gap": "+1.746",
+              "laps": 8
+            },
+            {
+              "pos": 10,
+              "driver": "Estefano Berardo",
+              "team": "Guevara Competición",
+              "number": "45",
+              "gap": "+1.791",
+              "laps": 7
+            },
+            {
+              "pos": 11,
+              "driver": "Agustin Escobar",
+              "team": "JE Racing",
+              "number": "27",
+              "gap": "+2.212",
+              "laps": 7
+            },
+            {
+              "pos": 12,
+              "driver": "Milton Cudina",
+              "team": "Cudina Competición",
+              "number": "32",
+              "gap": "+3.530",
+              "laps": 7
+            },
+            {
+              "pos": 13,
+              "driver": "Mauro Guastalla",
+              "team": "Della Santina Competición",
+              "number": "60",
+              "gap": "+3.540",
+              "laps": 6
+            },
+            {
+              "pos": 14,
+              "driver": "Geraldine Ostapovich",
+              "team": "Pieraligi Sprint",
+              "number": "49",
+              "gap": "+5.921",
+              "laps": 6
+            },
+            {
+              "pos": 15,
+              "driver": "Emiliano Teruel",
+              "team": "Soncini Team",
+              "number": "48",
+              "gap": "+5.972",
+              "laps": 6
+            }
+          ],
+          "resultsSource": {
+            "name": "Fórmula Nacional Argentina (sitio oficial)",
+            "url": "https://formulanacional.com.ar/carreras.php?accion=tiempos&id=556"
+          }
+        },
+        {
+          "id": "formula-nacional-2026-10-p2",
+          "kind": "practica",
+          "name": "2° Entrenamiento",
+          "start": "2026-12-12T12:10:00-03:00",
+          "timeKnown": true,
+          "durationMin": 20,
+          "results": [
+            {
+              "pos": 1,
+              "driver": "Estefano Berardo",
+              "team": "Guevara Competición",
+              "number": "45",
+              "gap": "1:40.516",
+              "laps": 6
+            },
+            {
+              "pos": 2,
+              "driver": "Renzo Sabatini",
+              "team": "Ferreira Motorsport",
+              "number": "36",
+              "gap": "+0.201",
+              "laps": 5
+            },
+            {
+              "pos": 3,
+              "driver": "Tomás Campra",
+              "team": "Giavedoni Motor Sport",
+              "number": "2",
+              "gap": "+0.340",
+              "laps": 5
+            },
+            {
+              "pos": 4,
+              "driver": "Alejandro Guttlein",
+              "team": "Giavedoni Motor Sport",
+              "number": "33",
+              "gap": "+0.377",
+              "laps": 5
+            },
+            {
+              "pos": 5,
+              "driver": "Manuel Costan",
+              "team": "Pieraligi Sprint",
+              "number": "44",
+              "gap": "+0.520",
+              "laps": 6
+            },
+            {
+              "pos": 6,
+              "driver": "Manuel Duarte",
+              "team": "MR Racing",
+              "number": "28",
+              "gap": "+0.975",
+              "laps": 5
+            },
+            {
+              "pos": 7,
+              "driver": "Bautista Faccioli",
+              "team": "MR Racing",
+              "number": "46",
+              "gap": "+1.343",
+              "laps": 4
+            },
+            {
+              "pos": 8,
+              "driver": "Santino Roberi",
+              "team": "Buenos Aires Racing",
+              "number": "95",
+              "gap": "+1.358",
+              "laps": 5
+            },
+            {
+              "pos": 9,
+              "driver": "Facundo Gutierrez",
+              "team": "Soncini Team",
+              "number": "113",
+              "gap": "+1.365",
+              "laps": 5
+            },
+            {
+              "pos": 10,
+              "driver": "Agustin Escobar",
+              "team": "JE Racing",
+              "number": "27",
+              "gap": "+2.227",
+              "laps": 5
+            },
+            {
+              "pos": 11,
+              "driver": "Milton Cudina",
+              "team": "Cudina Competición",
+              "number": "32",
+              "gap": "+2.400",
+              "laps": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Geraldine Ostapovich",
+              "team": "Pieraligi Sprint",
+              "number": "49",
+              "gap": "+4.378",
+              "laps": 5
+            },
+            {
+              "pos": 13,
+              "driver": "Mauro Guastalla",
+              "team": "Della Santina Competición",
+              "number": "60",
+              "gap": "+5.111",
+              "laps": 5
+            },
+            {
+              "pos": 14,
+              "driver": "Ayrton Perez",
+              "team": "ARUS PEREZ Racing Team",
+              "number": "61",
+              "gap": "+5.466",
+              "laps": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Emiliano Teruel",
+              "team": "Soncini Team",
+              "number": "48",
+              "gap": ""
+            }
+          ],
+          "resultsSource": {
+            "name": "Fórmula Nacional Argentina (sitio oficial)",
+            "url": "https://formulanacional.com.ar/carreras.php?accion=tiempos&id=556"
+          }
+        },
+        {
+          "id": "formula-nacional-2026-10-q",
+          "kind": "clasificacion",
+          "name": "Clasificación",
+          "start": "2026-12-12T14:40:00-03:00",
+          "timeKnown": true,
+          "durationMin": 15,
+          "results": [
+            {
+              "pos": 1,
+              "driver": "Estefano Berardo",
+              "team": "Guevara Competición",
+              "number": "45",
+              "gap": "1:40.166",
+              "laps": 8
+            },
+            {
+              "pos": 2,
+              "driver": "Milton Cudina",
+              "team": "Cudina Competición",
+              "number": "32",
+              "gap": "+0.131",
+              "laps": 8
+            },
+            {
+              "pos": 3,
+              "driver": "Tomás Campra",
+              "team": "Giavedoni Motor Sport",
+              "number": "2",
+              "gap": "+0.136",
+              "laps": 8
+            },
+            {
+              "pos": 4,
+              "driver": "Manuel Costan",
+              "team": "Pieraligi Sprint",
+              "number": "44",
+              "gap": "+0.468",
+              "laps": 9
+            },
+            {
+              "pos": 5,
+              "driver": "Renzo Sabatini",
+              "team": "Ferreira Motorsport",
+              "number": "36",
+              "gap": "+0.557",
+              "laps": 9
+            },
+            {
+              "pos": 6,
+              "driver": "Alejandro Guttlein",
+              "team": "Giavedoni Motor Sport",
+              "number": "33",
+              "gap": "+0.593",
+              "laps": 9
+            },
+            {
+              "pos": 7,
+              "driver": "Bautista Faccioli",
+              "team": "MR Racing",
+              "number": "46",
+              "gap": "+0.894",
+              "laps": 8
+            },
+            {
+              "pos": 8,
+              "driver": "Manuel Duarte",
+              "team": "MR Racing",
+              "number": "28",
+              "gap": "+1.143",
+              "laps": 2
+            },
+            {
+              "pos": 9,
+              "driver": "Ayrton Perez",
+              "team": "ARUS PEREZ Racing Team",
+              "number": "61",
+              "gap": "+1.276",
+              "laps": 8
+            },
+            {
+              "pos": 10,
+              "driver": "Agustin Escobar",
+              "team": "JE Racing",
+              "number": "27",
+              "gap": "+1.839",
+              "laps": 8
+            },
+            {
+              "pos": 11,
+              "driver": "Facundo Gutierrez",
+              "team": "Soncini Team",
+              "number": "113",
+              "gap": "+2.287",
+              "laps": 7
+            },
+            {
+              "pos": 12,
+              "driver": "Mauro Guastalla",
+              "team": "Della Santina Competición",
+              "number": "60",
+              "gap": "+3.147",
+              "laps": 8
+            },
+            {
+              "pos": 13,
+              "driver": "Geraldine Ostapovich",
+              "team": "Pieraligi Sprint",
+              "number": "49",
+              "gap": "+3.626",
+              "laps": 8
+            },
+            {
+              "pos": 14,
+              "driver": "Emiliano Teruel",
+              "team": "Soncini Team",
+              "number": "48",
+              "gap": ""
+            }
+          ],
+          "resultsSource": {
+            "name": "Fórmula Nacional Argentina (sitio oficial)",
+            "url": "https://formulanacional.com.ar/carreras.php?accion=tiempos&id=556"
+          }
+        },
+        {
+          "id": "formula-nacional-2026-10-r1",
+          "kind": "carrera",
+          "name": "Carrera 1",
+          "start": "2026-12-12T17:20:00-03:00",
+          "timeKnown": true,
+          "durationMin": 25,
+          "results": [
+            {
+              "pos": 1,
+              "driver": "Tomás Campra",
+              "team": "Giavedoni Motor Sport",
+              "number": "2",
+              "gap": "17:30.573",
+              "laps": 10,
+              "grid": 3
+            },
+            {
+              "pos": 2,
+              "driver": "Manuel Costan",
+              "team": "Pieraligi Sprint",
+              "number": "44",
+              "gap": "+0.940",
+              "laps": 10,
+              "grid": 4
+            },
+            {
+              "pos": 3,
+              "driver": "Agustin Escobar",
+              "team": "JE Racing",
+              "number": "27",
+              "gap": "+1.653",
+              "laps": 10,
+              "grid": 9
+            },
+            {
+              "pos": 4,
+              "driver": "Santino Roberi",
+              "team": "Buenos Aires Racing",
+              "number": "95",
+              "gap": "+2.708",
+              "laps": 10,
+              "grid": 15
+            },
+            {
+              "pos": 5,
+              "driver": "Alejandro Guttlein",
+              "team": "Giavedoni Motor Sport",
+              "number": "33",
+              "gap": "+3.517",
+              "laps": 10,
+              "grid": 6
+            },
+            {
+              "pos": 6,
+              "driver": "Bautista Faccioli",
+              "team": "MR Racing",
+              "number": "46",
+              "gap": "+5.450",
+              "laps": 10,
+              "grid": 11
+            },
+            {
+              "pos": 7,
+              "driver": "Facundo Gutierrez",
+              "team": "Soncini Team",
+              "number": "113",
+              "gap": "+7.207",
+              "laps": 10,
+              "grid": 10
+            },
+            {
+              "pos": 8,
+              "driver": "Manuel Duarte",
+              "team": "MR Racing",
+              "number": "28",
+              "gap": "+7.409",
+              "laps": 10,
+              "grid": 7
+            },
+            {
+              "pos": 9,
+              "driver": "Renzo Sabatini",
+              "team": "Ferreira Motorsport",
+              "number": "36",
+              "gap": "+8.779",
+              "laps": 10,
+              "grid": 5
+            },
+            {
+              "pos": 10,
+              "driver": "Geraldine Ostapovich",
+              "team": "Pieraligi Sprint",
+              "number": "49",
+              "gap": "+9.553",
+              "laps": 10,
+              "grid": 13
+            },
+            {
+              "pos": 11,
+              "driver": "Mauro Guastalla",
+              "team": "Della Santina Competición",
+              "number": "60",
+              "gap": "+31.159",
+              "laps": 10,
+              "grid": 12
+            },
+            {
+              "pos": 12,
+              "driver": "Emiliano Teruel",
+              "team": "Soncini Team",
+              "number": "48",
+              "gap": "+53.195",
+              "laps": 10,
+              "grid": 14
+            },
+            {
+              "pos": 13,
+              "driver": "Estefano Berardo",
+              "team": "Guevara Competición",
+              "number": "45",
+              "gap": "+4 vueltas",
+              "laps": 6,
+              "grid": 1
+            },
+            {
+              "pos": 14,
+              "driver": "Ayrton Perez",
+              "team": "ARUS PEREZ Racing Team",
+              "number": "61",
+              "gap": "+10 vueltas",
+              "grid": 8
+            }
+          ],
+          "resultsSource": {
+            "name": "Fórmula Nacional Argentina (sitio oficial)",
+            "url": "https://formulanacional.com.ar/carreras.php?accion=tiempos&id=556"
+          }
+        },
+        {
+          "id": "formula-nacional-2026-10-wu",
+          "kind": "practica",
+          "name": "Warm Up",
+          "start": "2026-12-13T09:15:00-03:00",
+          "timeKnown": true,
+          "durationMin": 5,
+          "results": [
+            {
+              "pos": 1,
+              "driver": "Alejandro Guttlein",
+              "team": "Giavedoni Motor Sport",
+              "number": "33",
+              "gap": "1:53.280",
+              "laps": 2
+            },
+            {
+              "pos": 2,
+              "driver": "Tomás Campra",
+              "team": "Giavedoni Motor Sport",
+              "number": "2",
+              "gap": "+0.620",
+              "laps": 1
+            },
+            {
+              "pos": 3,
+              "driver": "Milton Cudina",
+              "team": "Cudina Competición",
+              "number": "32",
+              "gap": "+0.813",
+              "laps": 1
+            },
+            {
+              "pos": 4,
+              "driver": "Mauro Guastalla",
+              "team": "Della Santina Competición",
+              "number": "60",
+              "gap": "+1.007",
+              "laps": 2
+            },
+            {
+              "pos": 5,
+              "driver": "Manuel Duarte",
+              "team": "MR Racing",
+              "number": "28",
+              "gap": "+2.551",
+              "laps": 2
+            },
+            {
+              "pos": 6,
+              "driver": "Manuel Costan",
+              "team": "Pieraligi Sprint",
+              "number": "44",
+              "gap": "+3.603",
+              "laps": 2
+            },
+            {
+              "pos": 7,
+              "driver": "Santino Roberi",
+              "team": "Buenos Aires Racing",
+              "number": "95",
+              "gap": "+5.890",
+              "laps": 2
+            },
+            {
+              "pos": 8,
+              "driver": "Geraldine Ostapovich",
+              "team": "Pieraligi Sprint",
+              "number": "49",
+              "gap": "+7.838",
+              "laps": 2
+            },
+            {
+              "pos": 9,
+              "driver": "Emiliano Teruel",
+              "team": "Soncini Team",
+              "number": "48",
+              "gap": "+11.041",
+              "laps": 1
+            },
+            {
+              "pos": 10,
+              "driver": "Estefano Berardo",
+              "team": "Guevara Competición",
+              "number": "45",
+              "gap": "+58.470",
+              "laps": 1
+            },
+            {
+              "pos": 11,
+              "driver": "Ayrton Perez",
+              "team": "ARUS PEREZ Racing Team",
+              "number": "61",
+              "gap": ""
+            },
+            {
+              "pos": 12,
+              "driver": "Agustin Escobar",
+              "team": "JE Racing",
+              "number": "27",
+              "gap": ""
+            },
+            {
+              "pos": 13,
+              "driver": "Renzo Sabatini",
+              "team": "Ferreira Motorsport",
+              "number": "36",
+              "gap": ""
+            },
+            {
+              "pos": 14,
+              "driver": "Bautista Faccioli",
+              "team": "MR Racing",
+              "number": "46",
+              "gap": ""
+            },
+            {
+              "pos": 15,
+              "driver": "Facundo Gutierrez",
+              "team": "Soncini Team",
+              "number": "113",
+              "gap": ""
+            }
+          ],
+          "resultsSource": {
+            "name": "Fórmula Nacional Argentina (sitio oficial)",
+            "url": "https://formulanacional.com.ar/carreras.php?accion=tiempos&id=556"
+          }
+        },
+        {
+          "id": "formula-nacional-2026-10-r2",
+          "kind": "carrera",
+          "name": "Carrera 2",
+          "start": "2026-12-13T11:10:00-03:00",
+          "timeKnown": true,
+          "durationMin": 25,
+          "results": [
+            {
+              "pos": 1,
+              "driver": "Tomás Campra",
+              "team": "Giavedoni Motor Sport",
+              "number": "2",
+              "gap": "23:28.333",
+              "laps": 10,
+              "grid": 3
+            },
+            {
+              "pos": 2,
+              "driver": "Estefano Berardo",
+              "team": "Guevara Competición",
+              "number": "45",
+              "gap": "+0.558",
+              "laps": 10,
+              "grid": 5
+            },
+            {
+              "pos": 3,
+              "driver": "Manuel Costan",
+              "team": "Pieraligi Sprint",
+              "number": "44",
+              "gap": "+2.477",
+              "laps": 10,
+              "grid": 2
+            },
+            {
+              "pos": 4,
+              "driver": "Milton Cudina",
+              "team": "Cudina Competición",
+              "number": "32",
+              "gap": "+2.892",
+              "laps": 10,
+              "grid": 4
+            },
+            {
+              "pos": 5,
+              "driver": "Bautista Faccioli",
+              "team": "MR Racing",
+              "number": "46",
+              "gap": "+5.079",
+              "laps": 10,
+              "grid": 9
+            },
+            {
+              "pos": 6,
+              "driver": "Ayrton Perez",
+              "team": "ARUS PEREZ Racing Team",
+              "number": "61",
+              "gap": "+9.556",
+              "laps": 10,
+              "grid": 15
+            },
+            {
+              "pos": 7,
+              "driver": "Facundo Gutierrez",
+              "team": "Soncini Team",
+              "number": "113",
+              "gap": "+9.962",
+              "laps": 10,
+              "grid": 10
+            },
+            {
+              "pos": 8,
+              "driver": "Geraldine Ostapovich",
+              "team": "Pieraligi Sprint",
+              "number": "49",
+              "gap": "+10.225",
+              "laps": 10,
+              "grid": 12
+            },
+            {
+              "pos": 9,
+              "driver": "Alejandro Guttlein",
+              "team": "Giavedoni Motor Sport",
+              "number": "33",
+              "gap": "+13.243",
+              "laps": 10,
+              "grid": 8
+            },
+            {
+              "pos": 10,
+              "driver": "Agustin Escobar",
+              "team": "JE Racing",
+              "number": "27",
+              "gap": "+14.152",
+              "laps": 10,
+              "grid": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Emiliano Teruel",
+              "team": "Soncini Team",
+              "number": "48",
+              "gap": "+25.515",
+              "laps": 10,
+              "grid": 14
+            },
+            {
+              "pos": 12,
+              "driver": "Santino Roberi",
+              "team": "Buenos Aires Racing",
+              "number": "95",
+              "gap": "+5 vueltas",
+              "laps": 5,
+              "grid": 7
+            },
+            {
+              "pos": 13,
+              "driver": "Manuel Duarte",
+              "team": "MR Racing",
+              "number": "28",
+              "gap": "+5 vueltas",
+              "laps": 5,
+              "grid": 11
+            },
+            {
+              "pos": 14,
+              "driver": "Mauro Guastalla",
+              "team": "Della Santina Competición",
+              "number": "60",
+              "gap": "+9 vueltas",
+              "laps": 1,
+              "grid": 13
+            }
+          ],
+          "resultsSource": {
+            "name": "Fórmula Nacional Argentina (sitio oficial)",
+            "url": "https://formulanacional.com.ar/carreras.php?accion=tiempos&id=556"
+          }
+        }
+      ],
+      "source": "Fórmula Nacional Argentina (sitio oficial)"
+    },
+    {
       "id": "tcpm-2026-12",
       "seriesId": "tc-pista-mouras",
       "round": 12,
@@ -248431,199 +249247,6 @@
               "start": "14:48"
             }
           ]
-        }
-      ],
-      "source": "ACTC (calendario)"
-    },
-    {
-      "id": "tcppk-2026-11",
-      "seriesId": "tc-pista-pick-up",
-      "round": 11,
-      "name": "Fecha 11 · La Plata",
-      "circuit": {
-        "name": "Roberto José Mouras",
-        "city": "La Plata",
-        "country": "Argentina",
-        "flag": "AR",
-        "province": "Buenos Aires"
-      },
-      "sessions": [
-        {
-          "id": "tcppk-2026-11-practica-1entrenamiento",
-          "kind": "practica",
-          "name": "1° Entrenamiento",
-          "start": "2026-12-12T12:00:00-03:00",
-          "timeKnown": false,
-          "durationMin": 30,
-          "results": [
-            {
-              "pos": 1,
-              "number": "107",
-              "driver": "Sganga Antonino",
-              "team": "Ford",
-              "gap": "1:31.932"
-            },
-            {
-              "pos": 2,
-              "number": "129",
-              "driver": "Bruno Boccanera",
-              "team": "Ford",
-              "gap": "+0.004"
-            },
-            {
-              "pos": 3,
-              "number": "132",
-              "driver": "Tomas Pellandino",
-              "team": "Ford",
-              "gap": "+0.275"
-            },
-            {
-              "pos": 4,
-              "number": "67",
-              "driver": "Santiago Biagi",
-              "team": "Toyota",
-              "gap": "+0.279"
-            },
-            {
-              "pos": 5,
-              "number": "99",
-              "driver": "Salerno Alessandro",
-              "team": "RAM",
-              "gap": "+0.339"
-            },
-            {
-              "pos": 6,
-              "number": "127",
-              "driver": "Nahuel Cordone",
-              "team": "Ford",
-              "gap": "+0.534"
-            },
-            {
-              "pos": 7,
-              "number": "123",
-              "driver": "Nicanor Santilli Pazos",
-              "team": "Foton",
-              "gap": "+0.758"
-            },
-            {
-              "pos": 8,
-              "number": "10",
-              "driver": "Luis Catelli",
-              "team": "Toyota",
-              "gap": "+1.043"
-            },
-            {
-              "pos": 9,
-              "number": "15",
-              "driver": "Jose Alberto Goya",
-              "team": "Ford",
-              "gap": "+1.416"
-            },
-            {
-              "pos": 10,
-              "number": "14",
-              "driver": "Nestor Omar Goya",
-              "team": "Ford",
-              "gap": "+1.811"
-            }
-          ],
-          "resultsSource": {
-            "name": "ACTC · tiempos oficiales",
-            "url": "https://tiempos.actc.org.ar/resultados/1209/ver"
-          }
-        },
-        {
-          "id": "tcppk-2026-11-practica-2entrenamiento",
-          "kind": "practica",
-          "name": "2° Entrenamiento",
-          "start": "2026-12-12T12:00:00-03:00",
-          "timeKnown": false,
-          "durationMin": 30,
-          "results": [
-            {
-              "pos": 1,
-              "number": "132",
-              "driver": "Tomas Pellandino",
-              "team": "Ford",
-              "gap": "",
-              "status": "Sin tiempo"
-            },
-            {
-              "pos": 2,
-              "number": "67",
-              "driver": "Santiago Biagi",
-              "team": "Toyota",
-              "gap": ""
-            },
-            {
-              "pos": 3,
-              "number": "129",
-              "driver": "Bruno Boccanera",
-              "team": "Ford",
-              "gap": ""
-            },
-            {
-              "pos": 4,
-              "number": "123",
-              "driver": "Nicanor Santilli Pazos",
-              "team": "Foton",
-              "gap": ""
-            },
-            {
-              "pos": 5,
-              "number": "127",
-              "driver": "Nahuel Cordone",
-              "team": "Ford",
-              "gap": ""
-            },
-            {
-              "pos": 6,
-              "number": "107",
-              "driver": "Sganga Antonino",
-              "team": "Ford",
-              "gap": ""
-            },
-            {
-              "pos": 7,
-              "number": "99",
-              "driver": "Salerno Alessandro",
-              "team": "RAM",
-              "gap": ""
-            },
-            {
-              "pos": 8,
-              "number": "14",
-              "driver": "Nestor Omar Goya",
-              "team": "Ford",
-              "gap": ""
-            },
-            {
-              "pos": 9,
-              "number": "15",
-              "driver": "Jose Alberto Goya",
-              "team": "Ford",
-              "gap": ""
-            },
-            {
-              "pos": 10,
-              "number": "10",
-              "driver": "Luis Catelli",
-              "team": "Toyota",
-              "gap": ""
-            }
-          ],
-          "resultsSource": {
-            "name": "ACTC · tiempos oficiales",
-            "url": "https://tiempos.actc.org.ar/resultados/1217/ver"
-          }
-        },
-        {
-          "id": "tcppk-2026-11-final",
-          "kind": "final",
-          "name": "Final",
-          "start": "2026-12-13T12:00:00-03:00",
-          "timeKnown": false,
-          "durationMin": 30
         }
       ],
       "source": "ACTC (calendario)"
