@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T08:28:06.425Z",
+  "generatedAt": "2026-12-14T16:38:06.332Z",
   "drivers": [
     {
       "key": "adrian canavesio",
@@ -249,7 +249,7 @@
         "formula-nacional": "JE Racing"
       },
       "firstSeen": "2026-10-31",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-12-13"
     },
     {
       "key": "agustin lingua",
@@ -468,6 +468,26 @@
       "lastSeen": "2026-12-13"
     },
     {
+      "key": "alejandro baratella",
+      "keys": [
+        "alejandro baratella"
+      ],
+      "slug": "alejandro-baratella",
+      "name": "Alejandro Baratella",
+      "aliases": [],
+      "series": [
+        "rally-argentino"
+      ],
+      "numbers": {
+        "rally-argentino": "96"
+      },
+      "teams": {
+        "rally-argentino": "VW Gol Trend"
+      },
+      "firstSeen": "2026-11-08",
+      "lastSeen": "2026-11-08"
+    },
+    {
       "key": "alejandro cancio",
       "keys": [
         "alejandro cancio"
@@ -505,7 +525,7 @@
         "formula-nacional": "Giavedoni Motor Sport"
       },
       "firstSeen": "2026-04-10",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-12-13"
     },
     {
       "key": "alejandro inella",
@@ -1041,7 +1061,7 @@
         "rally-argentino": "Peugeot 208 Rally4"
       },
       "firstSeen": "2026-06-28",
-      "lastSeen": "2026-06-28"
+      "lastSeen": "2026-12-13"
     },
     {
       "key": "augusto bestard",
@@ -1140,7 +1160,7 @@
         "formula-nacional": "ARUS PEREZ Racing Team"
       },
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-11-21"
+      "lastSeen": "2026-12-13"
     },
     {
       "key": "bautista damiani",
@@ -1224,7 +1244,7 @@
         "formula-nacional": "MR Racing"
       },
       "firstSeen": "2026-05-01",
-      "lastSeen": "2026-11-01"
+      "lastSeen": "2026-12-13"
     },
     {
       "key": "bautista roqueta",
@@ -1578,7 +1598,7 @@
         "rally-argentino": "Peugeot 208 Rally4"
       },
       "firstSeen": "2026-04-19",
-      "lastSeen": "2026-08-02"
+      "lastSeen": "2026-12-13"
     },
     {
       "key": "carlos falvo",
@@ -2622,7 +2642,7 @@
         "rally-argentino": "Skoda Fabia RS Rally2"
       },
       "firstSeen": "2026-04-19",
-      "lastSeen": "2026-10-04"
+      "lastSeen": "2026-11-08"
     },
     {
       "key": "diego minudri",
@@ -2899,6 +2919,26 @@
       "lastSeen": "2026-09-26"
     },
     {
+      "key": "emiliano teruel",
+      "keys": [
+        "emiliano teruel"
+      ],
+      "slug": "emiliano-teruel",
+      "name": "Emiliano Teruel",
+      "aliases": [],
+      "series": [
+        "formula-nacional"
+      ],
+      "numbers": {
+        "formula-nacional": "48"
+      },
+      "teams": {
+        "formula-nacional": "Soncini Team"
+      },
+      "firstSeen": "2026-12-12",
+      "lastSeen": "2026-12-13"
+    },
+    {
       "key": "emiliano urquiza",
       "keys": [
         "emiliano urquiza"
@@ -2936,7 +2976,7 @@
         "rally-argentino": "Ford Fiesta"
       },
       "firstSeen": "2026-04-19",
-      "lastSeen": "2026-06-28"
+      "lastSeen": "2026-12-13"
     },
     {
       "key": "emilio mere",
@@ -3148,6 +3188,26 @@
       },
       "teams": {},
       "firstSeen": "2026-04-03",
+      "lastSeen": "2026-12-13"
+    },
+    {
+      "key": "berardo estefano",
+      "keys": [
+        "berardo estefano"
+      ],
+      "slug": "estefano-berardo",
+      "name": "Estefano Berardo",
+      "aliases": [],
+      "series": [
+        "formula-nacional"
+      ],
+      "numbers": {
+        "formula-nacional": "45"
+      },
+      "teams": {
+        "formula-nacional": "Guevara Competición"
+      },
+      "firstSeen": "2026-12-12",
       "lastSeen": "2026-12-13"
     },
     {
@@ -3455,6 +3515,26 @@
       "lastSeen": "2026-12-13"
     },
     {
+      "key": "fabrizio zaldivar",
+      "keys": [
+        "fabrizio zaldivar"
+      ],
+      "slug": "fabrizio-zaldivar",
+      "name": "Fabrizio Zaldivar",
+      "aliases": [],
+      "series": [
+        "rally-argentino"
+      ],
+      "numbers": {
+        "rally-argentino": "35"
+      },
+      "teams": {
+        "rally-argentino": "Skoda Fabia RS Rally2"
+      },
+      "firstSeen": "2026-12-13",
+      "lastSeen": "2026-12-13"
+    },
+    {
       "key": "aldrighetti facundo",
       "keys": [
         "aldrighetti facundo"
@@ -3549,14 +3629,18 @@
       "name": "Facundo Gutiérrez",
       "aliases": [],
       "series": [
-        "f2-arg"
+        "f2-arg",
+        "formula-nacional"
       ],
       "numbers": {
-        "f2-arg": "113"
+        "f2-arg": "113",
+        "formula-nacional": "113"
       },
-      "teams": {},
+      "teams": {
+        "formula-nacional": "Soncini Team"
+      },
       "firstSeen": "2026-09-12",
-      "lastSeen": "2026-09-13"
+      "lastSeen": "2026-12-13"
     },
     {
       "key": "facundo ledesma",
@@ -3690,6 +3774,26 @@
       },
       "firstSeen": "2026-10-04",
       "lastSeen": "2026-10-04"
+    },
+    {
+      "key": "bassi federico",
+      "keys": [
+        "bassi federico"
+      ],
+      "slug": "federico-bassi",
+      "name": "Federico Bassi",
+      "aliases": [],
+      "series": [
+        "rally-argentino"
+      ],
+      "numbers": {
+        "rally-argentino": "99"
+      },
+      "teams": {
+        "rally-argentino": "VW Polo"
+      },
+      "firstSeen": "2026-12-13",
+      "lastSeen": "2026-12-13"
     },
     {
       "key": "carosella federico",
@@ -3843,7 +3947,7 @@
         "rally-argentino": "Skoda Fabia RS Rally2"
       },
       "firstSeen": "2026-04-19",
-      "lastSeen": "2026-10-04"
+      "lastSeen": "2026-12-13"
     },
     {
       "key": "bernasconi felipe",
@@ -3961,7 +4065,7 @@
         "rally-argentino": "Ford Fiesta"
       },
       "firstSeen": "2026-04-19",
-      "lastSeen": "2026-10-04"
+      "lastSeen": "2026-12-13"
     },
     {
       "key": "degiorigio fernando",
@@ -4043,7 +4147,7 @@
         "rally-argentino": "Peugeot 208"
       },
       "firstSeen": "2026-04-19",
-      "lastSeen": "2026-10-04"
+      "lastSeen": "2026-12-13"
     },
     {
       "key": "fernando sanchez",
@@ -4324,6 +4428,26 @@
       },
       "firstSeen": "2026-05-24",
       "lastSeen": "2026-05-24"
+    },
+    {
+      "key": "franco kazmer",
+      "keys": [
+        "franco kazmer"
+      ],
+      "slug": "franco-kazmer",
+      "name": "Franco Kazmer",
+      "aliases": [],
+      "series": [
+        "rally-argentino"
+      ],
+      "numbers": {
+        "rally-argentino": "164"
+      },
+      "teams": {
+        "rally-argentino": "Peugeot 208"
+      },
+      "firstSeen": "2026-11-08",
+      "lastSeen": "2026-12-13"
     },
     {
       "key": "franco ledesma",
@@ -4799,7 +4923,7 @@
         "rally-argentino": "Skoda Fabia Rally2 evo"
       },
       "firstSeen": "2026-04-19",
-      "lastSeen": "2026-06-28"
+      "lastSeen": "2026-12-13"
     },
     {
       "key": "gaston salazar",
@@ -4859,7 +4983,7 @@
         "rally-argentino": "Skoda Fabia R5"
       },
       "firstSeen": "2026-04-19",
-      "lastSeen": "2026-10-04"
+      "lastSeen": "2026-12-13"
     },
     {
       "key": "genaro rasetto",
@@ -4897,7 +5021,7 @@
         "formula-nacional": "Pieraligi Sprint"
       },
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-12-13"
     },
     {
       "key": "fuhr gerardo",
@@ -5253,7 +5377,7 @@
         "rally-argentino": "Peugeot 208 Rally4"
       },
       "firstSeen": "2026-06-28",
-      "lastSeen": "2026-10-04"
+      "lastSeen": "2026-12-13"
     },
     {
       "key": "diez guillermo",
@@ -5670,7 +5794,7 @@
         "rally-argentino": "Peugeot 208"
       },
       "firstSeen": "2026-04-19",
-      "lastSeen": "2026-10-04"
+      "lastSeen": "2026-11-08"
     },
     {
       "key": "hugo styl",
@@ -5999,7 +6123,7 @@
         "rally-argentino": "Peugeot 208 G2"
       },
       "firstSeen": "2026-04-19",
-      "lastSeen": "2026-10-04"
+      "lastSeen": "2026-12-13"
     },
     {
       "key": "arrias inaki",
@@ -6893,7 +7017,7 @@
         "rally-argentino": "Ford Fiesta"
       },
       "firstSeen": "2026-04-19",
-      "lastSeen": "2026-10-04"
+      "lastSeen": "2026-12-13"
     },
     {
       "key": "herrero jose",
@@ -7216,7 +7340,7 @@
         "rally-argentino": "Peugeot 208"
       },
       "firstSeen": "2026-09-06",
-      "lastSeen": "2026-09-06"
+      "lastSeen": "2026-11-08"
     },
     {
       "key": "benvenuti cruz juan",
@@ -7280,6 +7404,26 @@
         "nuevo-car-show": "Ford Falcon"
       },
       "firstSeen": "2026-04-18",
+      "lastSeen": "2026-11-08"
+    },
+    {
+      "key": "cruz juan olmedo",
+      "keys": [
+        "cruz juan olmedo"
+      ],
+      "slug": "juan-cruz-olmedo",
+      "name": "Juan Cruz Olmedo",
+      "aliases": [],
+      "series": [
+        "rally-argentino"
+      ],
+      "numbers": {
+        "rally-argentino": "98"
+      },
+      "teams": {
+        "rally-argentino": "Ford Fiesta"
+      },
+      "firstSeen": "2026-11-08",
       "lastSeen": "2026-11-08"
     },
     {
@@ -8064,7 +8208,7 @@
         "rally-argentino": "Peugeot 208 Rally4"
       },
       "firstSeen": "2026-04-19",
-      "lastSeen": "2026-10-04"
+      "lastSeen": "2026-11-08"
     },
     {
       "key": "gallo juan sebastian",
@@ -8274,6 +8418,26 @@
       },
       "firstSeen": "2026-05-24",
       "lastSeen": "2026-05-24"
+    },
+    {
+      "key": "benavides kevin",
+      "keys": [
+        "benavides kevin"
+      ],
+      "slug": "kevin-benavides",
+      "name": "Kevin Benavides",
+      "aliases": [],
+      "series": [
+        "rally-argentino"
+      ],
+      "numbers": {
+        "rally-argentino": "36"
+      },
+      "teams": {
+        "rally-argentino": "Hyundai i20 R5"
+      },
+      "firstSeen": "2026-12-13",
+      "lastSeen": "2026-12-13"
     },
     {
       "key": "candela kevin",
@@ -9387,7 +9551,7 @@
         "formula-nacional": "Pieraligi Sprint"
       },
       "firstSeen": "2026-04-10",
-      "lastSeen": "2026-11-01"
+      "lastSeen": "2026-12-13"
     },
     {
       "key": "duarte manuel",
@@ -9407,7 +9571,7 @@
         "formula-nacional": "MR Racing"
       },
       "firstSeen": "2026-10-10",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-12-13"
     },
     {
       "key": "agrelo marcelo",
@@ -10010,7 +10174,7 @@
         "rally-argentino": "Peugeot 208 G1"
       },
       "firstSeen": "2026-04-19",
-      "lastSeen": "2026-10-04"
+      "lastSeen": "2026-12-13"
     },
     {
       "key": "aranzabe martin",
@@ -10740,7 +10904,7 @@
         "formula-nacional": "Della Santina Competición"
       },
       "firstSeen": "2026-10-10",
-      "lastSeen": "2026-10-11"
+      "lastSeen": "2026-12-13"
     },
     {
       "key": "ivaldi mauro",
@@ -10863,6 +11027,26 @@
       "lastSeen": "2026-03-08"
     },
     {
+      "key": "gorreta maximiliano",
+      "keys": [
+        "gorreta maximiliano"
+      ],
+      "slug": "maximiliano-gorreta",
+      "name": "Maximiliano Gorreta",
+      "aliases": [],
+      "series": [
+        "rally-argentino"
+      ],
+      "numbers": {
+        "rally-argentino": "162"
+      },
+      "teams": {
+        "rally-argentino": "Ford Fiesta"
+      },
+      "firstSeen": "2026-11-08",
+      "lastSeen": "2026-11-08"
+    },
+    {
       "key": "maximiliano pinto",
       "keys": [
         "maximiliano pinto"
@@ -10922,7 +11106,7 @@
         "rally-argentino": "Skoda Fabia R5"
       },
       "firstSeen": "2026-04-19",
-      "lastSeen": "2026-10-04"
+      "lastSeen": "2026-12-13"
     },
     {
       "key": "a garnero miguel",
@@ -10978,7 +11162,7 @@
         "rally-argentino": "Skoda Fabia RS Rally2"
       },
       "firstSeen": "2026-04-19",
-      "lastSeen": "2026-10-04"
+      "lastSeen": "2026-12-13"
     },
     {
       "key": "candela miguel",
@@ -11097,7 +11281,7 @@
         "formula-nacional": "Cudina Competición"
       },
       "firstSeen": "2026-06-05",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-12-13"
     },
     {
       "key": "eddy mion",
@@ -11155,7 +11339,7 @@
         "rally-argentino": "Toyota Yaris MRT"
       },
       "firstSeen": "2026-04-19",
-      "lastSeen": "2026-10-04"
+      "lastSeen": "2026-12-13"
     },
     {
       "key": "cordone nahuel",
@@ -11552,7 +11736,7 @@
         "rally-argentino": "VW Polo MRT"
       },
       "firstSeen": "2026-03-06",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-12-13"
     },
     {
       "key": "herrera nicolas",
@@ -11901,6 +12085,26 @@
       "lastSeen": "2026-12-06"
     },
     {
+      "key": "nury syriani",
+      "keys": [
+        "nury syriani"
+      ],
+      "slug": "nury-syriani",
+      "name": "Nury Syriani",
+      "aliases": [],
+      "series": [
+        "rally-argentino"
+      ],
+      "numbers": {
+        "rally-argentino": "165"
+      },
+      "teams": {
+        "rally-argentino": "Peugeot 208"
+      },
+      "firstSeen": "2026-12-13",
+      "lastSeen": "2026-12-13"
+    },
+    {
       "key": "d monticoli omar",
       "keys": [
         "d monticoli omar"
@@ -12101,7 +12305,7 @@
         "rally-argentino": "Peugeot 208"
       },
       "firstSeen": "2026-04-19",
-      "lastSeen": "2026-09-06"
+      "lastSeen": "2026-12-13"
     },
     {
       "key": "bo del di natale pablo",
@@ -12159,7 +12363,7 @@
         "rally-argentino": "Peugeot 208 Rally4"
       },
       "firstSeen": "2026-09-06",
-      "lastSeen": "2026-09-06"
+      "lastSeen": "2026-11-08"
     },
     {
       "key": "moreno pablo",
@@ -12512,7 +12716,7 @@
         "formula-nacional": "Ferreira Motorsport"
       },
       "firstSeen": "2026-04-10",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-12-13"
     },
     {
       "key": "renzo testa",
@@ -12679,7 +12883,7 @@
         "rally-argentino": "Peugeot 208"
       },
       "firstSeen": "2026-04-19",
-      "lastSeen": "2026-10-04"
+      "lastSeen": "2026-12-13"
     },
     {
       "key": "gomez roberto",
@@ -12815,7 +13019,7 @@
         "rally-argentino": "Skoda Fabia R5"
       },
       "firstSeen": "2026-04-19",
-      "lastSeen": "2026-10-04"
+      "lastSeen": "2026-11-08"
     },
     {
       "key": "ferreyra rodrigo",
@@ -12835,7 +13039,7 @@
         "rally-argentino": "Ford Fiesta"
       },
       "firstSeen": "2026-04-19",
-      "lastSeen": "2026-10-04"
+      "lastSeen": "2026-11-08"
     },
     {
       "key": "juarez rodrigo",
@@ -12991,7 +13195,7 @@
         "rally-argentino": "VW Gol Trend MRT"
       },
       "firstSeen": "2026-04-19",
-      "lastSeen": "2026-10-04"
+      "lastSeen": "2026-12-13"
     },
     {
       "key": "nicolas ruiz",
@@ -13047,7 +13251,7 @@
         "rally-argentino": "Peugeot 208 Rally4"
       },
       "firstSeen": "2026-05-24",
-      "lastSeen": "2026-10-04"
+      "lastSeen": "2026-12-13"
     },
     {
       "key": "alessandro salerno",
@@ -13099,13 +13303,13 @@
         "rally-argentino"
       ],
       "numbers": {
-        "rally-argentino": "145"
+        "rally-argentino": "55"
       },
       "teams": {
-        "rally-argentino": "Peugeot 208"
+        "rally-argentino": "Renault Clio MRT"
       },
       "firstSeen": "2026-09-06",
-      "lastSeen": "2026-09-06"
+      "lastSeen": "2026-12-13"
     },
     {
       "key": "audisio salvador",
@@ -13428,13 +13632,13 @@
         "rally-argentino"
       ],
       "numbers": {
-        "rally-argentino": "101"
+        "rally-argentino": "97"
       },
       "teams": {
-        "rally-argentino": "Ford Fiesta"
+        "rally-argentino": "Citroen DS3"
       },
       "firstSeen": "2026-05-24",
-      "lastSeen": "2026-06-28"
+      "lastSeen": "2026-11-08"
     },
     {
       "key": "santiago sosa",
@@ -13592,7 +13796,7 @@
         "formula-nacional": "Buenos Aires Racing"
       },
       "firstSeen": "2026-04-10",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-12-13"
     },
     {
       "key": "rossi santino",
@@ -13612,7 +13816,7 @@
         "rally-argentino": "Citroen C3 Rally2"
       },
       "firstSeen": "2026-04-19",
-      "lastSeen": "2026-09-06"
+      "lastSeen": "2026-12-13"
     },
     {
       "key": "luque sebastan",
@@ -14320,7 +14524,7 @@
         "formula-nacional": "Giavedoni Motor Sport"
       },
       "firstSeen": "2026-04-10",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-12-13"
     },
     {
       "key": "dalmazzo tomas",
@@ -14864,7 +15068,7 @@
         "rally-argentino": "Citroen DS3 MRT"
       },
       "firstSeen": "2026-04-19",
-      "lastSeen": "2026-10-04"
+      "lastSeen": "2026-12-13"
     },
     {
       "key": "simon volpi",
