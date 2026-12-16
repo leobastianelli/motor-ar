@@ -464,6 +464,130 @@
         "name": "Campeones (Rally Argentino: Villagra se coronó en San Luis)",
         "url": "https://campeones.com.ar/rally-argentino-villagra-se-corono-en-san-luis-tierra-del-ganador-baldoni/"
       }
+    },
+    {
+      "seriesId": "cordoba-pista",
+      "year": 2026,
+      "clase": "tc4000",
+      "driver": "Ricardo Vanini (h)",
+      "team": "Dodge",
+      "decidedAt": "2026-12-13",
+      "source": {
+        "name": "Puntal (El Córdoba Pista coronó a sus campeones 2026 en Río Cuarto)",
+        "url": "https://www.puntal.com.ar/cordoba-pista/el-cordoba-pista-corono-sus-campeones-2026-el-autodromo-parque-ciudad-rio-cuarto-n270016"
+      }
+    },
+    {
+      "seriesId": "cordoba-pista",
+      "year": 2026,
+      "clase": "tcp4000",
+      "driver": "Guillermo Ponce",
+      "team": "Torino",
+      "decidedAt": "2026-12-13",
+      "source": {
+        "name": "Puntal (El Córdoba Pista coronó a sus campeones 2026 en Río Cuarto)",
+        "url": "https://www.puntal.com.ar/cordoba-pista/el-cordoba-pista-corono-sus-campeones-2026-el-autodromo-parque-ciudad-rio-cuarto-n270016"
+      }
+    },
+    {
+      "seriesId": "cordoba-pista",
+      "year": 2026,
+      "clase": "tch",
+      "driver": "Miguel A Garnero",
+      "decidedAt": "2026-12-13",
+      "source": {
+        "name": "Puntal (El Córdoba Pista coronó a sus campeones 2026 en Río Cuarto)",
+        "url": "https://www.puntal.com.ar/cordoba-pista/el-cordoba-pista-corono-sus-campeones-2026-el-autodromo-parque-ciudad-rio-cuarto-n270016"
+      }
+    },
+    {
+      "seriesId": "cordoba-pista",
+      "year": 2026,
+      "clase": "clase3",
+      "driver": "Ulises Martinez",
+      "team": "VW Gol",
+      "decidedAt": "2026-12-13",
+      "source": {
+        "name": "Puntal (El Córdoba Pista coronó a sus campeones 2026 en Río Cuarto)",
+        "url": "https://www.puntal.com.ar/cordoba-pista/el-cordoba-pista-corono-sus-campeones-2026-el-autodromo-parque-ciudad-rio-cuarto-n270016"
+      }
+    },
+    {
+      "seriesId": "cordoba-pista",
+      "year": 2026,
+      "clase": "fiat128",
+      "driver": "Matias Castro",
+      "decidedAt": "2026-12-13",
+      "source": {
+        "name": "Puntal (El Córdoba Pista coronó a sus campeones 2026 en Río Cuarto)",
+        "url": "https://www.puntal.com.ar/cordoba-pista/el-cordoba-pista-corono-sus-campeones-2026-el-autodromo-parque-ciudad-rio-cuarto-n270016"
+      }
+    },
+    {
+      "seriesId": "cordoba-pista",
+      "year": 2026,
+      "clase": "frplus",
+      "driver": "Bautista Della Santina",
+      "decidedAt": "2026-12-13",
+      "source": {
+        "name": "Puntal (El Córdoba Pista coronó a sus campeones 2026 en Río Cuarto)",
+        "url": "https://www.puntal.com.ar/cordoba-pista/el-cordoba-pista-corono-sus-campeones-2026-el-autodromo-parque-ciudad-rio-cuarto-n270016"
+      }
+    },
+    {
+      "seriesId": "nuevo-car-show",
+      "year": 2026,
+      "clase": "tc4000",
+      "driver": "Brian Yacob",
+      "decidedAt": "2026-12-06",
+      "source": {
+        "name": "UNO Santa Fe (Se bajó el telón del Nuevo Car Show en Rafaela)",
+        "url": "https://www.unosantafe.com.ar/ovacion/se-el-telon-del-nuevo-car-show-la-ciudad-rafaela-n10296378.html"
+      }
+    },
+    {
+      "seriesId": "nuevo-car-show",
+      "year": 2026,
+      "clase": "clase1",
+      "driver": "Nicolás Benito",
+      "decidedAt": "2026-12-06",
+      "source": {
+        "name": "UNO Santa Fe (Se bajó el telón del Nuevo Car Show en Rafaela)",
+        "url": "https://www.unosantafe.com.ar/ovacion/se-el-telon-del-nuevo-car-show-la-ciudad-rafaela-n10296378.html"
+      }
+    },
+    {
+      "seriesId": "nuevo-car-show",
+      "year": 2026,
+      "clase": "clase2",
+      "driver": "Nicolás Gonzalez",
+      "decidedAt": "2026-12-06",
+      "source": {
+        "name": "UNO Santa Fe (Se bajó el telón del Nuevo Car Show en Rafaela)",
+        "url": "https://www.unosantafe.com.ar/ovacion/se-el-telon-del-nuevo-car-show-la-ciudad-rafaela-n10296378.html"
+      }
+    },
+    {
+      "seriesId": "nuevo-car-show",
+      "year": 2026,
+      "clase": "clase3",
+      "driver": "Joel Borgobello",
+      "decidedAt": "2026-12-06",
+      "source": {
+        "name": "UNO Santa Fe (Se bajó el telón del Nuevo Car Show en Rafaela)",
+        "url": "https://www.unosantafe.com.ar/ovacion/se-el-telon-del-nuevo-car-show-la-ciudad-rafaela-n10296378.html"
+      }
+    },
+    {
+      "seriesId": "nuevo-car-show",
+      "year": 2026,
+      "clase": "fiat600",
+      "driver": "Alejandro Saucedo",
+      "decidedAt": "2026-12-06",
+      "source": {
+        "name": "UNO Santa Fe (Se bajó el telón del Nuevo Car Show en Rafaela)",
+        "url": "https://www.unosantafe.com.ar/ovacion/se-el-telon-del-nuevo-car-show-la-ciudad-rafaela-n10296378.html"
+      }
     }
   ],
   "_ayuda_standings": "Campeonato cargado a mano por categoría. 'asOfRound' es la última fecha que incluye: gana sobre la fuente automática sólo si la fuente no cubre más fechas. Cuando la fuente se ponga al día, se usa la fuente.",
