@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T16:45:38.531Z",
+  "generatedAt": "2026-12-17T15:37:19.859Z",
   "drivers": [
     {
       "key": "adrian canavesio",
@@ -16,10 +16,10 @@
         "nuevo-car-show": "15"
       },
       "teams": {
-        "nuevo-car-show": "Chevrolet Chevy"
+        "nuevo-car-show": "Torino"
       },
       "firstSeen": "2026-03-07",
-      "lastSeen": "2026-06-21"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "adrian cassina",
@@ -121,7 +121,7 @@
         "nuevo-car-show": "Chevrolet Chevy"
       },
       "firstSeen": "2026-03-06",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "agustin bonomo",
@@ -364,7 +364,7 @@
         "nuevo-car-show": "Fiat Uno Way"
       },
       "firstSeen": "2026-03-06",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "agustin velazquez",
@@ -425,7 +425,7 @@
         "nuevo-car-show": "Fiat Uno"
       },
       "firstSeen": "2026-04-18",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "alan traid",
@@ -486,6 +486,26 @@
       },
       "firstSeen": "2026-11-08",
       "lastSeen": "2026-11-08"
+    },
+    {
+      "key": "alejandro batalla",
+      "keys": [
+        "alejandro batalla"
+      ],
+      "slug": "alejandro-batalla",
+      "name": "Alejandro Batalla",
+      "aliases": [],
+      "series": [
+        "nuevo-car-show"
+      ],
+      "numbers": {
+        "nuevo-car-show": "36"
+      },
+      "teams": {
+        "nuevo-car-show": "Fiat Uno"
+      },
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "alejandro cancio",
@@ -608,7 +628,7 @@
         "nuevo-car-show": "Fiat Uno Way"
       },
       "firstSeen": "2026-08-14",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "alejandro saucedo",
@@ -628,7 +648,7 @@
         "nuevo-car-show": "Fiat 600"
       },
       "firstSeen": "2026-03-07",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "alex diego weppler",
@@ -648,7 +668,7 @@
         "nuevo-car-show": "Fiat 600"
       },
       "firstSeen": "2026-03-07",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "alfonso domenech",
@@ -708,7 +728,27 @@
         "nuevo-car-show": "Fiat Uno"
       },
       "firstSeen": "2026-03-07",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-12-06"
+    },
+    {
+      "key": "alvaro guzman",
+      "keys": [
+        "alvaro guzman"
+      ],
+      "slug": "alvaro-guzman",
+      "name": "Alvaro Guzman",
+      "aliases": [],
+      "series": [
+        "nuevo-car-show"
+      ],
+      "numbers": {
+        "nuevo-car-show": "237"
+      },
+      "teams": {
+        "nuevo-car-show": "VW Up"
+      },
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "alvaro oroza",
@@ -797,7 +837,7 @@
         "nuevo-car-show": "Renault Clio"
       },
       "firstSeen": "2026-03-07",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "andres gomez luna",
@@ -861,7 +901,7 @@
         "nuevo-car-show": "Toyota Etios"
       },
       "firstSeen": "2026-03-06",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "andres paredes",
@@ -1438,7 +1478,7 @@
         "nuevo-car-show": "Fiat Uno"
       },
       "firstSeen": "2026-08-14",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "brian yacob",
@@ -1458,7 +1498,7 @@
         "nuevo-car-show": "Ford Falcon"
       },
       "firstSeen": "2026-03-06",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "boccanera bruno",
@@ -1498,7 +1538,7 @@
         "nuevo-car-show": "Fiat Uno"
       },
       "firstSeen": "2026-07-11",
-      "lastSeen": "2026-10-04"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "bruno pace",
@@ -1699,7 +1739,7 @@
         "nuevo-car-show": "VW Up"
       },
       "firstSeen": "2026-03-07",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "cesar fisogni",
@@ -1871,7 +1911,7 @@
         "nuevo-car-show": "Fiat Uno"
       },
       "firstSeen": "2026-03-07",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "claudio mahl",
@@ -2077,7 +2117,7 @@
         "nuevo-car-show": "VW Gol AB9"
       },
       "firstSeen": "2026-03-07",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "beltramino daniel",
@@ -2214,7 +2254,7 @@
         "nuevo-car-show": "Fiat Uno"
       },
       "firstSeen": "2026-03-07",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "daniel santoni",
@@ -2310,7 +2350,7 @@
         "nuevo-car-show": "Fiat 600"
       },
       "firstSeen": "2026-03-07",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "dante hainze rubiera",
@@ -2512,7 +2552,7 @@
         "nuevo-car-show": "Fiat 600"
       },
       "firstSeen": "2026-03-07",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "casais diego",
@@ -2817,7 +2857,7 @@
         "nuevo-car-show": "Chevrolet Chevy"
       },
       "firstSeen": "2026-06-20",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "craparo elio",
@@ -2956,7 +2996,7 @@
         "nuevo-car-show": "Renault Clio"
       },
       "firstSeen": "2026-03-06",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "bustos emilio",
@@ -3076,7 +3116,7 @@
         "nuevo-car-show": "Fiat Uno"
       },
       "firstSeen": "2026-03-07",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "esteban garcia",
@@ -3271,6 +3311,26 @@
       "lastSeen": "2026-11-29"
     },
     {
+      "key": "amori ezequiel",
+      "keys": [
+        "amori ezequiel"
+      ],
+      "slug": "ezequiel-amori",
+      "name": "Ezequiel Amori",
+      "aliases": [],
+      "series": [
+        "nuevo-car-show"
+      ],
+      "numbers": {
+        "nuevo-car-show": "31"
+      },
+      "teams": {
+        "nuevo-car-show": "Ford Falcon"
+      },
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-06"
+    },
+    {
       "key": "companc ezequiel perez",
       "keys": [
         "companc ezequiel perez"
@@ -3384,7 +3444,7 @@
         "nuevo-car-show": "Ford Ka"
       },
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "fabian yannantuoni",
@@ -3432,7 +3492,7 @@
         "nuevo-car-show": "Chevrolet Chevy"
       },
       "firstSeen": "2026-03-07",
-      "lastSeen": "2026-11-07"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "fabricio pezzini",
@@ -3492,7 +3552,7 @@
         "nuevo-car-show": "Fiat Uno"
       },
       "firstSeen": "2026-03-07",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "fabrizio maggini",
@@ -3618,7 +3678,7 @@
         "nuevo-car-show": "Fiat Uno"
       },
       "firstSeen": "2026-08-14",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "facundo gutierrez",
@@ -4167,7 +4227,7 @@
         "nuevo-car-show": "Fiat Uno"
       },
       "firstSeen": "2026-03-06",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "fernando villa",
@@ -4247,7 +4307,7 @@
         "nuevo-car-show": "Fiat Uno"
       },
       "firstSeen": "2026-03-06",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "francisco luengo",
@@ -4347,7 +4407,7 @@
         "nuevo-car-show": "Fiat Uno"
       },
       "firstSeen": "2026-04-18",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "bodrato franco mionetto",
@@ -4384,10 +4444,10 @@
         "nuevo-car-show": "311"
       },
       "teams": {
-        "nuevo-car-show": "Fiat Uno"
+        "nuevo-car-show": "Chevrolet Chevy"
       },
       "firstSeen": "2026-03-06",
-      "lastSeen": "2026-10-04"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "forzani franco",
@@ -4487,7 +4547,7 @@
         "nuevo-car-show": "Chevrolet Corsa"
       },
       "firstSeen": "2026-03-07",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "franco meschini",
@@ -4581,7 +4641,7 @@
         "nuevo-car-show": "Renault Clio"
       },
       "firstSeen": "2026-03-07",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "franco scotta",
@@ -4715,7 +4775,7 @@
         "nuevo-car-show": "Fiat Uno"
       },
       "firstSeen": "2026-03-06",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "de gaston rossi",
@@ -5397,7 +5457,7 @@
         "nuevo-car-show": "Fiat Uno"
       },
       "firstSeen": "2026-03-07",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "galfrascoli guillermo",
@@ -5714,7 +5774,7 @@
         "nuevo-car-show": "VW Up"
       },
       "firstSeen": "2026-03-06",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "hernan sala",
@@ -5795,6 +5855,26 @@
       },
       "firstSeen": "2026-04-19",
       "lastSeen": "2026-11-08"
+    },
+    {
+      "key": "hugo pereyra",
+      "keys": [
+        "hugo pereyra"
+      ],
+      "slug": "hugo-pereyra",
+      "name": "Hugo Pereyra",
+      "aliases": [],
+      "series": [
+        "nuevo-car-show"
+      ],
+      "numbers": {
+        "nuevo-car-show": "42"
+      },
+      "teams": {
+        "nuevo-car-show": "Fiat 600"
+      },
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "hugo styl",
@@ -6015,7 +6095,7 @@
         "nuevo-car-show": "Fiat Uno Way"
       },
       "firstSeen": "2026-03-07",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "ignacio quintana",
@@ -6079,7 +6159,7 @@
         "nuevo-car-show": "Fiat Uno"
       },
       "firstSeen": "2026-03-07",
-      "lastSeen": "2026-08-16"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "ignacio vilas",
@@ -6243,7 +6323,7 @@
         "nuevo-car-show": "Ford Falcon"
       },
       "firstSeen": "2026-03-07",
-      "lastSeen": "2026-09-13"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "ivan percara",
@@ -6549,7 +6629,7 @@
         "nuevo-car-show": "Fiat 600"
       },
       "firstSeen": "2026-06-20",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "dominguez joaquin",
@@ -6653,7 +6733,7 @@
         "nuevo-car-show": "Fiat Argo"
       },
       "firstSeen": "2026-08-14",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "joaquin rossotti",
@@ -6711,7 +6791,7 @@
         "nuevo-car-show": "Chevrolet Corsa"
       },
       "firstSeen": "2026-03-06",
-      "lastSeen": "2026-09-13"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "joaquin volpi",
@@ -6731,7 +6811,7 @@
         "nuevo-car-show": "Fiat Uno"
       },
       "firstSeen": "2026-03-06",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "borgobello joel",
@@ -6751,7 +6831,7 @@
         "nuevo-car-show": "Renault Clio"
       },
       "firstSeen": "2026-03-07",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "gassmann joel",
@@ -6877,7 +6957,7 @@
         "nuevo-car-show": "Chevrolet Corsa"
       },
       "firstSeen": "2026-06-20",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "jorge mase",
@@ -7037,7 +7117,7 @@
         "nuevo-car-show": "VW Up"
       },
       "firstSeen": "2026-03-07",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "iribarren jose",
@@ -7097,7 +7177,7 @@
         "nuevo-car-show": "VW Up"
       },
       "firstSeen": "2026-03-07",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "domessi jose luis",
@@ -7404,7 +7484,7 @@
         "nuevo-car-show": "Ford Falcon"
       },
       "firstSeen": "2026-04-18",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "cruz juan olmedo",
@@ -7484,7 +7564,7 @@
         "nuevo-car-show": "Fiat 600"
       },
       "firstSeen": "2026-08-14",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "gianre juan",
@@ -8111,7 +8191,7 @@
         "nuevo-car-show": "Ford Falcon"
       },
       "firstSeen": "2026-03-07",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "juan martinbianco pablo",
@@ -8150,7 +8230,7 @@
         "nuevo-car-show": "Chevrolet Corsa"
       },
       "firstSeen": "2026-03-07",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "juan pablo pastori",
@@ -8676,7 +8756,7 @@
         "nuevo-car-show": "Fiat Uno"
       },
       "firstSeen": "2026-09-12",
-      "lastSeen": "2026-09-13"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "leandro martinez",
@@ -8716,7 +8796,7 @@
         "nuevo-car-show": "Toyota Etios"
       },
       "firstSeen": "2026-03-07",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "leandro vietto",
@@ -8756,7 +8836,7 @@
         "nuevo-car-show": "Fiat 600"
       },
       "firstSeen": "2026-03-07",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "forte leonardo",
@@ -8901,13 +8981,13 @@
         "nuevo-car-show"
       ],
       "numbers": {
-        "nuevo-car-show": "16"
+        "nuevo-car-show": "69"
       },
       "teams": {
-        "nuevo-car-show": "Renault Clio"
+        "nuevo-car-show": "Fiat 600"
       },
       "firstSeen": "2026-09-12",
-      "lastSeen": "2026-10-04"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "lorenzo pardal",
@@ -8985,7 +9065,7 @@
         "nuevo-car-show": "Chevrolet Corsa"
       },
       "firstSeen": "2026-03-06",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "canteli lucas",
@@ -9050,7 +9130,7 @@
         "nuevo-car-show": "Fiat Uno"
       },
       "firstSeen": "2026-03-06",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "fornero lucas",
@@ -9128,7 +9208,7 @@
         "nuevo-car-show": "VW Up"
       },
       "firstSeen": "2026-06-20",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "lucas tedeschi",
@@ -9290,7 +9370,7 @@
         "nuevo-car-show": "VW Up"
       },
       "firstSeen": "2026-10-03",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "luciano pacciaroni",
@@ -9629,7 +9709,7 @@
         "nuevo-car-show": "Chevrolet Chevy"
       },
       "firstSeen": "2026-04-18",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "beraldi marcelo",
@@ -9793,7 +9873,7 @@
         "nuevo-car-show": "Renault Clio"
       },
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "castro marcos",
@@ -9857,7 +9937,7 @@
         "nuevo-car-show": "Ford Falcon"
       },
       "firstSeen": "2026-03-06",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "landa marcos",
@@ -9993,7 +10073,7 @@
         "nuevo-car-show": "Dodge"
       },
       "firstSeen": "2026-04-18",
-      "lastSeen": "2026-08-16"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "mariano morini",
@@ -10154,7 +10234,7 @@
         "nuevo-car-show": "Torino"
       },
       "firstSeen": "2026-03-07",
-      "lastSeen": "2026-04-19"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "mario rasso",
@@ -10278,7 +10358,7 @@
         "nuevo-car-show": "Fiat Uno Way"
       },
       "firstSeen": "2026-03-06",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "ibanez martin",
@@ -10468,7 +10548,7 @@
         "nuevo-car-show": "Fiat Uno Way"
       },
       "firstSeen": "2026-03-07",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "costas mateo",
@@ -10528,7 +10608,7 @@
         "nuevo-car-show": "Fiat 600"
       },
       "firstSeen": "2026-04-18",
-      "lastSeen": "2026-08-16"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "becher matias",
@@ -10762,7 +10842,7 @@
         "nuevo-car-show": "Fiat Uno"
       },
       "firstSeen": "2026-03-07",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "matias scoponi",
@@ -10802,7 +10882,7 @@
         "nuevo-car-show": "Chevrolet Chevy"
       },
       "firstSeen": "2026-03-07",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "etcheberry mauricio",
@@ -10944,7 +11024,7 @@
         "nuevo-car-show": "Ford Fairlane"
       },
       "firstSeen": "2026-03-07",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "arnaiz maximiliano",
@@ -11406,7 +11486,7 @@
         "nuevo-car-show": "Ford Falcon"
       },
       "firstSeen": "2026-03-06",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "iglesias nazareno",
@@ -11446,7 +11526,7 @@
         "nuevo-car-show": "Ford Falcon"
       },
       "firstSeen": "2026-08-14",
-      "lastSeen": "2026-08-16"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "cipollat nereo",
@@ -11466,7 +11546,7 @@
         "nuevo-car-show": "Fiat Uno"
       },
       "firstSeen": "2026-10-03",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "girolami nestor",
@@ -11595,7 +11675,7 @@
         "nuevo-car-show": "Fiat Uno"
       },
       "firstSeen": "2026-03-07",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "bonelli nicolas",
@@ -11635,7 +11715,7 @@
         "nuevo-car-show": "Ford Fiesta Kinetic"
       },
       "firstSeen": "2026-03-07",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "cotignola nicolas",
@@ -11924,7 +12004,7 @@
         "nuevo-car-show": "VW Up"
       },
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "nicolas posco",
@@ -11964,7 +12044,7 @@
         "nuevo-car-show": "Fiat Uno"
       },
       "firstSeen": "2026-03-07",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "nicolas rubino",
@@ -11984,7 +12064,7 @@
         "nuevo-car-show": "Ford Ka Viral"
       },
       "firstSeen": "2026-03-07",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "nicolas traut",
@@ -12265,7 +12345,7 @@
         "nuevo-car-show": "Fiat Uno"
       },
       "firstSeen": "2026-03-07",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "collazo pablo",
@@ -12343,7 +12423,7 @@
         "nuevo-car-show": "Fiat 600"
       },
       "firstSeen": "2026-03-07",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "lonati pablo",
@@ -12461,7 +12541,7 @@
         "nuevo-car-show": "Fiat 600"
       },
       "firstSeen": "2026-03-07",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "pablo vendrame",
@@ -12863,7 +12943,7 @@
         "nuevo-car-show": "Chevrolet Chevy"
       },
       "firstSeen": "2026-03-07",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "forzani roberto",
@@ -13059,7 +13139,7 @@
         "nuevo-car-show": "Fiat Uno"
       },
       "firstSeen": "2026-03-06",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "lugon rodrigo",
@@ -13157,7 +13237,7 @@
         "nuevo-car-show": "VW Up"
       },
       "firstSeen": "2026-03-06",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "exequiel ronga",
@@ -13349,7 +13429,7 @@
         "nuevo-car-show": "Ford Falcon"
       },
       "firstSeen": "2026-06-20",
-      "lastSeen": "2026-10-04"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "abad santiago",
@@ -13436,7 +13516,7 @@
         "nuevo-car-show": "Fiat 600"
       },
       "firstSeen": "2026-04-18",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "barovero santiago",
@@ -13923,7 +14003,7 @@
         "nuevo-car-show": "Fiat 600"
       },
       "firstSeen": "2026-04-03",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "landa sebastian",
@@ -14044,6 +14124,26 @@
       "lastSeen": "2026-09-06"
     },
     {
+      "key": "cheirano sergio",
+      "keys": [
+        "cheirano sergio"
+      ],
+      "slug": "sergio-cheirano",
+      "name": "Sergio Cheirano",
+      "aliases": [],
+      "series": [
+        "nuevo-car-show"
+      ],
+      "numbers": {
+        "nuevo-car-show": "14"
+      },
+      "teams": {
+        "nuevo-car-show": "VW Gol AB9"
+      },
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-06"
+    },
+    {
       "key": "fernandez sergio",
       "keys": [
         "fernandez sergio",
@@ -14123,7 +14223,7 @@
         "nuevo-car-show": "Fiat Uno Way"
       },
       "firstSeen": "2026-03-07",
-      "lastSeen": "2026-06-21"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "raparo sergio",
@@ -14204,7 +14304,7 @@
         "nuevo-car-show": "Fiat Uno"
       },
       "firstSeen": "2026-06-20",
-      "lastSeen": "2026-10-04"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "cagnolo stefano",
@@ -14285,7 +14385,7 @@
         "nuevo-car-show": "Chevrolet Corsa"
       },
       "firstSeen": "2026-03-06",
-      "lastSeen": "2026-11-29"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "martinez thiago",
@@ -14812,7 +14912,7 @@
         "nuevo-car-show": "Toyota Etios"
       },
       "firstSeen": "2026-03-07",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "folledo valentin",
@@ -14852,7 +14952,7 @@
         "nuevo-car-show": "Fiat Uno"
       },
       "firstSeen": "2026-08-14",
-      "lastSeen": "2026-08-16"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "toldo valentin",
@@ -14872,7 +14972,7 @@
         "nuevo-car-show": "Chevrolet Chevy"
       },
       "firstSeen": "2026-03-06",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "tomasini valentin",
@@ -14910,7 +15010,7 @@
         "nuevo-car-show": "Fiat Uno"
       },
       "firstSeen": "2026-04-18",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "valentin yankelevich",
@@ -15110,7 +15210,7 @@
         "nuevo-car-show": "Chevrolet Chevy"
       },
       "firstSeen": "2026-04-18",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "agostini d walter",
@@ -15190,7 +15290,7 @@
         "nuevo-car-show": "Fiat 600"
       },
       "firstSeen": "2026-06-20",
-      "lastSeen": "2026-08-16"
+      "lastSeen": "2026-12-06"
     },
     {
       "key": "signetto wily",

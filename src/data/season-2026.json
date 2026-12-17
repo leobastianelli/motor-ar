@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T19:20:27.948Z",
+  "generatedAt": "2026-12-17T15:37:17.791Z",
   "events": [
     {
       "id": "tcm-2026-1",
@@ -240805,6 +240805,5201 @@
       "source": "Jolpica-F1"
     },
     {
+      "id": "nuevo-car-show-2026-10",
+      "seriesId": "nuevo-car-show",
+      "round": 10,
+      "name": "Fecha 10 · Rafaela",
+      "circuit": {
+        "name": "Autódromo Ciudad de Rafaela",
+        "city": "Rafaela",
+        "country": "Argentina",
+        "flag": "AR",
+        "province": "Santa Fe"
+      },
+      "sessions": [
+        {
+          "id": "nuevo-car-show-2026-10-tc4000-ent1",
+          "classId": "tc4000",
+          "kind": "practica",
+          "name": "1° Entrenamiento TC 4000",
+          "start": "2026-12-05T08:30:00-03:00",
+          "timeKnown": true,
+          "timeStatus": "confirmed",
+          "timeSources": [
+            {
+              "name": "Nuevo Car Show (planilla de tiempos oficial)",
+              "url": "https://nuevocarshow.com.ar/wp-content/uploads/2026/12/4000-ENT1.pdf",
+              "start": "2026-12-05T08:30:00-03:00"
+            }
+          ],
+          "durationMin": 10,
+          "results": [
+            {
+              "pos": 1,
+              "number": "98",
+              "driver": "Juan Cruz Federici Di Palma",
+              "team": "Ford Falcon",
+              "gap": "1:15.850"
+            },
+            {
+              "pos": 2,
+              "number": "151",
+              "driver": "Agustín Arinci",
+              "team": "Chevrolet Chevy",
+              "gap": "+0.233"
+            },
+            {
+              "pos": 3,
+              "number": "9",
+              "driver": "Juan Pablo Main",
+              "team": "Ford Falcon",
+              "gap": "+0.338"
+            },
+            {
+              "pos": 4,
+              "number": "3",
+              "driver": "Mauricio Chiaverano",
+              "team": "Chevrolet Chevy",
+              "gap": "+0.481"
+            },
+            {
+              "pos": 5,
+              "number": "79",
+              "driver": "N. Gonzalez / F. Canciani",
+              "team": "Chevrolet Chevy",
+              "gap": "+0.651"
+            },
+            {
+              "pos": 6,
+              "number": "12",
+              "driver": "Walter Belich",
+              "team": "Chevrolet Chevy",
+              "gap": "+1.117"
+            },
+            {
+              "pos": 7,
+              "number": "40",
+              "driver": "Marcelo Belich",
+              "team": "Chevrolet Chevy",
+              "gap": "+1.600"
+            },
+            {
+              "pos": 8,
+              "number": "91",
+              "driver": "Mauro Perassi",
+              "team": "Ford Fairlane",
+              "gap": "+1.747"
+            },
+            {
+              "pos": 9,
+              "number": "74",
+              "driver": "Valentin Toldo",
+              "team": "Chevrolet Chevy",
+              "gap": "+1.895"
+            },
+            {
+              "pos": 10,
+              "number": "15",
+              "driver": "Canavesio / Beatini",
+              "team": "Torino",
+              "gap": "+2.503"
+            },
+            {
+              "pos": 11,
+              "number": "7",
+              "driver": "Mario Massonnat",
+              "team": "Torino",
+              "gap": "+2.809"
+            },
+            {
+              "pos": 12,
+              "number": "34",
+              "driver": "Nelson Frontalini",
+              "team": "Ford Falcon",
+              "gap": "+3.041"
+            },
+            {
+              "pos": 13,
+              "number": "30",
+              "driver": "Iván Pellegrini",
+              "team": "Ford Falcon",
+              "gap": "+3.542"
+            },
+            {
+              "pos": 14,
+              "number": "177",
+              "driver": "Sandro Ferretti",
+              "team": "Ford Falcon",
+              "gap": "+4.909"
+            },
+            {
+              "pos": 15,
+              "number": "115",
+              "driver": "Eduardo Segorich",
+              "team": "Chevrolet Chevy",
+              "gap": "+12.553"
+            },
+            {
+              "pos": 16,
+              "number": "31",
+              "driver": "Ezequiel Amori",
+              "team": "Ford Falcon",
+              "gap": "+47.613"
+            }
+          ],
+          "resultsSource": {
+            "name": "Nuevo Car Show · planillas de cronometraje",
+            "url": "https://nuevocarshow.com.ar/wp-content/uploads/2026/12/4000-ENT1.pdf"
+          }
+        },
+        {
+          "id": "nuevo-car-show-2026-10-clase2-ent1",
+          "classId": "clase2",
+          "kind": "practica",
+          "name": "1° Entrenamiento Clase 2",
+          "start": "2026-12-05T09:00:00-03:00",
+          "timeKnown": true,
+          "timeStatus": "confirmed",
+          "timeSources": [
+            {
+              "name": "Nuevo Car Show (planilla de tiempos oficial)",
+              "url": "https://nuevocarshow.com.ar/wp-content/uploads/2026/12/C2-ENT1.pdf",
+              "start": "2026-12-05T09:00:00-03:00"
+            }
+          ],
+          "durationMin": 10,
+          "results": [
+            {
+              "pos": 1,
+              "number": "13",
+              "driver": "Luca Marinucci",
+              "team": "Chevrolet Corsa",
+              "gap": "1:19.814"
+            },
+            {
+              "pos": 2,
+              "number": "90",
+              "driver": "Luciano Gonzalez",
+              "team": "VW Up",
+              "gap": "+0.293"
+            },
+            {
+              "pos": 3,
+              "number": "99",
+              "driver": "Fabián Mainero",
+              "team": "Ford Ka",
+              "gap": "+0.683"
+            },
+            {
+              "pos": 4,
+              "number": "293",
+              "driver": "Thiago Ferrari",
+              "team": "Chevrolet Corsa",
+              "gap": "+1.011"
+            },
+            {
+              "pos": 5,
+              "number": "4",
+              "driver": "Nicolás Gonzalez",
+              "team": "Fiat Uno Way",
+              "gap": "+1.135"
+            },
+            {
+              "pos": 6,
+              "number": "33",
+              "driver": "Juan Pablo Massello",
+              "team": "Chevrolet Corsa",
+              "gap": "+1.245"
+            },
+            {
+              "pos": 7,
+              "number": "20",
+              "driver": "Joaquín Trotti",
+              "team": "Chevrolet Corsa",
+              "gap": "+1.505"
+            },
+            {
+              "pos": 8,
+              "number": "60",
+              "driver": "Juan Francisco Luca",
+              "team": "VW Up",
+              "gap": "+1.771"
+            },
+            {
+              "pos": 9,
+              "number": "24",
+              "driver": "Catriel Herrera",
+              "team": "VW Up",
+              "gap": "+1.781"
+            },
+            {
+              "pos": 10,
+              "number": "48",
+              "driver": "Román Serra",
+              "team": "VW Up",
+              "gap": "+1.865"
+            },
+            {
+              "pos": 11,
+              "number": "42",
+              "driver": "Sergio Martínez",
+              "team": "Fiat Uno Way",
+              "gap": "+2.013"
+            },
+            {
+              "pos": 12,
+              "number": "59",
+              "driver": "Agustín Tita",
+              "team": "Fiat Uno Way",
+              "gap": "+3.445"
+            },
+            {
+              "pos": 13,
+              "number": "18",
+              "driver": "Jose Luis Costamagna",
+              "team": "VW Up",
+              "gap": "+3.989"
+            },
+            {
+              "pos": 14,
+              "number": "133",
+              "driver": "Nicolas Rubino",
+              "team": "Ford Ka Viral",
+              "gap": "+5.991"
+            },
+            {
+              "pos": 15,
+              "number": "193",
+              "driver": "Nicolás Pontoni",
+              "team": "VW Up",
+              "gap": "+10.313"
+            }
+          ],
+          "resultsSource": {
+            "name": "Nuevo Car Show · planillas de cronometraje",
+            "url": "https://nuevocarshow.com.ar/wp-content/uploads/2026/12/C2-ENT1.pdf"
+          }
+        },
+        {
+          "id": "nuevo-car-show-2026-10-clase3-ent1",
+          "classId": "clase3",
+          "kind": "practica",
+          "name": "1° Entrenamiento Clase 3",
+          "start": "2026-12-05T09:30:00-03:00",
+          "timeKnown": true,
+          "timeStatus": "confirmed",
+          "timeSources": [
+            {
+              "name": "Nuevo Car Show (planilla de tiempos oficial)",
+              "url": "https://nuevocarshow.com.ar/wp-content/uploads/2026/12/C3-ENT1.pdf",
+              "start": "2026-12-05T09:30:00-03:00"
+            }
+          ],
+          "durationMin": 10,
+          "results": [
+            {
+              "pos": 1,
+              "number": "66",
+              "driver": "Joel Borgobello",
+              "team": "Renault Clio",
+              "gap": "1:18.870"
+            },
+            {
+              "pos": 2,
+              "number": "5",
+              "driver": "Nicolás Bonello",
+              "team": "Ford Fiesta Kinetic",
+              "gap": "+0.154"
+            },
+            {
+              "pos": 3,
+              "number": "122",
+              "driver": "Joaquín Quinteros",
+              "team": "Fiat Argo",
+              "gap": "+0.348"
+            },
+            {
+              "pos": 4,
+              "number": "3",
+              "driver": "Valentin Balestrini",
+              "team": "Toyota Etios",
+              "gap": "+0.542"
+            },
+            {
+              "pos": 5,
+              "number": "110",
+              "driver": "Emiliano Urquiza",
+              "team": "Renault Clio",
+              "gap": "+0.682"
+            },
+            {
+              "pos": 6,
+              "number": "9",
+              "driver": "Damián Torresi",
+              "team": "VW Gol AB9",
+              "gap": "+0.807"
+            },
+            {
+              "pos": 7,
+              "number": "13",
+              "driver": "Leandro Rubino",
+              "team": "Toyota Etios",
+              "gap": "+0.860"
+            },
+            {
+              "pos": 8,
+              "number": "11",
+              "driver": "Andres Maugeri",
+              "team": "Toyota Etios",
+              "gap": "+1.465"
+            },
+            {
+              "pos": 9,
+              "number": "14",
+              "driver": "Sergio Cheirano",
+              "team": "VW Gol AB9",
+              "gap": "+3.343"
+            },
+            {
+              "pos": 10,
+              "number": "4",
+              "driver": "Franco Sanchez",
+              "team": "Renault Clio",
+              "gap": "+6.846"
+            }
+          ],
+          "resultsSource": {
+            "name": "Nuevo Car Show · planillas de cronometraje",
+            "url": "https://nuevocarshow.com.ar/wp-content/uploads/2026/12/C3-ENT1.pdf"
+          }
+        },
+        {
+          "id": "nuevo-car-show-2026-10-clase1-ent1",
+          "classId": "clase1",
+          "kind": "practica",
+          "name": "1° Entrenamiento Clase 1",
+          "start": "2026-12-05T09:45:00-03:00",
+          "timeKnown": true,
+          "timeStatus": "confirmed",
+          "timeSources": [
+            {
+              "name": "Nuevo Car Show (planilla de tiempos oficial)",
+              "url": "https://nuevocarshow.com.ar/wp-content/uploads/2026/12/C1-ENT1.pdf",
+              "start": "2026-12-05T09:45:00-03:00"
+            }
+          ],
+          "durationMin": 10,
+          "results": [
+            {
+              "pos": 1,
+              "number": "51",
+              "driver": "Valentín Vallarino",
+              "team": "Fiat Uno",
+              "gap": "1:22.701"
+            },
+            {
+              "pos": 2,
+              "number": "99",
+              "driver": "Franco Beatini",
+              "team": "Fiat Uno",
+              "gap": "+0.094"
+            },
+            {
+              "pos": 3,
+              "number": "25",
+              "driver": "Rodrigo Juarez",
+              "team": "Fiat Uno",
+              "gap": "+0.291"
+            },
+            {
+              "pos": 4,
+              "number": "81",
+              "driver": "Esteban Flores",
+              "team": "Fiat Uno",
+              "gap": "+0.309"
+            },
+            {
+              "pos": 5,
+              "number": "18",
+              "driver": "Nicolás Posebón",
+              "team": "Fiat Uno",
+              "gap": "+0.493"
+            },
+            {
+              "pos": 6,
+              "number": "3",
+              "driver": "Matías Scaglia",
+              "team": "Fiat Uno",
+              "gap": "+0.544"
+            },
+            {
+              "pos": 7,
+              "number": "49",
+              "driver": "Valentin Larrosa",
+              "team": "Fiat Uno",
+              "gap": "+0.565"
+            },
+            {
+              "pos": 8,
+              "number": "16",
+              "driver": "Claudio Caglieris",
+              "team": "Fiat Uno",
+              "gap": "+0.635"
+            },
+            {
+              "pos": 9,
+              "number": "12",
+              "driver": "Alfredo Geronimo Esterkin",
+              "team": "Fiat Uno",
+              "gap": "+0.710"
+            },
+            {
+              "pos": 10,
+              "number": "41",
+              "driver": "Facundo Garcia",
+              "team": "Fiat Uno",
+              "gap": "+0.899"
+            },
+            {
+              "pos": 11,
+              "number": "146",
+              "driver": "Gastón Daniele",
+              "team": "Fiat Uno",
+              "gap": "+1.052"
+            },
+            {
+              "pos": 12,
+              "number": "47",
+              "driver": "Pablo Cismondi",
+              "team": "Fiat Uno",
+              "gap": "+1.064"
+            },
+            {
+              "pos": 13,
+              "number": "20",
+              "driver": "Lucas Dalmazzo",
+              "team": "Fiat Uno",
+              "gap": "+1.366"
+            },
+            {
+              "pos": 14,
+              "number": "8",
+              "driver": "Fernando Sanchez",
+              "team": "Fiat Uno",
+              "gap": "+1.496"
+            },
+            {
+              "pos": 15,
+              "number": "93",
+              "driver": "Daniel Lapalma",
+              "team": "Fiat Uno",
+              "gap": "+1.533"
+            },
+            {
+              "pos": 16,
+              "number": "69",
+              "driver": "Fabricio Trotti",
+              "team": "Fiat Uno",
+              "gap": "+1.553"
+            },
+            {
+              "pos": 17,
+              "number": "36",
+              "driver": "Alejandro Batalla",
+              "team": "Fiat Uno",
+              "gap": "+1.730"
+            },
+            {
+              "pos": 18,
+              "number": "349",
+              "driver": "Francisco Frigeri",
+              "team": "Fiat Uno",
+              "gap": "+2.126"
+            },
+            {
+              "pos": 19,
+              "number": "82",
+              "driver": "Guillermo Diez",
+              "team": "Fiat Uno",
+              "gap": "+2.481"
+            },
+            {
+              "pos": 20,
+              "number": "179",
+              "driver": "Alan Rademaker",
+              "team": "Fiat Uno",
+              "gap": "+2.629"
+            },
+            {
+              "pos": 21,
+              "number": "111",
+              "driver": "Bruno Capriotti",
+              "team": "Fiat Uno",
+              "gap": "+2.991"
+            },
+            {
+              "pos": 22,
+              "number": "87",
+              "driver": "Leandro Marconi",
+              "team": "Fiat Uno",
+              "gap": "+3.962"
+            },
+            {
+              "pos": 23,
+              "number": "68",
+              "driver": "Nicolás Benito",
+              "team": "Fiat Uno",
+              "gap": "+9.358"
+            }
+          ],
+          "resultsSource": {
+            "name": "Nuevo Car Show · planillas de cronometraje",
+            "url": "https://nuevocarshow.com.ar/wp-content/uploads/2026/12/C1-ENT1.pdf"
+          }
+        },
+        {
+          "id": "nuevo-car-show-2026-10-fiat600-ent1",
+          "classId": "fiat600",
+          "kind": "practica",
+          "name": "1° Entrenamiento Fiat 600",
+          "start": "2026-12-05T10:15:00-03:00",
+          "timeKnown": true,
+          "timeStatus": "confirmed",
+          "timeSources": [
+            {
+              "name": "Nuevo Car Show (planilla de tiempos oficial)",
+              "url": "https://nuevocarshow.com.ar/wp-content/uploads/2026/12/600-ENT1.pdf",
+              "start": "2026-12-05T10:15:00-03:00"
+            }
+          ],
+          "durationMin": 10,
+          "results": [
+            {
+              "pos": 1,
+              "number": "2",
+              "driver": "Santiago Ballesio",
+              "team": "Fiat 600",
+              "gap": "1:25.029"
+            },
+            {
+              "pos": 2,
+              "number": "4",
+              "driver": "Pablo Tedeschi",
+              "team": "Fiat 600",
+              "gap": "+0.639"
+            },
+            {
+              "pos": 3,
+              "number": "56",
+              "driver": "Sebastián Grosso",
+              "team": "Fiat 600",
+              "gap": "+1.713"
+            },
+            {
+              "pos": 4,
+              "number": "71",
+              "driver": "Leonardo Arévalo",
+              "team": "Fiat 600",
+              "gap": "+2.286"
+            },
+            {
+              "pos": 5,
+              "number": "14",
+              "driver": "Joaquín Del Pino",
+              "team": "Fiat 600",
+              "gap": "+2.936"
+            },
+            {
+              "pos": 6,
+              "number": "79",
+              "driver": "Wilfredo Rossi",
+              "team": "Fiat 600",
+              "gap": "+3.052"
+            },
+            {
+              "pos": 7,
+              "number": "6",
+              "driver": "Alejandro Saucedo",
+              "team": "Fiat 600",
+              "gap": "+4.539"
+            },
+            {
+              "pos": 8,
+              "number": "69",
+              "driver": "Lisandro Masia",
+              "team": "Fiat 600",
+              "gap": "+13.689"
+            },
+            {
+              "pos": 9,
+              "status": "Sin tiempo",
+              "number": "54",
+              "driver": "Juan Emilio Guazzeroni",
+              "team": "Fiat 600",
+              "gap": ""
+            }
+          ],
+          "resultsSource": {
+            "name": "Nuevo Car Show · planillas de cronometraje",
+            "url": "https://nuevocarshow.com.ar/wp-content/uploads/2026/12/600-ENT1.pdf"
+          }
+        },
+        {
+          "id": "nuevo-car-show-2026-10-tc4000-ent2",
+          "classId": "tc4000",
+          "kind": "practica",
+          "name": "2° Entrenamiento TC 4000",
+          "start": "2026-12-05T10:30:00-03:00",
+          "timeKnown": true,
+          "timeStatus": "confirmed",
+          "timeSources": [
+            {
+              "name": "Nuevo Car Show (planilla de tiempos oficial)",
+              "url": "https://nuevocarshow.com.ar/wp-content/uploads/2026/12/4000-ENT2.pdf",
+              "start": "2026-12-05T10:30:00-03:00"
+            }
+          ],
+          "durationMin": 10,
+          "results": [
+            {
+              "pos": 1,
+              "number": "98",
+              "driver": "Juan Cruz Federici Di Palma",
+              "team": "Ford Falcon",
+              "gap": "1:15.606"
+            },
+            {
+              "pos": 2,
+              "number": "79",
+              "driver": "Fabio Canciani",
+              "team": "Chevrolet Chevy",
+              "gap": "+0.434"
+            },
+            {
+              "pos": 3,
+              "number": "3",
+              "driver": "Mauricio Chiaverano",
+              "team": "Chevrolet Chevy",
+              "gap": "+0.491"
+            },
+            {
+              "pos": 4,
+              "number": "9",
+              "driver": "Juan Pablo Main",
+              "team": "Ford Falcon",
+              "gap": "+0.779"
+            },
+            {
+              "pos": 5,
+              "number": "151",
+              "driver": "Agustín Arinci",
+              "team": "Chevrolet Chevy",
+              "gap": "+0.804"
+            },
+            {
+              "pos": 6,
+              "number": "12",
+              "driver": "Walter Belich",
+              "team": "Chevrolet Chevy",
+              "gap": "+1.107"
+            },
+            {
+              "pos": 7,
+              "number": "40",
+              "driver": "Marcelo Belich",
+              "team": "Chevrolet Chevy",
+              "gap": "+1.230"
+            },
+            {
+              "pos": 8,
+              "number": "34",
+              "driver": "Nelson Frontalini",
+              "team": "Ford Falcon",
+              "gap": "+1.504"
+            },
+            {
+              "pos": 9,
+              "number": "74",
+              "driver": "Valentin Toldo",
+              "team": "Chevrolet Chevy",
+              "gap": "+1.666"
+            },
+            {
+              "pos": 10,
+              "number": "7",
+              "driver": "Mario Massonnat",
+              "team": "Torino",
+              "gap": "+1.718"
+            },
+            {
+              "pos": 11,
+              "number": "15",
+              "driver": "Adrian Canavesio",
+              "team": "Torino",
+              "gap": "+2.469"
+            },
+            {
+              "pos": 12,
+              "number": "115",
+              "driver": "Eduardo Segorich",
+              "team": "Chevrolet Chevy",
+              "gap": "+2.580"
+            },
+            {
+              "pos": 13,
+              "number": "30",
+              "driver": "Iván Pellegrini",
+              "team": "Ford Falcon",
+              "gap": "+2.666"
+            },
+            {
+              "pos": 14,
+              "number": "177",
+              "driver": "Sandro Ferretti",
+              "team": "Ford Falcon",
+              "gap": "+3.949"
+            },
+            {
+              "pos": 15,
+              "number": "91",
+              "driver": "Mauro Perassi",
+              "team": "Ford Fairlane",
+              "gap": "+22.205"
+            }
+          ],
+          "resultsSource": {
+            "name": "Nuevo Car Show · planillas de cronometraje",
+            "url": "https://nuevocarshow.com.ar/wp-content/uploads/2026/12/4000-ENT2.pdf"
+          }
+        },
+        {
+          "id": "nuevo-car-show-2026-10-clase2-ent2",
+          "classId": "clase2",
+          "kind": "practica",
+          "name": "2° Entrenamiento Clase 2",
+          "start": "2026-12-05T11:00:00-03:00",
+          "timeKnown": true,
+          "timeStatus": "confirmed",
+          "timeSources": [
+            {
+              "name": "Nuevo Car Show (planilla de tiempos oficial)",
+              "url": "https://nuevocarshow.com.ar/wp-content/uploads/2026/12/C2-ENT2.pdf",
+              "start": "2026-12-05T11:00:00-03:00"
+            }
+          ],
+          "durationMin": 10,
+          "results": [
+            {
+              "pos": 1,
+              "number": "13",
+              "driver": "Luca Marinucci",
+              "team": "Chevrolet Corsa",
+              "gap": "1:19.800"
+            },
+            {
+              "pos": 2,
+              "number": "99",
+              "driver": "Fabián Mainero",
+              "team": "Ford Ka",
+              "gap": "+0.009"
+            },
+            {
+              "pos": 3,
+              "number": "90",
+              "driver": "Luciano Gonzalez",
+              "team": "VW Up",
+              "gap": "+0.317"
+            },
+            {
+              "pos": 4,
+              "number": "4",
+              "driver": "Nicolás Gonzalez",
+              "team": "Fiat Uno Way",
+              "gap": "+0.330"
+            },
+            {
+              "pos": 5,
+              "number": "18",
+              "driver": "Jose Luis Costamagna",
+              "team": "VW Up",
+              "gap": "+0.537"
+            },
+            {
+              "pos": 6,
+              "number": "33",
+              "driver": "Juan Pablo Massello",
+              "team": "Chevrolet Corsa",
+              "gap": "+0.690"
+            },
+            {
+              "pos": 7,
+              "number": "60",
+              "driver": "Juan Francisco Luca",
+              "team": "VW Up",
+              "gap": "+0.743"
+            },
+            {
+              "pos": 8,
+              "number": "293",
+              "driver": "Thiago Ferrari",
+              "team": "Chevrolet Corsa",
+              "gap": "+0.824"
+            },
+            {
+              "pos": 9,
+              "number": "20",
+              "driver": "Joaquín Trotti",
+              "team": "Chevrolet Corsa",
+              "gap": "+0.889"
+            },
+            {
+              "pos": 10,
+              "number": "193",
+              "driver": "Nicolás Pontoni",
+              "team": "VW Up",
+              "gap": "+1.112"
+            },
+            {
+              "pos": 11,
+              "number": "133",
+              "driver": "Nicolas Rubino",
+              "team": "Ford Ka Viral",
+              "gap": "+1.262"
+            },
+            {
+              "pos": 12,
+              "number": "7",
+              "driver": "Alejandro Minem",
+              "team": "Fiat Uno Way",
+              "gap": "+1.384"
+            },
+            {
+              "pos": 13,
+              "number": "48",
+              "driver": "Román Serra",
+              "team": "VW Up",
+              "gap": "+1.437"
+            },
+            {
+              "pos": 14,
+              "number": "59",
+              "driver": "Agustín Tita",
+              "team": "Fiat Uno Way",
+              "gap": "+1.511"
+            },
+            {
+              "pos": 15,
+              "number": "24",
+              "driver": "Catriel Herrera",
+              "team": "VW Up",
+              "gap": "+1.756"
+            },
+            {
+              "pos": 16,
+              "number": "42",
+              "driver": "Sergio Martínez",
+              "team": "Fiat Uno Way",
+              "gap": "+1.814"
+            }
+          ],
+          "resultsSource": {
+            "name": "Nuevo Car Show · planillas de cronometraje",
+            "url": "https://nuevocarshow.com.ar/wp-content/uploads/2026/12/C2-ENT2.pdf"
+          }
+        },
+        {
+          "id": "nuevo-car-show-2026-10-clase3-ent2",
+          "classId": "clase3",
+          "kind": "practica",
+          "name": "2° Entrenamiento Clase 3",
+          "start": "2026-12-05T11:30:00-03:00",
+          "timeKnown": true,
+          "timeStatus": "confirmed",
+          "timeSources": [
+            {
+              "name": "Nuevo Car Show (planilla de tiempos oficial)",
+              "url": "https://nuevocarshow.com.ar/wp-content/uploads/2026/12/C3-ENT2.pdf",
+              "start": "2026-12-05T11:30:00-03:00"
+            }
+          ],
+          "durationMin": 10,
+          "results": [
+            {
+              "pos": 1,
+              "number": "66",
+              "driver": "Joel Borgobello",
+              "team": "Renault Clio",
+              "gap": "1:18.620"
+            },
+            {
+              "pos": 2,
+              "number": "3",
+              "driver": "Valentin Balestrini",
+              "team": "Toyota Etios",
+              "gap": "+0.764"
+            },
+            {
+              "pos": 3,
+              "number": "4",
+              "driver": "Franco Sanchez",
+              "team": "Renault Clio",
+              "gap": "+1.180"
+            },
+            {
+              "pos": 4,
+              "number": "122",
+              "driver": "Joaquín Quinteros",
+              "team": "Fiat Argo",
+              "gap": "+1.264"
+            },
+            {
+              "pos": 5,
+              "number": "9",
+              "driver": "Damián Torresi",
+              "team": "VW Gol AB9",
+              "gap": "+1.335"
+            },
+            {
+              "pos": 6,
+              "number": "110",
+              "driver": "Emiliano Urquiza",
+              "team": "Renault Clio",
+              "gap": "+1.366"
+            },
+            {
+              "pos": 7,
+              "number": "5",
+              "driver": "Nicolás Bonello",
+              "team": "Ford Fiesta Kinetic",
+              "gap": "+1.655"
+            },
+            {
+              "pos": 8,
+              "number": "13",
+              "driver": "Leandro Rubino",
+              "team": "Toyota Etios",
+              "gap": "+1.870"
+            },
+            {
+              "pos": 9,
+              "number": "11",
+              "driver": "Andres Maugeri",
+              "team": "Toyota Etios",
+              "gap": "+2.022"
+            },
+            {
+              "pos": 10,
+              "number": "14",
+              "driver": "Sergio Cheirano",
+              "team": "VW Gol AB9",
+              "gap": "+5.092"
+            }
+          ],
+          "resultsSource": {
+            "name": "Nuevo Car Show · planillas de cronometraje",
+            "url": "https://nuevocarshow.com.ar/wp-content/uploads/2026/12/C3-ENT2.pdf"
+          }
+        },
+        {
+          "id": "nuevo-car-show-2026-10-clase1-ent2",
+          "classId": "clase1",
+          "kind": "practica",
+          "name": "2° Entrenamiento Clase 1",
+          "start": "2026-12-05T11:45:00-03:00",
+          "timeKnown": true,
+          "timeStatus": "confirmed",
+          "timeSources": [
+            {
+              "name": "Nuevo Car Show (planilla de tiempos oficial)",
+              "url": "https://nuevocarshow.com.ar/wp-content/uploads/2026/12/C1-ENT2.pdf",
+              "start": "2026-12-05T11:45:00-03:00"
+            }
+          ],
+          "durationMin": 10,
+          "results": [
+            {
+              "pos": 1,
+              "number": "68",
+              "driver": "Nicolás Benito",
+              "team": "Fiat Uno",
+              "gap": "1:22.374"
+            },
+            {
+              "pos": 2,
+              "number": "99",
+              "driver": "Franco Beatini",
+              "team": "Fiat Uno",
+              "gap": "+0.173"
+            },
+            {
+              "pos": 3,
+              "number": "3",
+              "driver": "Matías Scaglia",
+              "team": "Fiat Uno",
+              "gap": "+0.215"
+            },
+            {
+              "pos": 4,
+              "number": "81",
+              "driver": "Esteban Flores",
+              "team": "Fiat Uno",
+              "gap": "+0.403"
+            },
+            {
+              "pos": 5,
+              "number": "18",
+              "driver": "Nicolás Posebón",
+              "team": "Fiat Uno",
+              "gap": "+0.531"
+            },
+            {
+              "pos": 6,
+              "number": "146",
+              "driver": "Gastón Daniele",
+              "team": "Fiat Uno",
+              "gap": "+0.645"
+            },
+            {
+              "pos": 7,
+              "number": "12",
+              "driver": "Alfredo Geronimo Esterkin",
+              "team": "Fiat Uno",
+              "gap": "+0.815"
+            },
+            {
+              "pos": 8,
+              "number": "47",
+              "driver": "Pablo Cismondi",
+              "team": "Fiat Uno",
+              "gap": "+0.845"
+            },
+            {
+              "pos": 9,
+              "number": "16",
+              "driver": "Claudio Caglieris",
+              "team": "Fiat Uno",
+              "gap": "+0.934"
+            },
+            {
+              "pos": 10,
+              "number": "25",
+              "driver": "Rodrigo Juarez",
+              "team": "Fiat Uno",
+              "gap": "+0.950"
+            },
+            {
+              "pos": 11,
+              "number": "49",
+              "driver": "Valentin Larrosa",
+              "team": "Fiat Uno",
+              "gap": "+1.035"
+            },
+            {
+              "pos": 12,
+              "number": "20",
+              "driver": "Lucas Dalmazzo",
+              "team": "Fiat Uno",
+              "gap": "+1.060"
+            },
+            {
+              "pos": 13,
+              "number": "51",
+              "driver": "Valentín Vallarino",
+              "team": "Fiat Uno",
+              "gap": "+1.116"
+            },
+            {
+              "pos": 14,
+              "number": "36",
+              "driver": "Alejandro Batalla",
+              "team": "Fiat Uno",
+              "gap": "+1.322"
+            },
+            {
+              "pos": 15,
+              "number": "69",
+              "driver": "Fabricio Trotti",
+              "team": "Fiat Uno",
+              "gap": "+1.614"
+            },
+            {
+              "pos": 16,
+              "number": "93",
+              "driver": "Daniel Lapalma",
+              "team": "Fiat Uno",
+              "gap": "+1.670"
+            },
+            {
+              "pos": 17,
+              "number": "8",
+              "driver": "Fernando Sanchez",
+              "team": "Fiat Uno",
+              "gap": "+1.675"
+            },
+            {
+              "pos": 18,
+              "number": "349",
+              "driver": "Francisco Frigeri",
+              "team": "Fiat Uno",
+              "gap": "+2.114"
+            },
+            {
+              "pos": 19,
+              "number": "82",
+              "driver": "Guillermo Diez",
+              "team": "Fiat Uno",
+              "gap": "+2.248"
+            },
+            {
+              "pos": 20,
+              "number": "179",
+              "driver": "Alan Rademaker",
+              "team": "Fiat Uno",
+              "gap": "+2.425"
+            },
+            {
+              "pos": 21,
+              "number": "41",
+              "driver": "Facundo Garcia",
+              "team": "Fiat Uno",
+              "gap": "+2.429"
+            },
+            {
+              "pos": 22,
+              "number": "87",
+              "driver": "Leandro Marconi",
+              "team": "Fiat Uno",
+              "gap": "+2.989"
+            },
+            {
+              "pos": 23,
+              "number": "111",
+              "driver": "Bruno Capriotti",
+              "team": "Fiat Uno",
+              "gap": "+3.407"
+            }
+          ],
+          "resultsSource": {
+            "name": "Nuevo Car Show · planillas de cronometraje",
+            "url": "https://nuevocarshow.com.ar/wp-content/uploads/2026/12/C1-ENT2.pdf"
+          }
+        },
+        {
+          "id": "nuevo-car-show-2026-10-fiat600-ent2",
+          "classId": "fiat600",
+          "kind": "practica",
+          "name": "2° Entrenamiento Fiat 600",
+          "start": "2026-12-05T12:15:00-03:00",
+          "timeKnown": true,
+          "timeStatus": "confirmed",
+          "timeSources": [
+            {
+              "name": "Nuevo Car Show (planilla de tiempos oficial)",
+              "url": "https://nuevocarshow.com.ar/wp-content/uploads/2026/12/600-ENT2.pdf",
+              "start": "2026-12-05T12:15:00-03:00"
+            }
+          ],
+          "durationMin": 10,
+          "results": [
+            {
+              "pos": 1,
+              "number": "2",
+              "driver": "Santiago Ballesio",
+              "team": "Fiat 600",
+              "gap": "1:24.598"
+            },
+            {
+              "pos": 2,
+              "number": "4",
+              "driver": "Pablo Tedeschi",
+              "team": "Fiat 600",
+              "gap": "+0.923"
+            },
+            {
+              "pos": 3,
+              "number": "56",
+              "driver": "Sebastián Grosso",
+              "team": "Fiat 600",
+              "gap": "+1.576"
+            },
+            {
+              "pos": 4,
+              "number": "6",
+              "driver": "Alejandro Saucedo",
+              "team": "Fiat 600",
+              "gap": "+1.585"
+            },
+            {
+              "pos": 5,
+              "number": "14",
+              "driver": "Joaquín Del Pino",
+              "team": "Fiat 600",
+              "gap": "+2.379"
+            },
+            {
+              "pos": 6,
+              "number": "79",
+              "driver": "Wilfredo Rossi",
+              "team": "Fiat 600",
+              "gap": "+3.032"
+            },
+            {
+              "pos": 7,
+              "number": "69",
+              "driver": "Lisandro Masia",
+              "team": "Fiat 600",
+              "gap": "+3.761"
+            },
+            {
+              "pos": 8,
+              "number": "54",
+              "driver": "Juan Emilio Guazzeroni",
+              "team": "Fiat 600",
+              "gap": "+4.495"
+            },
+            {
+              "pos": 9,
+              "number": "53",
+              "driver": "Matias Balestro",
+              "team": "Fiat 600",
+              "gap": "+23.838"
+            },
+            {
+              "pos": 10,
+              "number": "71",
+              "driver": "Leonardo Arévalo",
+              "team": "Fiat 600",
+              "gap": "+54.722"
+            }
+          ],
+          "resultsSource": {
+            "name": "Nuevo Car Show · planillas de cronometraje",
+            "url": "https://nuevocarshow.com.ar/wp-content/uploads/2026/12/600-ENT2.pdf"
+          }
+        },
+        {
+          "id": "nuevo-car-show-2026-10-tc4000-clasi1",
+          "classId": "tc4000",
+          "kind": "clasificacion",
+          "name": "1ª Clasificación TC 4000",
+          "start": "2026-12-05T12:30:00-03:00",
+          "timeKnown": true,
+          "timeStatus": "confirmed",
+          "timeSources": [
+            {
+              "name": "Nuevo Car Show (planilla de tiempos oficial)",
+              "url": "https://nuevocarshow.com.ar/wp-content/uploads/2026/12/4000-CLASIFICACION-1.pdf",
+              "start": "2026-12-05T12:30:00-03:00"
+            }
+          ],
+          "durationMin": 10,
+          "results": [
+            {
+              "pos": 1,
+              "number": "98",
+              "driver": "Juan Cruz Federici Di Palma",
+              "team": "Ford Falcon",
+              "gap": "1:15.477"
+            },
+            {
+              "pos": 2,
+              "number": "9",
+              "driver": "Juan Pablo Main",
+              "team": "Ford Falcon",
+              "gap": "+0.064"
+            },
+            {
+              "pos": 3,
+              "number": "91",
+              "driver": "Mauro Perassi",
+              "team": "Ford Fairlane",
+              "gap": "+0.167"
+            },
+            {
+              "pos": 4,
+              "number": "12",
+              "driver": "Walter Belich",
+              "team": "Chevrolet Chevy",
+              "gap": "+0.319"
+            },
+            {
+              "pos": 5,
+              "number": "79",
+              "driver": "Fabio Canciani",
+              "team": "Chevrolet Chevy",
+              "gap": "+0.545"
+            },
+            {
+              "pos": 6,
+              "number": "74",
+              "driver": "Valentin Toldo",
+              "team": "Chevrolet Chevy",
+              "gap": "+0.725"
+            },
+            {
+              "pos": 7,
+              "number": "151",
+              "driver": "Agustín Arinci",
+              "team": "Chevrolet Chevy",
+              "gap": "+1.309"
+            },
+            {
+              "pos": 8,
+              "number": "34",
+              "driver": "Nelson Frontalini",
+              "team": "Ford Falcon",
+              "gap": "+1.389"
+            },
+            {
+              "pos": 9,
+              "number": "15",
+              "driver": "Adrian Canavesio",
+              "team": "Torino",
+              "gap": "+1.637"
+            },
+            {
+              "pos": 10,
+              "number": "40",
+              "driver": "Marcelo Belich",
+              "team": "Chevrolet Chevy",
+              "gap": "+2.086"
+            },
+            {
+              "pos": 11,
+              "number": "115",
+              "driver": "Eduardo Segorich",
+              "team": "Chevrolet Chevy",
+              "gap": "+2.544"
+            },
+            {
+              "pos": 12,
+              "number": "7",
+              "driver": "Mario Massonnat",
+              "team": "Torino",
+              "gap": "+2.660"
+            },
+            {
+              "pos": 13,
+              "number": "30",
+              "driver": "Iván Pellegrini",
+              "team": "Ford Falcon",
+              "gap": "+2.935"
+            },
+            {
+              "pos": 14,
+              "number": "177",
+              "driver": "Sandro Ferretti",
+              "team": "Ford Falcon",
+              "gap": "+4.331"
+            },
+            {
+              "pos": 15,
+              "number": "3",
+              "driver": "Mauricio Chiaverano",
+              "team": "Chevrolet Chevy",
+              "gap": "+23.677"
+            },
+            {
+              "pos": 16,
+              "number": "31",
+              "driver": "Ezequiel Amori",
+              "team": "Ford Falcon",
+              "gap": "+57.826"
+            }
+          ],
+          "resultsSource": {
+            "name": "Nuevo Car Show · planillas de cronometraje",
+            "url": "https://nuevocarshow.com.ar/wp-content/uploads/2026/12/4000-CLASIFICACION-1.pdf"
+          }
+        },
+        {
+          "id": "nuevo-car-show-2026-10-clase2-clasi1",
+          "classId": "clase2",
+          "kind": "clasificacion",
+          "name": "1ª Clasificación Clase 2",
+          "start": "2026-12-05T13:00:00-03:00",
+          "timeKnown": true,
+          "timeStatus": "confirmed",
+          "timeSources": [
+            {
+              "name": "Nuevo Car Show (planilla de tiempos oficial)",
+              "url": "https://nuevocarshow.com.ar/wp-content/uploads/2026/12/C2-CLASIFICACION-1.pdf",
+              "start": "2026-12-05T13:00:00-03:00"
+            }
+          ],
+          "durationMin": 10,
+          "results": [
+            {
+              "pos": 1,
+              "number": "293",
+              "driver": "Thiago Ferrari",
+              "team": "Chevrolet Corsa",
+              "gap": "1:19.291"
+            },
+            {
+              "pos": 2,
+              "number": "99",
+              "driver": "Fabián Mainero",
+              "team": "Ford Ka",
+              "gap": "+0.033"
+            },
+            {
+              "pos": 3,
+              "number": "13",
+              "driver": "Luca Marinucci",
+              "team": "Chevrolet Corsa",
+              "gap": "+0.038"
+            },
+            {
+              "pos": 4,
+              "number": "4",
+              "driver": "Nicolás Gonzalez",
+              "team": "Fiat Uno Way",
+              "gap": "+0.246"
+            },
+            {
+              "pos": 5,
+              "number": "18",
+              "driver": "Jose Luis Costamagna",
+              "team": "VW Up",
+              "gap": "+0.379"
+            },
+            {
+              "pos": 6,
+              "number": "193",
+              "driver": "Nicolás Pontoni",
+              "team": "VW Up",
+              "gap": "+0.621"
+            },
+            {
+              "pos": 7,
+              "number": "7",
+              "driver": "Alejandro Minem",
+              "team": "Fiat Uno Way",
+              "gap": "+0.690"
+            },
+            {
+              "pos": 8,
+              "number": "133",
+              "driver": "Nicolas Rubino",
+              "team": "Ford Ka Viral",
+              "gap": "+0.753"
+            },
+            {
+              "pos": 9,
+              "number": "90",
+              "driver": "Luciano Gonzalez",
+              "team": "VW Up",
+              "gap": "+0.785"
+            },
+            {
+              "pos": 10,
+              "number": "48",
+              "driver": "Román Serra",
+              "team": "VW Up",
+              "gap": "+1.369"
+            },
+            {
+              "pos": 11,
+              "number": "59",
+              "driver": "Agustín Tita",
+              "team": "Fiat Uno Way",
+              "gap": "+1.380"
+            },
+            {
+              "pos": 12,
+              "number": "60",
+              "driver": "Juan Francisco Luca",
+              "team": "VW Up",
+              "gap": "+1.565"
+            },
+            {
+              "pos": 13,
+              "number": "20",
+              "driver": "Joaquín Trotti",
+              "team": "Chevrolet Corsa",
+              "gap": "+2.129"
+            },
+            {
+              "pos": 14,
+              "number": "42",
+              "driver": "Sergio Martínez",
+              "team": "Fiat Uno Way",
+              "gap": "+2.388"
+            },
+            {
+              "pos": 15,
+              "number": "33",
+              "driver": "Juan Pablo Massello",
+              "team": "Chevrolet Corsa",
+              "gap": "+2.889"
+            },
+            {
+              "pos": 16,
+              "number": "24",
+              "driver": "Catriel Herrera",
+              "team": "VW Up",
+              "gap": "+3.043"
+            }
+          ],
+          "resultsSource": {
+            "name": "Nuevo Car Show · planillas de cronometraje",
+            "url": "https://nuevocarshow.com.ar/wp-content/uploads/2026/12/C2-CLASIFICACION-1.pdf"
+          }
+        },
+        {
+          "id": "nuevo-car-show-2026-10-clase3-clasi1",
+          "classId": "clase3",
+          "kind": "clasificacion",
+          "name": "1ª Clasificación Clase 3",
+          "start": "2026-12-05T13:30:00-03:00",
+          "timeKnown": true,
+          "timeStatus": "confirmed",
+          "timeSources": [
+            {
+              "name": "Nuevo Car Show (planilla de tiempos oficial)",
+              "url": "https://nuevocarshow.com.ar/wp-content/uploads/2026/12/C3-CLASIFICACION-1.pdf",
+              "start": "2026-12-05T13:30:00-03:00"
+            }
+          ],
+          "durationMin": 10,
+          "results": [
+            {
+              "pos": 1,
+              "number": "110",
+              "driver": "Emiliano Urquiza",
+              "team": "Renault Clio",
+              "gap": "1:18.022"
+            },
+            {
+              "pos": 2,
+              "number": "66",
+              "driver": "Joel Borgobello",
+              "team": "Renault Clio",
+              "gap": "+0.116"
+            },
+            {
+              "pos": 3,
+              "number": "4",
+              "driver": "Franco Sanchez",
+              "team": "Renault Clio",
+              "gap": "+0.137"
+            },
+            {
+              "pos": 4,
+              "number": "13",
+              "driver": "Leandro Rubino",
+              "team": "Toyota Etios",
+              "gap": "+0.203"
+            },
+            {
+              "pos": 5,
+              "number": "3",
+              "driver": "Valentin Balestrini",
+              "team": "Toyota Etios",
+              "gap": "+0.523"
+            },
+            {
+              "pos": 6,
+              "number": "122",
+              "driver": "Joaquín Quinteros",
+              "team": "Fiat Argo",
+              "gap": "+1.108"
+            },
+            {
+              "pos": 7,
+              "number": "11",
+              "driver": "Andres Maugeri",
+              "team": "Toyota Etios",
+              "gap": "+1.272"
+            },
+            {
+              "pos": 8,
+              "number": "5",
+              "driver": "Nicolás Bonello",
+              "team": "Ford Fiesta Kinetic",
+              "gap": "+1.459"
+            },
+            {
+              "pos": 9,
+              "number": "9",
+              "driver": "Damián Torresi",
+              "team": "VW Gol AB9",
+              "gap": "+2.300"
+            },
+            {
+              "pos": 10,
+              "number": "14",
+              "driver": "Sergio Cheirano",
+              "team": "VW Gol AB9",
+              "gap": "+4.317"
+            }
+          ],
+          "resultsSource": {
+            "name": "Nuevo Car Show · planillas de cronometraje",
+            "url": "https://nuevocarshow.com.ar/wp-content/uploads/2026/12/C3-CLASIFICACION-1.pdf"
+          }
+        },
+        {
+          "id": "nuevo-car-show-2026-10-clase1-clasi1",
+          "classId": "clase1",
+          "kind": "clasificacion",
+          "name": "1ª Clasificación Clase 1",
+          "start": "2026-12-05T13:45:00-03:00",
+          "timeKnown": true,
+          "timeStatus": "confirmed",
+          "timeSources": [
+            {
+              "name": "Nuevo Car Show (planilla de tiempos oficial)",
+              "url": "https://nuevocarshow.com.ar/wp-content/uploads/2026/12/C1-CLASIFICACION-1.pdf",
+              "start": "2026-12-05T13:45:00-03:00"
+            }
+          ],
+          "durationMin": 10,
+          "results": [
+            {
+              "pos": 1,
+              "number": "3",
+              "driver": "Matías Scaglia",
+              "team": "Fiat Uno",
+              "gap": "1:22.002"
+            },
+            {
+              "pos": 2,
+              "number": "68",
+              "driver": "Nicolás Benito",
+              "team": "Fiat Uno",
+              "gap": "+0.026"
+            },
+            {
+              "pos": 3,
+              "number": "99",
+              "driver": "Franco Beatini",
+              "team": "Fiat Uno",
+              "gap": "+0.045"
+            },
+            {
+              "pos": 4,
+              "number": "18",
+              "driver": "Nicolás Posebón",
+              "team": "Fiat Uno",
+              "gap": "+0.197"
+            },
+            {
+              "pos": 5,
+              "number": "81",
+              "driver": "Esteban Flores",
+              "team": "Fiat Uno",
+              "gap": "+0.366"
+            },
+            {
+              "pos": 6,
+              "number": "25",
+              "driver": "Rodrigo Juarez",
+              "team": "Fiat Uno",
+              "gap": "+0.431"
+            },
+            {
+              "pos": 7,
+              "number": "47",
+              "driver": "Pablo Cismondi",
+              "team": "Fiat Uno",
+              "gap": "+0.577"
+            },
+            {
+              "pos": 8,
+              "number": "16",
+              "driver": "Claudio Caglieris",
+              "team": "Fiat Uno",
+              "gap": "+0.755"
+            },
+            {
+              "pos": 9,
+              "number": "8",
+              "driver": "Fernando Sanchez",
+              "team": "Fiat Uno",
+              "gap": "+1.009"
+            },
+            {
+              "pos": 10,
+              "number": "49",
+              "driver": "Valentin Larrosa",
+              "team": "Fiat Uno",
+              "gap": "+1.089"
+            },
+            {
+              "pos": 11,
+              "number": "41",
+              "driver": "Facundo Garcia",
+              "team": "Fiat Uno",
+              "gap": "+1.107"
+            },
+            {
+              "pos": 12,
+              "number": "51",
+              "driver": "Valentín Vallarino",
+              "team": "Fiat Uno",
+              "gap": "+1.155"
+            },
+            {
+              "pos": 13,
+              "number": "12",
+              "driver": "Alfredo Geronimo Esterkin",
+              "team": "Fiat Uno",
+              "gap": "+1.416"
+            },
+            {
+              "pos": 14,
+              "number": "69",
+              "driver": "Fabricio Trotti",
+              "team": "Fiat Uno",
+              "gap": "+1.517"
+            },
+            {
+              "pos": 15,
+              "number": "87",
+              "driver": "Leandro Marconi",
+              "team": "Fiat Uno",
+              "gap": "+1.699"
+            },
+            {
+              "pos": 16,
+              "number": "93",
+              "driver": "Daniel Lapalma",
+              "team": "Fiat Uno",
+              "gap": "+1.818"
+            },
+            {
+              "pos": 17,
+              "number": "36",
+              "driver": "Alejandro Batalla",
+              "team": "Fiat Uno",
+              "gap": "+1.839"
+            },
+            {
+              "pos": 18,
+              "number": "146",
+              "driver": "Gastón Daniele",
+              "team": "Fiat Uno",
+              "gap": "+1.853"
+            },
+            {
+              "pos": 19,
+              "number": "20",
+              "driver": "Lucas Dalmazzo",
+              "team": "Fiat Uno",
+              "gap": "+1.968"
+            },
+            {
+              "pos": 20,
+              "number": "82",
+              "driver": "Guillermo Diez",
+              "team": "Fiat Uno",
+              "gap": "+2.199"
+            },
+            {
+              "pos": 21,
+              "number": "179",
+              "driver": "Alan Rademaker",
+              "team": "Fiat Uno",
+              "gap": "+2.548"
+            },
+            {
+              "pos": 22,
+              "number": "111",
+              "driver": "Bruno Capriotti",
+              "team": "Fiat Uno",
+              "gap": "+2.970"
+            },
+            {
+              "pos": 23,
+              "status": "Sin tiempo",
+              "number": "349",
+              "driver": "Francisco Frigeri",
+              "team": "Fiat Uno",
+              "gap": ""
+            }
+          ],
+          "resultsSource": {
+            "name": "Nuevo Car Show · planillas de cronometraje",
+            "url": "https://nuevocarshow.com.ar/wp-content/uploads/2026/12/C1-CLASIFICACION-1.pdf"
+          }
+        },
+        {
+          "id": "nuevo-car-show-2026-10-clase1-clasi-general",
+          "classId": "clase1",
+          "kind": "clasificacion",
+          "name": "Clasificación general Clase 1",
+          "start": "2026-12-05T13:45:00-03:00",
+          "timeKnown": false,
+          "durationMin": 20,
+          "results": [
+            {
+              "pos": 1,
+              "number": "3",
+              "driver": "Matías Scaglia",
+              "team": "Fiat Uno",
+              "gap": "1:22.002"
+            },
+            {
+              "pos": 2,
+              "number": "68",
+              "driver": "Nicolás Benito",
+              "team": "Fiat Uno",
+              "gap": "+0.026"
+            },
+            {
+              "pos": 3,
+              "number": "99",
+              "driver": "Franco Beatini",
+              "team": "Fiat Uno",
+              "gap": "+0.045"
+            },
+            {
+              "pos": 4,
+              "number": "18",
+              "driver": "Nicolás Posebón",
+              "team": "Fiat Uno",
+              "gap": "+0.197"
+            },
+            {
+              "pos": 5,
+              "number": "81",
+              "driver": "Esteban Flores",
+              "team": "Fiat Uno",
+              "gap": "+0.366"
+            },
+            {
+              "pos": 6,
+              "number": "25",
+              "driver": "Rodrigo Juarez",
+              "team": "Fiat Uno",
+              "gap": "+0.431"
+            },
+            {
+              "pos": 7,
+              "number": "47",
+              "driver": "Pablo Cismondi",
+              "team": "Fiat Uno",
+              "gap": "+0.577"
+            },
+            {
+              "pos": 8,
+              "number": "273",
+              "driver": "Brian Massa",
+              "team": "Fiat Uno",
+              "gap": "+0.746"
+            },
+            {
+              "pos": 9,
+              "number": "16",
+              "driver": "Claudio Caglieris",
+              "team": "Fiat Uno",
+              "gap": "+0.755"
+            },
+            {
+              "pos": 10,
+              "number": "8",
+              "driver": "Fernando Sanchez",
+              "team": "Fiat Uno",
+              "gap": "+1.009"
+            },
+            {
+              "pos": 11,
+              "number": "311",
+              "driver": "Franco Bosio",
+              "team": "Fiat Uno",
+              "gap": "+1.085"
+            },
+            {
+              "pos": 12,
+              "number": "49",
+              "driver": "Valentin Larrosa",
+              "team": "Fiat Uno",
+              "gap": "+1.089"
+            },
+            {
+              "pos": 13,
+              "number": "41",
+              "driver": "Facundo Garcia",
+              "team": "Fiat Uno",
+              "gap": "+1.107"
+            },
+            {
+              "pos": 14,
+              "number": "51",
+              "driver": "Valentín Vallarino",
+              "team": "Fiat Uno",
+              "gap": "+1.155"
+            },
+            {
+              "pos": 15,
+              "number": "98",
+              "driver": "Nereo Cipollat",
+              "team": "Fiat Uno",
+              "gap": "+1.161"
+            },
+            {
+              "pos": 16,
+              "number": "22",
+              "driver": "Joaquín Volpi",
+              "team": "Fiat Uno",
+              "gap": "+1.259"
+            },
+            {
+              "pos": 17,
+              "number": "12",
+              "driver": "Alfredo Geronimo Esterkin",
+              "team": "Fiat Uno",
+              "gap": "+1.416"
+            },
+            {
+              "pos": 18,
+              "number": "69",
+              "driver": "Fabricio Trotti",
+              "team": "Fiat Uno",
+              "gap": "+1.517"
+            },
+            {
+              "pos": 19,
+              "number": "87",
+              "driver": "Leandro Marconi",
+              "team": "Fiat Uno",
+              "gap": "+1.699"
+            },
+            {
+              "pos": 20,
+              "number": "93",
+              "driver": "Daniel Lapalma",
+              "team": "Fiat Uno",
+              "gap": "+1.818"
+            },
+            {
+              "pos": 21,
+              "number": "36",
+              "driver": "Alejandro Batalla",
+              "team": "Fiat Uno",
+              "gap": "+1.839"
+            },
+            {
+              "pos": 22,
+              "number": "146",
+              "driver": "Gastón Daniele",
+              "team": "Fiat Uno",
+              "gap": "+1.853"
+            },
+            {
+              "pos": 23,
+              "number": "20",
+              "driver": "Lucas Dalmazzo",
+              "team": "Fiat Uno",
+              "gap": "+1.968"
+            },
+            {
+              "pos": 24,
+              "number": "82",
+              "driver": "Guillermo Diez",
+              "team": "Fiat Uno",
+              "gap": "+2.199"
+            },
+            {
+              "pos": 25,
+              "number": "27",
+              "driver": "Ignacio Vaira",
+              "team": "Fiat Uno",
+              "gap": "+2.215"
+            },
+            {
+              "pos": 26,
+              "number": "179",
+              "driver": "Alan Rademaker",
+              "team": "Fiat Uno",
+              "gap": "+2.548"
+            },
+            {
+              "pos": 27,
+              "number": "173",
+              "driver": "Simón Micol",
+              "team": "Fiat Uno",
+              "gap": "+2.810"
+            },
+            {
+              "pos": 28,
+              "number": "111",
+              "driver": "Bruno Capriotti",
+              "team": "Fiat Uno",
+              "gap": "+2.970"
+            },
+            {
+              "pos": 29,
+              "status": "Sin tiempo",
+              "number": "349",
+              "driver": "Francisco Frigeri",
+              "team": "Fiat Uno",
+              "gap": ""
+            }
+          ],
+          "resultsSource": {
+            "name": "Nuevo Car Show · planillas de cronometraje",
+            "url": "https://nuevocarshow.com.ar/wp-content/uploads/2026/12/C1-CLASIFICACION-GRAL.pdf"
+          }
+        },
+        {
+          "id": "nuevo-car-show-2026-10-fiat600-clasi1",
+          "classId": "fiat600",
+          "kind": "clasificacion",
+          "name": "1ª Clasificación Fiat 600",
+          "start": "2026-12-05T14:15:00-03:00",
+          "timeKnown": true,
+          "timeStatus": "confirmed",
+          "timeSources": [
+            {
+              "name": "Nuevo Car Show (planilla de tiempos oficial)",
+              "url": "https://nuevocarshow.com.ar/wp-content/uploads/2026/12/600-CLASIFICACION-1.pdf",
+              "start": "2026-12-05T14:15:00-03:00"
+            }
+          ],
+          "durationMin": 10,
+          "results": [
+            {
+              "pos": 1,
+              "number": "6",
+              "driver": "Alejandro Saucedo",
+              "team": "Fiat 600",
+              "gap": "1:25.095"
+            },
+            {
+              "pos": 2,
+              "number": "4",
+              "driver": "Pablo Tedeschi",
+              "team": "Fiat 600",
+              "gap": "+0.456"
+            },
+            {
+              "pos": 3,
+              "number": "2",
+              "driver": "Santiago Ballesio",
+              "team": "Fiat 600",
+              "gap": "+0.468"
+            },
+            {
+              "pos": 4,
+              "number": "56",
+              "driver": "Sebastián Grosso",
+              "team": "Fiat 600",
+              "gap": "+0.808"
+            },
+            {
+              "pos": 5,
+              "number": "71",
+              "driver": "Leonardo Arévalo",
+              "team": "Fiat 600",
+              "gap": "+1.070"
+            },
+            {
+              "pos": 6,
+              "number": "79",
+              "driver": "Wilfredo Rossi",
+              "team": "Fiat 600",
+              "gap": "+1.201"
+            },
+            {
+              "pos": 7,
+              "number": "53",
+              "driver": "Matias Balestro",
+              "team": "Fiat 600",
+              "gap": "+1.502"
+            },
+            {
+              "pos": 8,
+              "number": "14",
+              "driver": "Joaquín Del Pino",
+              "team": "Fiat 600",
+              "gap": "+1.568"
+            },
+            {
+              "pos": 9,
+              "number": "69",
+              "driver": "Lisandro Masia",
+              "team": "Fiat 600",
+              "gap": "+2.225"
+            },
+            {
+              "pos": 10,
+              "status": "Sin tiempo",
+              "number": "54",
+              "driver": "Juan Emilio Guazzeroni",
+              "team": "Fiat 600",
+              "gap": ""
+            }
+          ],
+          "resultsSource": {
+            "name": "Nuevo Car Show · planillas de cronometraje",
+            "url": "https://nuevocarshow.com.ar/wp-content/uploads/2026/12/600-CLASIFICACION-1.pdf"
+          }
+        },
+        {
+          "id": "nuevo-car-show-2026-10-tc4000-clasi2",
+          "classId": "tc4000",
+          "kind": "clasificacion",
+          "name": "2ª Clasificación TC 4000",
+          "start": "2026-12-05T14:30:00-03:00",
+          "timeKnown": true,
+          "timeStatus": "confirmed",
+          "timeSources": [
+            {
+              "name": "Nuevo Car Show (planilla de tiempos oficial)",
+              "url": "https://nuevocarshow.com.ar/wp-content/uploads/2026/12/4000-CLASIFICACION-2.pdf",
+              "start": "2026-12-05T14:30:00-03:00"
+            }
+          ],
+          "durationMin": 10,
+          "results": [
+            {
+              "pos": 1,
+              "number": "98",
+              "driver": "Juan Cruz Federici Di Palma",
+              "team": "Ford Falcon",
+              "gap": "1:15.195"
+            },
+            {
+              "pos": 2,
+              "number": "12",
+              "driver": "Walter Belich",
+              "team": "Chevrolet Chevy",
+              "gap": "+0.193"
+            },
+            {
+              "pos": 3,
+              "number": "91",
+              "driver": "Mauro Perassi",
+              "team": "Ford Fairlane",
+              "gap": "+0.270"
+            },
+            {
+              "pos": 4,
+              "number": "79",
+              "driver": "Fabio Canciani",
+              "team": "Chevrolet Chevy",
+              "gap": "+0.521"
+            },
+            {
+              "pos": 5,
+              "number": "3",
+              "driver": "Mauricio Chiaverano",
+              "team": "Chevrolet Chevy",
+              "gap": "+0.540"
+            },
+            {
+              "pos": 6,
+              "number": "9",
+              "driver": "Juan Pablo Main",
+              "team": "Ford Falcon",
+              "gap": "+0.616"
+            },
+            {
+              "pos": 7,
+              "number": "34",
+              "driver": "Nelson Frontalini",
+              "team": "Ford Falcon",
+              "gap": "+0.777"
+            },
+            {
+              "pos": 8,
+              "number": "151",
+              "driver": "Agustín Arinci",
+              "team": "Chevrolet Chevy",
+              "gap": "+1.014"
+            },
+            {
+              "pos": 9,
+              "number": "40",
+              "driver": "Marcelo Belich",
+              "team": "Chevrolet Chevy",
+              "gap": "+1.141"
+            },
+            {
+              "pos": 10,
+              "number": "74",
+              "driver": "Valentin Toldo",
+              "team": "Chevrolet Chevy",
+              "gap": "+1.254"
+            },
+            {
+              "pos": 11,
+              "number": "15",
+              "driver": "Adrian Canavesio",
+              "team": "Torino",
+              "gap": "+2.029"
+            },
+            {
+              "pos": 12,
+              "number": "115",
+              "driver": "Eduardo Segorich",
+              "team": "Chevrolet Chevy",
+              "gap": "+2.237"
+            },
+            {
+              "pos": 13,
+              "number": "30",
+              "driver": "Iván Pellegrini",
+              "team": "Ford Falcon",
+              "gap": "+2.778"
+            },
+            {
+              "pos": 14,
+              "number": "7",
+              "driver": "Mario Massonnat",
+              "team": "Torino",
+              "gap": "+2.935"
+            },
+            {
+              "pos": 15,
+              "number": "177",
+              "driver": "Sandro Ferretti",
+              "team": "Ford Falcon",
+              "gap": "+4.549"
+            },
+            {
+              "pos": 16,
+              "number": "31",
+              "driver": "Ezequiel Amori",
+              "team": "Ford Falcon",
+              "gap": "+11.973"
+            }
+          ],
+          "resultsSource": {
+            "name": "Nuevo Car Show · planillas de cronometraje",
+            "url": "https://nuevocarshow.com.ar/wp-content/uploads/2026/12/4000-CLASIFICACION-2.pdf"
+          }
+        },
+        {
+          "id": "nuevo-car-show-2026-10-tc4000-clasi-general",
+          "classId": "tc4000",
+          "kind": "clasificacion",
+          "name": "Clasificación general TC 4000",
+          "start": "2026-12-05T14:30:00-03:00",
+          "timeKnown": false,
+          "durationMin": 20,
+          "results": [
+            {
+              "pos": 1,
+              "number": "98",
+              "driver": "Juan Cruz Federici Di Palma",
+              "team": "Ford Falcon",
+              "gap": "1:15.195"
+            },
+            {
+              "pos": 2,
+              "number": "55",
+              "driver": "Marcos Karlen",
+              "team": "Ford Falcon",
+              "gap": "+0.174"
+            },
+            {
+              "pos": 3,
+              "number": "12",
+              "driver": "Walter Belich",
+              "team": "Chevrolet Chevy",
+              "gap": "+0.193"
+            },
+            {
+              "pos": 4,
+              "number": "91",
+              "driver": "Mauro Perassi",
+              "team": "Ford Fairlane",
+              "gap": "+0.270"
+            },
+            {
+              "pos": 5,
+              "number": "9",
+              "driver": "Juan Pablo Main",
+              "team": "Ford Falcon",
+              "gap": "+0.346"
+            },
+            {
+              "pos": 6,
+              "number": "1",
+              "driver": "Brian Yacob",
+              "team": "Ford Falcon",
+              "gap": "+0.376"
+            },
+            {
+              "pos": 7,
+              "number": "79",
+              "driver": "Fabio Canciani",
+              "team": "Chevrolet Chevy",
+              "gap": "+0.521"
+            },
+            {
+              "pos": 8,
+              "number": "3",
+              "driver": "Mauricio Chiaverano",
+              "team": "Chevrolet Chevy",
+              "gap": "+0.540"
+            },
+            {
+              "pos": 9,
+              "number": "34",
+              "driver": "Nelson Frontalini",
+              "team": "Ford Falcon",
+              "gap": "+0.777"
+            },
+            {
+              "pos": 10,
+              "number": "5",
+              "driver": "Roberto Carlos Main",
+              "team": "Chevrolet Chevy",
+              "gap": "+0.827"
+            },
+            {
+              "pos": 11,
+              "number": "74",
+              "driver": "Valentin Toldo",
+              "team": "Chevrolet Chevy",
+              "gap": "+1.007"
+            },
+            {
+              "pos": 12,
+              "number": "151",
+              "driver": "Agustín Arinci",
+              "team": "Chevrolet Chevy",
+              "gap": "+1.014"
+            },
+            {
+              "pos": 13,
+              "number": "40",
+              "driver": "Marcelo Belich",
+              "team": "Chevrolet Chevy",
+              "gap": "+1.141"
+            },
+            {
+              "pos": 14,
+              "number": "311",
+              "driver": "Franco Bosio",
+              "team": "Chevrolet Chevy",
+              "gap": "+1.341"
+            },
+            {
+              "pos": 15,
+              "number": "33",
+              "driver": "Nahuel Pizzi",
+              "team": "Ford Falcon",
+              "gap": "+1.347"
+            },
+            {
+              "pos": 16,
+              "number": "15",
+              "driver": "Adrian Canavesio",
+              "team": "Torino",
+              "gap": "+1.919"
+            },
+            {
+              "pos": 17,
+              "number": "115",
+              "driver": "Eduardo Segorich",
+              "team": "Chevrolet Chevy",
+              "gap": "+2.237"
+            },
+            {
+              "pos": 18,
+              "number": "30",
+              "driver": "Iván Pellegrini",
+              "team": "Ford Falcon",
+              "gap": "+2.778"
+            },
+            {
+              "pos": 19,
+              "number": "10",
+              "driver": "Mariano Moine",
+              "team": "Dodge",
+              "gap": "+2.803"
+            },
+            {
+              "pos": 20,
+              "number": "7",
+              "driver": "Mario Massonnat",
+              "team": "Torino",
+              "gap": "+2.935"
+            },
+            {
+              "pos": 21,
+              "number": "177",
+              "driver": "Sandro Ferretti",
+              "team": "Ford Falcon",
+              "gap": "+4.549"
+            },
+            {
+              "pos": 22,
+              "number": "31",
+              "driver": "Ezequiel Amori",
+              "team": "Ford Falcon",
+              "gap": "+11.973"
+            }
+          ],
+          "resultsSource": {
+            "name": "Nuevo Car Show · planillas de cronometraje",
+            "url": "https://nuevocarshow.com.ar/wp-content/uploads/2026/12/4000-CLASIFICACION-GRAL.pdf"
+          }
+        },
+        {
+          "id": "nuevo-car-show-2026-10-clase2-clasi2",
+          "classId": "clase2",
+          "kind": "clasificacion",
+          "name": "2ª Clasificación Clase 2",
+          "start": "2026-12-05T15:00:00-03:00",
+          "timeKnown": true,
+          "timeStatus": "confirmed",
+          "timeSources": [
+            {
+              "name": "Nuevo Car Show (planilla de tiempos oficial)",
+              "url": "https://nuevocarshow.com.ar/wp-content/uploads/2026/12/C2-CLASIFICACION-2.pdf",
+              "start": "2026-12-05T15:00:00-03:00"
+            }
+          ],
+          "durationMin": 10,
+          "results": [
+            {
+              "pos": 1,
+              "number": "99",
+              "driver": "Fabián Mainero",
+              "team": "Ford Ka",
+              "gap": "1:18.533"
+            },
+            {
+              "pos": 2,
+              "number": "193",
+              "driver": "Nicolás Pontoni",
+              "team": "VW Up",
+              "gap": "+0.970"
+            },
+            {
+              "pos": 3,
+              "number": "7",
+              "driver": "Alejandro Minem",
+              "team": "Fiat Uno Way",
+              "gap": "+1.596"
+            },
+            {
+              "pos": 4,
+              "number": "60",
+              "driver": "Juan Francisco Luca",
+              "team": "VW Up",
+              "gap": "+1.697"
+            },
+            {
+              "pos": 5,
+              "number": "48",
+              "driver": "Román Serra",
+              "team": "VW Up",
+              "gap": "+1.833"
+            },
+            {
+              "pos": 6,
+              "number": "59",
+              "driver": "Agustín Tita",
+              "team": "Fiat Uno Way",
+              "gap": "+1.984"
+            },
+            {
+              "pos": 7,
+              "number": "20",
+              "driver": "Joaquín Trotti",
+              "team": "Chevrolet Corsa",
+              "gap": "+2.223"
+            },
+            {
+              "pos": 8,
+              "number": "42",
+              "driver": "Sergio Martínez",
+              "team": "Fiat Uno Way",
+              "gap": "+3.203"
+            },
+            {
+              "pos": 9,
+              "number": "24",
+              "driver": "Catriel Herrera",
+              "team": "VW Up",
+              "gap": "+5.338"
+            },
+            {
+              "pos": 10,
+              "number": "33",
+              "driver": "Juan Pablo Massello",
+              "team": "Chevrolet Corsa",
+              "gap": "+5.774"
+            },
+            {
+              "pos": 11,
+              "number": "13",
+              "driver": "Luca Marinucci",
+              "team": "Chevrolet Corsa",
+              "gap": "+5.882"
+            },
+            {
+              "pos": 12,
+              "number": "133",
+              "driver": "Nicolas Rubino",
+              "team": "Ford Ka Viral",
+              "gap": "+12.896"
+            },
+            {
+              "pos": 13,
+              "number": "90",
+              "driver": "Luciano Gonzalez",
+              "team": "VW Up",
+              "gap": "+37.551"
+            },
+            {
+              "pos": 14,
+              "positionText": "NE",
+              "status": "No largó",
+              "number": "4",
+              "driver": "Nicolás Gonzalez",
+              "team": "Fiat Uno Way",
+              "gap": ""
+            },
+            {
+              "pos": 15,
+              "positionText": "EX",
+              "status": "Excluido",
+              "number": "18",
+              "driver": "Jose Luis Costamagna",
+              "team": "VW Up",
+              "gap": ""
+            },
+            {
+              "pos": 16,
+              "positionText": "EX",
+              "status": "Excluido",
+              "number": "293",
+              "driver": "Thiago Ferrari",
+              "team": "Chevrolet Corsa",
+              "gap": ""
+            }
+          ],
+          "resultsSource": {
+            "name": "Nuevo Car Show · planillas de cronometraje",
+            "url": "https://nuevocarshow.com.ar/wp-content/uploads/2026/12/C2-CLASIFICACION-2.pdf"
+          }
+        },
+        {
+          "id": "nuevo-car-show-2026-10-clase2-clasi-general",
+          "classId": "clase2",
+          "kind": "clasificacion",
+          "name": "Clasificación general Clase 2",
+          "start": "2026-12-05T15:00:00-03:00",
+          "timeKnown": false,
+          "durationMin": 20,
+          "results": [
+            {
+              "pos": 1,
+              "number": "99",
+              "driver": "Fabián Mainero",
+              "team": "Ford Ka",
+              "gap": "1:18.533"
+            },
+            {
+              "pos": 2,
+              "number": "293",
+              "driver": "Thiago Ferrari",
+              "team": "Chevrolet Corsa",
+              "gap": "+0.758"
+            },
+            {
+              "pos": 3,
+              "number": "123",
+              "driver": "Ignacio Nieto",
+              "team": "Fiat Uno Way",
+              "gap": "+0.773"
+            },
+            {
+              "pos": 4,
+              "number": "13",
+              "driver": "Luca Marinucci",
+              "team": "Chevrolet Corsa",
+              "gap": "+0.796"
+            },
+            {
+              "pos": 5,
+              "number": "81",
+              "driver": "Martin Garino",
+              "team": "Fiat Uno Way",
+              "gap": "+0.920"
+            },
+            {
+              "pos": 6,
+              "number": "193",
+              "driver": "Nicolás Pontoni",
+              "team": "VW Up",
+              "gap": "+0.970"
+            },
+            {
+              "pos": 7,
+              "number": "4",
+              "driver": "Nicolás Gonzalez",
+              "team": "Fiat Uno Way",
+              "gap": "+1.004"
+            },
+            {
+              "pos": 8,
+              "number": "57",
+              "driver": "Mateo Carrera",
+              "team": "Fiat Uno Way",
+              "gap": "+1.015"
+            },
+            {
+              "pos": 9,
+              "number": "101",
+              "driver": "Jose Herrero",
+              "team": "VW Up",
+              "gap": "+1.028"
+            },
+            {
+              "pos": 10,
+              "number": "18",
+              "driver": "Jose Luis Costamagna",
+              "team": "VW Up",
+              "gap": "+1.137"
+            },
+            {
+              "pos": 11,
+              "number": "3",
+              "driver": "Jorge Loizate",
+              "team": "Chevrolet Corsa",
+              "gap": "+1.153"
+            },
+            {
+              "pos": 12,
+              "number": "7",
+              "driver": "Alejandro Minem",
+              "team": "Fiat Uno Way",
+              "gap": "+1.448"
+            },
+            {
+              "pos": 13,
+              "number": "155",
+              "driver": "Lucas Pinczuk",
+              "team": "VW Up",
+              "gap": "+1.465"
+            },
+            {
+              "pos": 14,
+              "number": "133",
+              "driver": "Nicolas Rubino",
+              "team": "Ford Ka Viral",
+              "gap": "+1.511"
+            },
+            {
+              "pos": 15,
+              "number": "90",
+              "driver": "Luciano Gonzalez",
+              "team": "VW Up",
+              "gap": "+1.543"
+            },
+            {
+              "pos": 16,
+              "number": "1",
+              "driver": "Franco Melli",
+              "team": "Chevrolet Corsa",
+              "gap": "+1.691"
+            },
+            {
+              "pos": 17,
+              "number": "60",
+              "driver": "Juan Francisco Luca",
+              "team": "VW Up",
+              "gap": "+1.697"
+            },
+            {
+              "pos": 18,
+              "number": "48",
+              "driver": "Román Serra",
+              "team": "VW Up",
+              "gap": "+1.833"
+            },
+            {
+              "pos": 19,
+              "number": "93",
+              "driver": "Hernán Pastor",
+              "team": "VW Up",
+              "gap": "+1.910"
+            },
+            {
+              "pos": 20,
+              "number": "59",
+              "driver": "Agustín Tita",
+              "team": "Fiat Uno Way",
+              "gap": "+1.984"
+            },
+            {
+              "pos": 21,
+              "number": "237",
+              "driver": "Alvaro Guzman",
+              "team": "VW Up",
+              "gap": "+2.025"
+            },
+            {
+              "pos": 22,
+              "number": "20",
+              "driver": "Joaquín Trotti",
+              "team": "Chevrolet Corsa",
+              "gap": "+2.223"
+            },
+            {
+              "pos": 23,
+              "number": "42",
+              "driver": "Sergio Martínez",
+              "team": "Fiat Uno Way",
+              "gap": "+3.146"
+            },
+            {
+              "pos": 24,
+              "number": "33",
+              "driver": "Juan Pablo Massello",
+              "team": "Chevrolet Corsa",
+              "gap": "+3.647"
+            },
+            {
+              "pos": 25,
+              "number": "24",
+              "driver": "Catriel Herrera",
+              "team": "VW Up",
+              "gap": "+3.801"
+            }
+          ],
+          "resultsSource": {
+            "name": "Nuevo Car Show · planillas de cronometraje",
+            "url": "https://nuevocarshow.com.ar/wp-content/uploads/2026/12/C2-CLASIFICACION-GRAL.pdf"
+          }
+        },
+        {
+          "id": "nuevo-car-show-2026-10-clase3-clasi2",
+          "classId": "clase3",
+          "kind": "clasificacion",
+          "name": "2ª Clasificación Clase 3",
+          "start": "2026-12-05T15:30:00-03:00",
+          "timeKnown": true,
+          "timeStatus": "confirmed",
+          "timeSources": [
+            {
+              "name": "Nuevo Car Show (planilla de tiempos oficial)",
+              "url": "https://nuevocarshow.com.ar/wp-content/uploads/2026/12/C3-CLASIFICACION-2.pdf",
+              "start": "2026-12-05T15:30:00-03:00"
+            }
+          ],
+          "durationMin": 10,
+          "results": [
+            {
+              "pos": 1,
+              "number": "14",
+              "driver": "Sergio Cheirano",
+              "team": "VW Gol AB9",
+              "gap": "1:40.283"
+            },
+            {
+              "pos": 2,
+              "number": "66",
+              "driver": "Joel Borgobello",
+              "team": "Renault Clio",
+              "gap": "+15.690"
+            },
+            {
+              "pos": 3,
+              "number": "9",
+              "driver": "Damián Torresi",
+              "team": "VW Gol AB9",
+              "gap": "+26.185"
+            },
+            {
+              "pos": 4,
+              "positionText": "NE",
+              "status": "No largó",
+              "number": "110",
+              "driver": "Emiliano Urquiza",
+              "team": "Renault Clio",
+              "gap": ""
+            },
+            {
+              "pos": 5,
+              "positionText": "NE",
+              "status": "No largó",
+              "number": "11",
+              "driver": "Andres Maugeri",
+              "team": "Toyota Etios",
+              "gap": ""
+            },
+            {
+              "pos": 6,
+              "positionText": "NE",
+              "status": "No largó",
+              "number": "3",
+              "driver": "Valentin Balestrini",
+              "team": "Toyota Etios",
+              "gap": ""
+            },
+            {
+              "pos": 7,
+              "positionText": "NE",
+              "status": "No largó",
+              "number": "4",
+              "driver": "Franco Sanchez",
+              "team": "Renault Clio",
+              "gap": ""
+            },
+            {
+              "pos": 8,
+              "positionText": "NE",
+              "status": "No largó",
+              "number": "5",
+              "driver": "Nicolás Bonello",
+              "team": "Ford Fiesta Kinetic",
+              "gap": ""
+            },
+            {
+              "pos": 9,
+              "positionText": "NE",
+              "status": "No largó",
+              "number": "13",
+              "driver": "Leandro Rubino",
+              "team": "Toyota Etios",
+              "gap": ""
+            },
+            {
+              "pos": 10,
+              "positionText": "NE",
+              "status": "No largó",
+              "number": "122",
+              "driver": "Joaquín Quinteros",
+              "team": "Fiat Argo",
+              "gap": ""
+            }
+          ],
+          "resultsSource": {
+            "name": "Nuevo Car Show · planillas de cronometraje",
+            "url": "https://nuevocarshow.com.ar/wp-content/uploads/2026/12/C3-CLASIFICACION-2.pdf"
+          }
+        },
+        {
+          "id": "nuevo-car-show-2026-10-clase3-clasi-general",
+          "classId": "clase3",
+          "kind": "clasificacion",
+          "name": "Clasificación general Clase 3",
+          "start": "2026-12-05T15:30:00-03:00",
+          "timeKnown": false,
+          "durationMin": 20,
+          "results": [
+            {
+              "pos": 1,
+              "number": "110",
+              "driver": "Emiliano Urquiza",
+              "team": "Renault Clio",
+              "gap": "1:18.022"
+            },
+            {
+              "pos": 2,
+              "number": "77",
+              "driver": "Andrés Cief",
+              "team": "Renault Clio",
+              "gap": "+0.021"
+            },
+            {
+              "pos": 3,
+              "number": "66",
+              "driver": "Joel Borgobello",
+              "team": "Renault Clio",
+              "gap": "+0.116"
+            },
+            {
+              "pos": 4,
+              "number": "4",
+              "driver": "Franco Sanchez",
+              "team": "Renault Clio",
+              "gap": "+0.137"
+            },
+            {
+              "pos": 5,
+              "number": "13",
+              "driver": "Leandro Rubino",
+              "team": "Toyota Etios",
+              "gap": "+0.203"
+            },
+            {
+              "pos": 6,
+              "number": "3",
+              "driver": "Valentin Balestrini",
+              "team": "Toyota Etios",
+              "gap": "+0.523"
+            },
+            {
+              "pos": 7,
+              "number": "122",
+              "driver": "Joaquín Quinteros",
+              "team": "Fiat Argo",
+              "gap": "+1.108"
+            },
+            {
+              "pos": 8,
+              "number": "11",
+              "driver": "Andres Maugeri",
+              "team": "Toyota Etios",
+              "gap": "+1.272"
+            },
+            {
+              "pos": 9,
+              "number": "5",
+              "driver": "Nicolás Bonello",
+              "team": "Ford Fiesta Kinetic",
+              "gap": "+1.459"
+            },
+            {
+              "pos": 10,
+              "number": "9",
+              "driver": "Damián Torresi",
+              "team": "VW Gol AB9",
+              "gap": "+2.300"
+            },
+            {
+              "pos": 11,
+              "number": "14",
+              "driver": "Sergio Cheirano",
+              "team": "VW Gol AB9",
+              "gap": "+4.317"
+            },
+            {
+              "pos": 12,
+              "number": "12",
+              "driver": "Marcos Bobbio",
+              "team": "Renault Clio",
+              "gap": "+13.473"
+            }
+          ],
+          "resultsSource": {
+            "name": "Nuevo Car Show · planillas de cronometraje",
+            "url": "https://nuevocarshow.com.ar/wp-content/uploads/2026/12/C3-CLASIFICACION-GRAL.pdf"
+          }
+        },
+        {
+          "id": "nuevo-car-show-2026-10-fiat600-clasi2",
+          "classId": "fiat600",
+          "kind": "clasificacion",
+          "name": "2ª Clasificación Fiat 600",
+          "start": "2026-12-05T16:15:00-03:00",
+          "timeKnown": true,
+          "timeStatus": "confirmed",
+          "timeSources": [
+            {
+              "name": "Nuevo Car Show (planilla de tiempos oficial)",
+              "url": "https://nuevocarshow.com.ar/wp-content/uploads/2026/12/600-CLASIFICACION-2.pdf",
+              "start": "2026-12-05T16:15:00-03:00"
+            }
+          ],
+          "durationMin": 10,
+          "results": [
+            {
+              "pos": 1,
+              "number": "54",
+              "driver": "Juan Emilio Guazzeroni",
+              "team": "Fiat 600",
+              "gap": "1:39.905"
+            },
+            {
+              "pos": 2,
+              "positionText": "NE",
+              "status": "No largó",
+              "number": "2",
+              "driver": "Santiago Ballesio",
+              "team": "Fiat 600",
+              "gap": ""
+            },
+            {
+              "pos": 3,
+              "positionText": "NE",
+              "status": "No largó",
+              "number": "4",
+              "driver": "Pablo Tedeschi",
+              "team": "Fiat 600",
+              "gap": ""
+            },
+            {
+              "pos": 4,
+              "positionText": "NE",
+              "status": "No largó",
+              "number": "6",
+              "driver": "Alejandro Saucedo",
+              "team": "Fiat 600",
+              "gap": ""
+            },
+            {
+              "pos": 5,
+              "positionText": "NE",
+              "status": "No largó",
+              "number": "14",
+              "driver": "Joaquín Del Pino",
+              "team": "Fiat 600",
+              "gap": ""
+            },
+            {
+              "pos": 6,
+              "positionText": "NE",
+              "status": "No largó",
+              "number": "53",
+              "driver": "Matias Balestro",
+              "team": "Fiat 600",
+              "gap": ""
+            },
+            {
+              "pos": 7,
+              "positionText": "NE",
+              "status": "No largó",
+              "number": "56",
+              "driver": "Sebastián Grosso",
+              "team": "Fiat 600",
+              "gap": ""
+            },
+            {
+              "pos": 8,
+              "positionText": "NE",
+              "status": "No largó",
+              "number": "69",
+              "driver": "Lisandro Masia",
+              "team": "Fiat 600",
+              "gap": ""
+            },
+            {
+              "pos": 9,
+              "positionText": "NE",
+              "status": "No largó",
+              "number": "71",
+              "driver": "Leonardo Arévalo",
+              "team": "Fiat 600",
+              "gap": ""
+            },
+            {
+              "pos": 10,
+              "positionText": "NE",
+              "status": "No largó",
+              "number": "79",
+              "driver": "Wilfredo Rossi",
+              "team": "Fiat 600",
+              "gap": ""
+            }
+          ],
+          "resultsSource": {
+            "name": "Nuevo Car Show · planillas de cronometraje",
+            "url": "https://nuevocarshow.com.ar/wp-content/uploads/2026/12/600-CLASIFICACION-2.pdf"
+          }
+        },
+        {
+          "id": "nuevo-car-show-2026-10-fiat600-clasi-general",
+          "classId": "fiat600",
+          "kind": "clasificacion",
+          "name": "Clasificación general Fiat 600",
+          "start": "2026-12-05T16:15:00-03:00",
+          "timeKnown": false,
+          "durationMin": 20,
+          "results": [
+            {
+              "pos": 1,
+              "number": "6",
+              "driver": "Alejandro Saucedo",
+              "team": "Fiat 600",
+              "gap": "1:25.095"
+            },
+            {
+              "pos": 2,
+              "number": "4",
+              "driver": "Pablo Tedeschi",
+              "team": "Fiat 600",
+              "gap": "+0.456"
+            },
+            {
+              "pos": 3,
+              "number": "2",
+              "driver": "Santiago Ballesio",
+              "team": "Fiat 600",
+              "gap": "+0.468"
+            },
+            {
+              "pos": 4,
+              "number": "7",
+              "driver": "Pablo Gieco",
+              "team": "Fiat 600",
+              "gap": "+0.529"
+            },
+            {
+              "pos": 5,
+              "number": "56",
+              "driver": "Sebastián Grosso",
+              "team": "Fiat 600",
+              "gap": "+0.808"
+            },
+            {
+              "pos": 6,
+              "number": "71",
+              "driver": "Leonardo Arévalo",
+              "team": "Fiat 600",
+              "gap": "+1.070"
+            },
+            {
+              "pos": 7,
+              "number": "3",
+              "driver": "Alex Diego Weppler",
+              "team": "Fiat 600",
+              "gap": "+1.106"
+            },
+            {
+              "pos": 8,
+              "number": "79",
+              "driver": "Wilfredo Rossi",
+              "team": "Fiat 600",
+              "gap": "+1.201"
+            },
+            {
+              "pos": 9,
+              "number": "8",
+              "driver": "Dante Dotti",
+              "team": "Fiat 600",
+              "gap": "+1.296"
+            },
+            {
+              "pos": 10,
+              "number": "53",
+              "driver": "Matias Balestro",
+              "team": "Fiat 600",
+              "gap": "+1.502"
+            },
+            {
+              "pos": 11,
+              "number": "14",
+              "driver": "Joaquín Del Pino",
+              "team": "Fiat 600",
+              "gap": "+1.568"
+            },
+            {
+              "pos": 12,
+              "number": "69",
+              "driver": "Lisandro Masia",
+              "team": "Fiat 600",
+              "gap": "+2.225"
+            },
+            {
+              "pos": 13,
+              "number": "42",
+              "driver": "Hugo Pereyra",
+              "team": "Fiat 600",
+              "gap": "+7.282"
+            },
+            {
+              "pos": 14,
+              "number": "54",
+              "driver": "Juan Emilio Guazzeroni",
+              "team": "Fiat 600",
+              "gap": "+14.810"
+            },
+            {
+              "pos": 15,
+              "positionText": "NE",
+              "status": "No largó",
+              "number": "39",
+              "driver": "Diego Bernini",
+              "team": "Fiat 600",
+              "gap": ""
+            }
+          ],
+          "resultsSource": {
+            "name": "Nuevo Car Show · planillas de cronometraje",
+            "url": "https://nuevocarshow.com.ar/wp-content/uploads/2026/12/600-CLASIFICACION-GRAL.pdf"
+          }
+        },
+        {
+          "id": "nuevo-car-show-2026-10-tc4000-serie1",
+          "classId": "tc4000",
+          "kind": "serie",
+          "name": "1ª Serie TC 4000",
+          "start": "2026-12-05T16:30:00-03:00",
+          "timeKnown": true,
+          "timeStatus": "confirmed",
+          "timeSources": [
+            {
+              "name": "Nuevo Car Show (planilla de tiempos oficial)",
+              "url": "https://nuevocarshow.com.ar/wp-content/uploads/2026/12/4000-SERIE-1.pdf",
+              "start": "2026-12-05T16:30:00-03:00"
+            }
+          ],
+          "durationMin": 15,
+          "results": [
+            {
+              "pos": 1,
+              "number": "98",
+              "driver": "Juan Cruz Federici Di Palma",
+              "team": "Ford Falcon",
+              "gap": "10:04.623",
+              "laps": 5
+            },
+            {
+              "pos": 2,
+              "number": "12",
+              "driver": "Walter Belich",
+              "team": "Chevrolet Chevy",
+              "gap": "+0.664",
+              "laps": 5
+            },
+            {
+              "pos": 3,
+              "number": "79",
+              "driver": "Fabio Canciani",
+              "team": "Chevrolet Chevy",
+              "gap": "+0.895",
+              "laps": 5
+            },
+            {
+              "pos": 4,
+              "number": "40",
+              "driver": "Marcelo Belich",
+              "team": "Chevrolet Chevy",
+              "gap": "+2.848",
+              "laps": 5
+            },
+            {
+              "pos": 5,
+              "number": "74",
+              "driver": "Valentin Toldo",
+              "team": "Chevrolet Chevy",
+              "gap": "+3.640",
+              "laps": 5
+            },
+            {
+              "pos": 6,
+              "number": "7",
+              "driver": "Mario Massonnat",
+              "team": "Torino",
+              "gap": "+4.834",
+              "laps": 5
+            },
+            {
+              "pos": 7,
+              "number": "9",
+              "driver": "Juan Pablo Main",
+              "team": "Ford Falcon",
+              "gap": "+8.957",
+              "laps": 5
+            },
+            {
+              "pos": 8,
+              "number": "34",
+              "driver": "Nelson Frontalini",
+              "team": "Ford Falcon",
+              "gap": "+1 vuelta",
+              "laps": 4
+            },
+            {
+              "pos": 9,
+              "positionText": "NC",
+              "status": "No clasificado",
+              "number": "30",
+              "driver": "Iván Pellegrini",
+              "team": "Ford Falcon",
+              "gap": "+4 vueltas",
+              "laps": 1
+            },
+            {
+              "pos": 10,
+              "positionText": "NE",
+              "status": "No largó",
+              "number": "15",
+              "driver": "Adrian Canavesio",
+              "team": "Torino",
+              "gap": ""
+            },
+            {
+              "pos": 11,
+              "positionText": "NE",
+              "status": "No largó",
+              "number": "31",
+              "driver": "Ezequiel Amori",
+              "team": "Ford Falcon",
+              "gap": ""
+            }
+          ],
+          "resultsSource": {
+            "name": "Nuevo Car Show · planillas de cronometraje",
+            "url": "https://nuevocarshow.com.ar/wp-content/uploads/2026/12/4000-SERIE-1.pdf"
+          }
+        },
+        {
+          "id": "nuevo-car-show-2026-10-tc4000-serie2",
+          "classId": "tc4000",
+          "kind": "serie",
+          "name": "2ª Serie TC 4000",
+          "start": "2026-12-05T16:55:00-03:00",
+          "timeKnown": true,
+          "timeStatus": "confirmed",
+          "timeSources": [
+            {
+              "name": "Nuevo Car Show (planilla de tiempos oficial)",
+              "url": "https://nuevocarshow.com.ar/wp-content/uploads/2026/12/4000-SERIE-2.pdf",
+              "start": "2026-12-05T16:55:00-03:00"
+            }
+          ],
+          "durationMin": 15,
+          "results": [
+            {
+              "pos": 1,
+              "number": "1",
+              "driver": "Brian Yacob",
+              "team": "Ford Falcon",
+              "gap": "7:01.057",
+              "laps": 5
+            },
+            {
+              "pos": 2,
+              "number": "91",
+              "driver": "Mauro Perassi",
+              "team": "Ford Fairlane",
+              "gap": "+1.347",
+              "laps": 5
+            },
+            {
+              "pos": 3,
+              "number": "3",
+              "driver": "Mauricio Chiaverano",
+              "team": "Chevrolet Chevy",
+              "gap": "+7.666",
+              "laps": 5
+            },
+            {
+              "pos": 4,
+              "number": "311",
+              "driver": "Franco Bosio",
+              "team": "Chevrolet Chevy",
+              "gap": "+16.841",
+              "laps": 5
+            },
+            {
+              "pos": 5,
+              "number": "151",
+              "driver": "Agustín Arinci",
+              "team": "Chevrolet Chevy",
+              "gap": "+17.328",
+              "laps": 5
+            },
+            {
+              "pos": 6,
+              "number": "55",
+              "driver": "Marcos Karlen",
+              "team": "Ford Falcon",
+              "gap": "+28.432",
+              "laps": 5
+            },
+            {
+              "pos": 7,
+              "number": "33",
+              "driver": "Nahuel Pizzi",
+              "team": "Ford Falcon",
+              "gap": "+30.254",
+              "laps": 5
+            },
+            {
+              "pos": 8,
+              "number": "115",
+              "driver": "Eduardo Segorich",
+              "team": "Chevrolet Chevy",
+              "gap": "+31.958",
+              "laps": 5
+            },
+            {
+              "pos": 9,
+              "number": "10",
+              "driver": "Mariano Moine",
+              "team": "Dodge",
+              "gap": "+38.807",
+              "laps": 5
+            },
+            {
+              "pos": 10,
+              "positionText": "NC",
+              "status": "No clasificado",
+              "number": "5",
+              "driver": "Roberto Carlos Main",
+              "team": "Chevrolet Chevy",
+              "gap": "+3 vueltas",
+              "laps": 2
+            },
+            {
+              "pos": 11,
+              "positionText": "NE",
+              "status": "No largó",
+              "number": "177",
+              "driver": "Sandro Ferretti",
+              "team": "Ford Falcon",
+              "gap": ""
+            }
+          ],
+          "resultsSource": {
+            "name": "Nuevo Car Show · planillas de cronometraje",
+            "url": "https://nuevocarshow.com.ar/wp-content/uploads/2026/12/4000-SERIE-2.pdf"
+          }
+        },
+        {
+          "id": "nuevo-car-show-2026-10-clase2-serie1",
+          "classId": "clase2",
+          "kind": "serie",
+          "name": "1ª Serie Clase 2",
+          "start": "2026-12-05T17:20:00-03:00",
+          "timeKnown": true,
+          "timeStatus": "confirmed",
+          "timeSources": [
+            {
+              "name": "Nuevo Car Show (planilla de tiempos oficial)",
+              "url": "https://nuevocarshow.com.ar/wp-content/uploads/2026/12/C2-SERIE-1.pdf",
+              "start": "2026-12-05T17:20:00-03:00"
+            }
+          ],
+          "durationMin": 15,
+          "results": [
+            {
+              "pos": 1,
+              "number": "81",
+              "driver": "Martin Garino",
+              "team": "Fiat Uno Way",
+              "gap": "7:18.654",
+              "laps": 5
+            },
+            {
+              "pos": 2,
+              "number": "123",
+              "driver": "Ignacio Nieto",
+              "team": "Fiat Uno Way",
+              "gap": "+0.436",
+              "laps": 5
+            },
+            {
+              "pos": 3,
+              "number": "4",
+              "driver": "Nicolás Gonzalez",
+              "team": "Fiat Uno Way",
+              "gap": "+0.986",
+              "laps": 5
+            },
+            {
+              "pos": 4,
+              "number": "155",
+              "driver": "Lucas Pinczuk",
+              "team": "VW Up",
+              "gap": "+4.148",
+              "laps": 5
+            },
+            {
+              "pos": 5,
+              "number": "99",
+              "driver": "Fabián Mainero",
+              "team": "Ford Ka",
+              "gap": "+6.041",
+              "laps": 5
+            },
+            {
+              "pos": 6,
+              "number": "60",
+              "driver": "Juan Francisco Luca",
+              "team": "VW Up",
+              "gap": "+12.985",
+              "laps": 5
+            },
+            {
+              "pos": 7,
+              "number": "93",
+              "driver": "Hernán Pastor",
+              "team": "VW Up",
+              "gap": "+14.024",
+              "laps": 5
+            },
+            {
+              "pos": 8,
+              "number": "24",
+              "driver": "Catriel Herrera",
+              "team": "VW Up",
+              "gap": "+15.142",
+              "laps": 5
+            },
+            {
+              "pos": 9,
+              "number": "90",
+              "driver": "Luciano Gonzalez",
+              "team": "VW Up",
+              "gap": "+15.673",
+              "laps": 5
+            },
+            {
+              "pos": 10,
+              "number": "101",
+              "driver": "Jose Herrero",
+              "team": "VW Up",
+              "gap": "+19.831",
+              "laps": 5
+            },
+            {
+              "pos": 11,
+              "number": "42",
+              "driver": "Sergio Martínez",
+              "team": "Fiat Uno Way",
+              "gap": "+27.093",
+              "laps": 5
+            },
+            {
+              "pos": 12,
+              "number": "237",
+              "driver": "Alvaro Guzman",
+              "team": "VW Up",
+              "gap": "+27.735",
+              "laps": 5
+            },
+            {
+              "pos": 13,
+              "positionText": "NC",
+              "status": "No clasificado",
+              "number": "3",
+              "driver": "Jorge Loizate",
+              "team": "Chevrolet Corsa",
+              "gap": "+5 vueltas"
+            }
+          ],
+          "resultsSource": {
+            "name": "Nuevo Car Show · planillas de cronometraje",
+            "url": "https://nuevocarshow.com.ar/wp-content/uploads/2026/12/C2-SERIE-1.pdf"
+          }
+        },
+        {
+          "id": "nuevo-car-show-2026-10-clase2-serie2",
+          "classId": "clase2",
+          "kind": "serie",
+          "name": "2ª Serie Clase 2",
+          "start": "2026-12-05T17:45:00-03:00",
+          "timeKnown": true,
+          "timeStatus": "confirmed",
+          "timeSources": [
+            {
+              "name": "Nuevo Car Show (planilla de tiempos oficial)",
+              "url": "https://nuevocarshow.com.ar/wp-content/uploads/2026/12/C2-SERIE-2.pdf",
+              "start": "2026-12-05T17:45:00-03:00"
+            }
+          ],
+          "durationMin": 15,
+          "results": [
+            {
+              "pos": 1,
+              "number": "13",
+              "driver": "Luca Marinucci",
+              "team": "Chevrolet Corsa",
+              "gap": "7:16.097",
+              "laps": 5
+            },
+            {
+              "pos": 2,
+              "number": "293",
+              "driver": "Thiago Ferrari",
+              "team": "Chevrolet Corsa",
+              "gap": "+0.018",
+              "laps": 5
+            },
+            {
+              "pos": 3,
+              "number": "57",
+              "driver": "Mateo Carrera",
+              "team": "Fiat Uno Way",
+              "gap": "+2.486",
+              "laps": 5
+            },
+            {
+              "pos": 4,
+              "number": "193",
+              "driver": "Nicolás Pontoni",
+              "team": "VW Up",
+              "gap": "+8.130",
+              "laps": 5
+            },
+            {
+              "pos": 5,
+              "number": "1",
+              "driver": "Franco Melli",
+              "team": "Chevrolet Corsa",
+              "gap": "+8.191",
+              "laps": 5
+            },
+            {
+              "pos": 6,
+              "number": "33",
+              "driver": "Juan Pablo Massello",
+              "team": "Chevrolet Corsa",
+              "gap": "+8.549",
+              "laps": 5
+            },
+            {
+              "pos": 7,
+              "number": "20",
+              "driver": "Joaquín Trotti",
+              "team": "Chevrolet Corsa",
+              "gap": "+9.577",
+              "laps": 5
+            },
+            {
+              "pos": 8,
+              "number": "133",
+              "driver": "Nicolas Rubino",
+              "team": "Ford Ka Viral",
+              "gap": "+9.578",
+              "laps": 5
+            },
+            {
+              "pos": 9,
+              "number": "18",
+              "driver": "Jose Luis Costamagna",
+              "team": "VW Up",
+              "gap": "+11.124",
+              "laps": 5
+            },
+            {
+              "pos": 10,
+              "number": "48",
+              "driver": "Román Serra",
+              "team": "VW Up",
+              "gap": "+13.204",
+              "laps": 5
+            },
+            {
+              "pos": 11,
+              "number": "59",
+              "driver": "Agustín Tita",
+              "team": "Fiat Uno Way",
+              "gap": "+17.517",
+              "laps": 5
+            },
+            {
+              "pos": 12,
+              "number": "7",
+              "driver": "Alejandro Minem",
+              "team": "Fiat Uno Way",
+              "gap": "+2 vueltas",
+              "laps": 3
+            }
+          ],
+          "resultsSource": {
+            "name": "Nuevo Car Show · planillas de cronometraje",
+            "url": "https://nuevocarshow.com.ar/wp-content/uploads/2026/12/C2-SERIE-2.pdf"
+          }
+        },
+        {
+          "id": "nuevo-car-show-2026-10-clase3-serie1",
+          "classId": "clase3",
+          "kind": "serie",
+          "name": "Serie Clase 3",
+          "start": "2026-12-05T18:10:00-03:00",
+          "timeKnown": true,
+          "timeStatus": "confirmed",
+          "timeSources": [
+            {
+              "name": "Nuevo Car Show (planilla de tiempos oficial)",
+              "url": "https://nuevocarshow.com.ar/wp-content/uploads/2026/12/C3-SERIE.pdf",
+              "start": "2026-12-05T18:10:00-03:00"
+            }
+          ],
+          "durationMin": 15,
+          "results": [
+            {
+              "pos": 1,
+              "number": "4",
+              "driver": "Franco Sanchez",
+              "team": "Renault Clio",
+              "gap": "7:04.637",
+              "laps": 5
+            },
+            {
+              "pos": 2,
+              "number": "77",
+              "driver": "Andrés Cief",
+              "team": "Renault Clio",
+              "gap": "+1.839",
+              "laps": 5
+            },
+            {
+              "pos": 3,
+              "number": "110",
+              "driver": "Emiliano Urquiza",
+              "team": "Renault Clio",
+              "gap": "+2.156",
+              "laps": 5
+            },
+            {
+              "pos": 4,
+              "number": "66",
+              "driver": "Joel Borgobello",
+              "team": "Renault Clio",
+              "gap": "+2.377",
+              "laps": 5
+            },
+            {
+              "pos": 5,
+              "number": "5",
+              "driver": "Nicolás Bonello",
+              "team": "Ford Fiesta Kinetic",
+              "gap": "+4.398",
+              "laps": 5
+            },
+            {
+              "pos": 6,
+              "number": "12",
+              "driver": "Marcos Bobbio",
+              "team": "Renault Clio",
+              "gap": "+6.942",
+              "laps": 5
+            },
+            {
+              "pos": 7,
+              "number": "9",
+              "driver": "Damián Torresi",
+              "team": "VW Gol AB9",
+              "gap": "+7.072",
+              "laps": 5
+            },
+            {
+              "pos": 8,
+              "number": "11",
+              "driver": "Andres Maugeri",
+              "team": "Toyota Etios",
+              "gap": "+9.347",
+              "laps": 5
+            },
+            {
+              "pos": 9,
+              "number": "122",
+              "driver": "Joaquín Quinteros",
+              "team": "Fiat Argo",
+              "gap": "+9.540",
+              "laps": 5
+            },
+            {
+              "pos": 10,
+              "number": "3",
+              "driver": "Valentin Balestrini",
+              "team": "Toyota Etios",
+              "gap": "+9.797",
+              "laps": 5
+            },
+            {
+              "pos": 11,
+              "number": "14",
+              "driver": "Sergio Cheirano",
+              "team": "VW Gol AB9",
+              "gap": "+29.673",
+              "laps": 5
+            },
+            {
+              "pos": 12,
+              "number": "13",
+              "driver": "Leandro Rubino",
+              "team": "Toyota Etios",
+              "gap": "+2 vueltas",
+              "laps": 3
+            }
+          ],
+          "resultsSource": {
+            "name": "Nuevo Car Show · planillas de cronometraje",
+            "url": "https://nuevocarshow.com.ar/wp-content/uploads/2026/12/C3-SERIE.pdf"
+          }
+        },
+        {
+          "id": "nuevo-car-show-2026-10-fiat600-serie1",
+          "classId": "fiat600",
+          "kind": "serie",
+          "name": "Serie Fiat 600",
+          "start": "2026-12-06T08:25:00-03:00",
+          "timeKnown": true,
+          "timeStatus": "confirmed",
+          "timeSources": [
+            {
+              "name": "Nuevo Car Show (planilla de tiempos oficial)",
+              "url": "https://nuevocarshow.com.ar/wp-content/uploads/2026/12/600-SERIE.pdf",
+              "start": "2026-12-06T08:25:00-03:00"
+            }
+          ],
+          "durationMin": 15,
+          "results": [
+            {
+              "pos": 1,
+              "number": "4",
+              "driver": "Pablo Tedeschi",
+              "team": "Fiat 600",
+              "gap": "7:10.635",
+              "laps": 5
+            },
+            {
+              "pos": 2,
+              "number": "7",
+              "driver": "Pablo Gieco",
+              "team": "Fiat 600",
+              "gap": "+0.065",
+              "laps": 5
+            },
+            {
+              "pos": 3,
+              "number": "3",
+              "driver": "Alex Diego Weppler",
+              "team": "Fiat 600",
+              "gap": "+0.927",
+              "laps": 5
+            },
+            {
+              "pos": 4,
+              "number": "6",
+              "driver": "Alejandro Saucedo",
+              "team": "Fiat 600",
+              "gap": "+3.086",
+              "laps": 5
+            },
+            {
+              "pos": 5,
+              "number": "56",
+              "driver": "Sebastián Grosso",
+              "team": "Fiat 600",
+              "gap": "+4.725",
+              "laps": 5
+            },
+            {
+              "pos": 6,
+              "number": "2",
+              "driver": "Santiago Ballesio",
+              "team": "Fiat 600",
+              "gap": "+7.970",
+              "laps": 5
+            },
+            {
+              "pos": 7,
+              "number": "8",
+              "driver": "Dante Dotti",
+              "team": "Fiat 600",
+              "gap": "+10.147",
+              "laps": 5
+            },
+            {
+              "pos": 8,
+              "number": "79",
+              "driver": "Wilfredo Rossi",
+              "team": "Fiat 600",
+              "gap": "+10.201",
+              "laps": 5
+            },
+            {
+              "pos": 9,
+              "number": "54",
+              "driver": "Juan Emilio Guazzeroni",
+              "team": "Fiat 600",
+              "gap": "+10.616",
+              "laps": 5
+            },
+            {
+              "pos": 10,
+              "number": "69",
+              "driver": "Lisandro Masia",
+              "team": "Fiat 600",
+              "gap": "+15.170",
+              "laps": 5
+            },
+            {
+              "pos": 11,
+              "number": "14",
+              "driver": "Joaquín Del Pino",
+              "team": "Fiat 600",
+              "gap": "+15.449",
+              "laps": 5
+            },
+            {
+              "pos": 12,
+              "number": "53",
+              "driver": "Matias Balestro",
+              "team": "Fiat 600",
+              "gap": "+15.697",
+              "laps": 5
+            },
+            {
+              "pos": 13,
+              "number": "71",
+              "driver": "Leonardo Arévalo",
+              "team": "Fiat 600",
+              "gap": "+15.698",
+              "laps": 5
+            },
+            {
+              "pos": 14,
+              "number": "39",
+              "driver": "Diego Bernini",
+              "team": "Fiat 600",
+              "gap": "+29.311",
+              "laps": 5
+            },
+            {
+              "pos": 15,
+              "number": "42",
+              "driver": "Hugo Pereyra",
+              "team": "Fiat 600",
+              "gap": "+59.557",
+              "laps": 5
+            }
+          ],
+          "resultsSource": {
+            "name": "Nuevo Car Show · planillas de cronometraje",
+            "url": "https://nuevocarshow.com.ar/wp-content/uploads/2026/12/600-SERIE.pdf"
+          }
+        },
+        {
+          "id": "nuevo-car-show-2026-10-clase1-serie1",
+          "classId": "clase1",
+          "kind": "serie",
+          "name": "1ª Serie Clase 1",
+          "start": "2026-12-06T08:50:00-03:00",
+          "timeKnown": true,
+          "timeStatus": "confirmed",
+          "timeSources": [
+            {
+              "name": "Nuevo Car Show (planilla de tiempos oficial)",
+              "url": "https://nuevocarshow.com.ar/wp-content/uploads/2026/12/C1-SERIE-1.pdf",
+              "start": "2026-12-06T08:50:00-03:00"
+            }
+          ],
+          "durationMin": 15,
+          "results": [
+            {
+              "pos": 1,
+              "number": "99",
+              "driver": "Franco Beatini",
+              "team": "Fiat Uno",
+              "gap": "6:54.890",
+              "laps": 5
+            },
+            {
+              "pos": 2,
+              "number": "81",
+              "driver": "Esteban Flores",
+              "team": "Fiat Uno",
+              "gap": "+0.208",
+              "laps": 5
+            },
+            {
+              "pos": 3,
+              "number": "3",
+              "driver": "Matías Scaglia",
+              "team": "Fiat Uno",
+              "gap": "+0.763",
+              "laps": 5
+            },
+            {
+              "pos": 4,
+              "number": "16",
+              "driver": "Claudio Caglieris",
+              "team": "Fiat Uno",
+              "gap": "+0.960",
+              "laps": 5
+            },
+            {
+              "pos": 5,
+              "number": "47",
+              "driver": "Pablo Cismondi",
+              "team": "Fiat Uno",
+              "gap": "+2.690",
+              "laps": 5
+            },
+            {
+              "pos": 6,
+              "number": "98",
+              "driver": "Nereo Cipollat",
+              "team": "Fiat Uno",
+              "gap": "+3.600",
+              "laps": 5
+            },
+            {
+              "pos": 7,
+              "number": "12",
+              "driver": "Alfredo Geronimo Esterkin",
+              "team": "Fiat Uno",
+              "gap": "+4.238",
+              "laps": 5
+            },
+            {
+              "pos": 8,
+              "number": "311",
+              "driver": "Franco Bosio",
+              "team": "Fiat Uno",
+              "gap": "+4.746",
+              "laps": 5
+            },
+            {
+              "pos": 9,
+              "number": "41",
+              "driver": "Facundo Garcia",
+              "team": "Fiat Uno",
+              "gap": "+5.245",
+              "laps": 5
+            },
+            {
+              "pos": 10,
+              "number": "36",
+              "driver": "Alejandro Batalla",
+              "team": "Fiat Uno",
+              "gap": "+10.154",
+              "laps": 5
+            },
+            {
+              "pos": 11,
+              "number": "349",
+              "driver": "Francisco Frigeri",
+              "team": "Fiat Uno",
+              "gap": "+10.358",
+              "laps": 5
+            },
+            {
+              "pos": 12,
+              "number": "20",
+              "driver": "Lucas Dalmazzo",
+              "team": "Fiat Uno",
+              "gap": "+15.575",
+              "laps": 5
+            },
+            {
+              "pos": 13,
+              "number": "173",
+              "driver": "Simón Micol",
+              "team": "Fiat Uno",
+              "gap": "+19.353",
+              "laps": 5
+            },
+            {
+              "pos": 14,
+              "number": "27",
+              "driver": "Ignacio Vaira",
+              "team": "Fiat Uno",
+              "gap": "+19.440",
+              "laps": 5
+            },
+            {
+              "pos": 15,
+              "number": "87",
+              "driver": "Leandro Marconi",
+              "team": "Fiat Uno",
+              "gap": "+19.462",
+              "laps": 5
+            }
+          ],
+          "resultsSource": {
+            "name": "Nuevo Car Show · planillas de cronometraje",
+            "url": "https://nuevocarshow.com.ar/wp-content/uploads/2026/12/C1-SERIE-1.pdf"
+          }
+        },
+        {
+          "id": "nuevo-car-show-2026-10-clase1-serie2",
+          "classId": "clase1",
+          "kind": "serie",
+          "name": "2ª Serie Clase 1",
+          "start": "2026-12-06T09:15:00-03:00",
+          "timeKnown": true,
+          "timeStatus": "confirmed",
+          "timeSources": [
+            {
+              "name": "Nuevo Car Show (planilla de tiempos oficial)",
+              "url": "https://nuevocarshow.com.ar/wp-content/uploads/2026/12/C1-SERIE-2.pdf",
+              "start": "2026-12-06T09:15:00-03:00"
+            }
+          ],
+          "durationMin": 15,
+          "results": [
+            {
+              "pos": 1,
+              "number": "68",
+              "driver": "Nicolás Benito",
+              "team": "Fiat Uno",
+              "gap": "6:51.260",
+              "laps": 5
+            },
+            {
+              "pos": 2,
+              "number": "18",
+              "driver": "Nicolás Posebón",
+              "team": "Fiat Uno",
+              "gap": "+5.301",
+              "laps": 5
+            },
+            {
+              "pos": 3,
+              "number": "273",
+              "driver": "Brian Massa",
+              "team": "Fiat Uno",
+              "gap": "+5.355",
+              "laps": 5
+            },
+            {
+              "pos": 4,
+              "number": "25",
+              "driver": "Rodrigo Juarez",
+              "team": "Fiat Uno",
+              "gap": "+5.512",
+              "laps": 5
+            },
+            {
+              "pos": 5,
+              "number": "49",
+              "driver": "Valentin Larrosa",
+              "team": "Fiat Uno",
+              "gap": "+9.118",
+              "laps": 5
+            },
+            {
+              "pos": 6,
+              "number": "51",
+              "driver": "Valentín Vallarino",
+              "team": "Fiat Uno",
+              "gap": "+9.356",
+              "laps": 5
+            },
+            {
+              "pos": 7,
+              "number": "93",
+              "driver": "Daniel Lapalma",
+              "team": "Fiat Uno",
+              "gap": "+12.058",
+              "laps": 5
+            },
+            {
+              "pos": 8,
+              "number": "22",
+              "driver": "Joaquín Volpi",
+              "team": "Fiat Uno",
+              "gap": "+12.125",
+              "laps": 5
+            },
+            {
+              "pos": 9,
+              "number": "8",
+              "driver": "Fernando Sanchez",
+              "team": "Fiat Uno",
+              "gap": "+12.352",
+              "laps": 5
+            },
+            {
+              "pos": 10,
+              "number": "69",
+              "driver": "Fabricio Trotti",
+              "team": "Fiat Uno",
+              "gap": "+12.458",
+              "laps": 5
+            },
+            {
+              "pos": 11,
+              "number": "146",
+              "driver": "Gastón Daniele",
+              "team": "Fiat Uno",
+              "gap": "+12.925",
+              "laps": 5
+            },
+            {
+              "pos": 12,
+              "number": "82",
+              "driver": "Guillermo Diez",
+              "team": "Fiat Uno",
+              "gap": "+13.494",
+              "laps": 5
+            },
+            {
+              "pos": 13,
+              "number": "179",
+              "driver": "Alan Rademaker",
+              "team": "Fiat Uno",
+              "gap": "+17.322",
+              "laps": 5
+            },
+            {
+              "pos": 14,
+              "number": "111",
+              "driver": "Bruno Capriotti",
+              "team": "Fiat Uno",
+              "gap": "+21.381",
+              "laps": 5
+            }
+          ],
+          "resultsSource": {
+            "name": "Nuevo Car Show · planillas de cronometraje",
+            "url": "https://nuevocarshow.com.ar/wp-content/uploads/2026/12/C1-SERIE-2.pdf"
+          }
+        },
+        {
+          "id": "nuevo-car-show-2026-10-clase2-final",
+          "classId": "clase2",
+          "kind": "final",
+          "name": "Final Clase 2",
+          "start": "2026-12-06T09:50:00-03:00",
+          "timeKnown": true,
+          "timeStatus": "confirmed",
+          "timeSources": [
+            {
+              "name": "Nuevo Car Show (planilla de tiempos oficial)",
+              "url": "https://nuevocarshow.com.ar/wp-content/uploads/2026/12/C2-FINAL.pdf",
+              "start": "2026-12-06T09:50:00-03:00"
+            }
+          ],
+          "durationMin": 30,
+          "results": [
+            {
+              "pos": 1,
+              "number": "13",
+              "driver": "Luca Marinucci",
+              "team": "Chevrolet Corsa",
+              "gap": "20:03.453",
+              "laps": 15
+            },
+            {
+              "pos": 2,
+              "number": "293",
+              "driver": "Thiago Ferrari",
+              "team": "Chevrolet Corsa",
+              "gap": "+0.239",
+              "laps": 15
+            },
+            {
+              "pos": 3,
+              "number": "57",
+              "driver": "Mateo Carrera",
+              "team": "Fiat Uno Way",
+              "gap": "+0.643",
+              "laps": 15
+            },
+            {
+              "pos": 4,
+              "number": "123",
+              "driver": "Ignacio Nieto",
+              "team": "Fiat Uno Way",
+              "gap": "+1.785",
+              "laps": 15
+            },
+            {
+              "pos": 5,
+              "number": "4",
+              "driver": "Nicolás Gonzalez",
+              "team": "Fiat Uno Way",
+              "gap": "+4.866",
+              "laps": 15
+            },
+            {
+              "pos": 6,
+              "number": "81",
+              "driver": "Martin Garino",
+              "team": "Fiat Uno Way",
+              "gap": "+5.978",
+              "laps": 15
+            },
+            {
+              "pos": 7,
+              "number": "193",
+              "driver": "Nicolás Pontoni",
+              "team": "VW Up",
+              "gap": "+6.539",
+              "laps": 15
+            },
+            {
+              "pos": 8,
+              "number": "18",
+              "driver": "Jose Luis Costamagna",
+              "team": "VW Up",
+              "gap": "+10.024",
+              "laps": 15
+            },
+            {
+              "pos": 9,
+              "number": "155",
+              "driver": "Lucas Pinczuk",
+              "team": "VW Up",
+              "gap": "+10.162",
+              "laps": 15
+            },
+            {
+              "pos": 10,
+              "number": "1",
+              "driver": "Franco Melli",
+              "team": "Chevrolet Corsa",
+              "gap": "+10.369",
+              "laps": 15
+            },
+            {
+              "pos": 11,
+              "number": "3",
+              "driver": "Jorge Loizate",
+              "team": "Chevrolet Corsa",
+              "gap": "+12.931",
+              "laps": 15
+            },
+            {
+              "pos": 12,
+              "number": "133",
+              "driver": "Nicolas Rubino",
+              "team": "Ford Ka Viral",
+              "gap": "+16.708",
+              "laps": 15
+            },
+            {
+              "pos": 13,
+              "number": "7",
+              "driver": "Alejandro Minem",
+              "team": "Fiat Uno Way",
+              "gap": "+16.709",
+              "laps": 15
+            },
+            {
+              "pos": 14,
+              "number": "20",
+              "driver": "Joaquín Trotti",
+              "team": "Chevrolet Corsa",
+              "gap": "+18.463",
+              "laps": 15
+            },
+            {
+              "pos": 15,
+              "number": "59",
+              "driver": "Agustín Tita",
+              "team": "Fiat Uno Way",
+              "gap": "+39.532",
+              "laps": 15
+            },
+            {
+              "pos": 16,
+              "number": "237",
+              "driver": "Alvaro Guzman",
+              "team": "VW Up",
+              "gap": "+39.533",
+              "laps": 15
+            },
+            {
+              "pos": 17,
+              "number": "93",
+              "driver": "Hernán Pastor",
+              "team": "VW Up",
+              "gap": "+39.888",
+              "laps": 15
+            },
+            {
+              "pos": 18,
+              "number": "24",
+              "driver": "Catriel Herrera",
+              "team": "VW Up",
+              "gap": "+57.510",
+              "laps": 15
+            },
+            {
+              "pos": 19,
+              "number": "90",
+              "driver": "Luciano Gonzalez",
+              "team": "VW Up",
+              "gap": "+57.511",
+              "laps": 15
+            },
+            {
+              "pos": 20,
+              "number": "101",
+              "driver": "Jose Herrero",
+              "team": "VW Up",
+              "gap": "+1:09.922",
+              "laps": 15
+            },
+            {
+              "pos": 21,
+              "number": "99",
+              "driver": "Fabián Mainero",
+              "team": "Ford Ka",
+              "gap": "+1 vuelta",
+              "laps": 14
+            },
+            {
+              "pos": 22,
+              "number": "48",
+              "driver": "Román Serra",
+              "team": "VW Up",
+              "gap": "+1 vuelta",
+              "laps": 14
+            },
+            {
+              "pos": 23,
+              "number": "33",
+              "driver": "Juan Pablo Massello",
+              "team": "Chevrolet Corsa",
+              "gap": "+1 vuelta",
+              "laps": 14
+            },
+            {
+              "pos": 24,
+              "positionText": "NC",
+              "status": "No clasificado",
+              "number": "60",
+              "driver": "Juan Francisco Luca",
+              "team": "VW Up",
+              "gap": "+11 vueltas",
+              "laps": 4
+            },
+            {
+              "pos": 25,
+              "positionText": "NC",
+              "status": "No clasificado",
+              "number": "42",
+              "driver": "Sergio Martínez",
+              "team": "Fiat Uno Way",
+              "gap": ""
+            }
+          ],
+          "resultsSource": {
+            "name": "Nuevo Car Show · planillas de cronometraje",
+            "url": "https://nuevocarshow.com.ar/wp-content/uploads/2026/12/C2-FINAL.pdf"
+          }
+        },
+        {
+          "id": "nuevo-car-show-2026-10-fiat600-final",
+          "classId": "fiat600",
+          "kind": "final",
+          "name": "Final Fiat 600",
+          "start": "2026-12-06T10:40:00-03:00",
+          "timeKnown": true,
+          "timeStatus": "confirmed",
+          "timeSources": [
+            {
+              "name": "Nuevo Car Show (planilla de tiempos oficial)",
+              "url": "https://nuevocarshow.com.ar/wp-content/uploads/2026/12/600-FINAL.pdf",
+              "start": "2026-12-06T10:40:00-03:00"
+            }
+          ],
+          "durationMin": 25,
+          "results": [
+            {
+              "pos": 1,
+              "number": "2",
+              "driver": "Santiago Ballesio",
+              "team": "Fiat 600",
+              "gap": "24:19.678",
+              "laps": 16
+            },
+            {
+              "pos": 2,
+              "number": "54",
+              "driver": "Juan Emilio Guazzeroni",
+              "team": "Fiat 600",
+              "gap": "+0.001",
+              "laps": 16
+            },
+            {
+              "pos": 3,
+              "number": "56",
+              "driver": "Sebastián Grosso",
+              "team": "Fiat 600",
+              "gap": "+0.360",
+              "laps": 16
+            },
+            {
+              "pos": 4,
+              "number": "4",
+              "driver": "Pablo Tedeschi",
+              "team": "Fiat 600",
+              "gap": "+2.235",
+              "laps": 16
+            },
+            {
+              "pos": 5,
+              "number": "7",
+              "driver": "Pablo Gieco",
+              "team": "Fiat 600",
+              "gap": "+3.274",
+              "laps": 16
+            },
+            {
+              "pos": 6,
+              "number": "6",
+              "driver": "Alejandro Saucedo",
+              "team": "Fiat 600",
+              "gap": "+3.643",
+              "laps": 16
+            },
+            {
+              "pos": 7,
+              "number": "39",
+              "driver": "Diego Bernini",
+              "team": "Fiat 600",
+              "gap": "+7.201",
+              "laps": 16
+            },
+            {
+              "pos": 8,
+              "number": "79",
+              "driver": "Wilfredo Rossi",
+              "team": "Fiat 600",
+              "gap": "+7.392",
+              "laps": 16
+            },
+            {
+              "pos": 9,
+              "number": "69",
+              "driver": "Lisandro Masia",
+              "team": "Fiat 600",
+              "gap": "+7.571",
+              "laps": 16
+            },
+            {
+              "pos": 10,
+              "number": "42",
+              "driver": "Hugo Pereyra",
+              "team": "Fiat 600",
+              "gap": "+2 vueltas",
+              "laps": 14
+            },
+            {
+              "pos": 11,
+              "positionText": "NC",
+              "status": "No clasificado",
+              "number": "3",
+              "driver": "Alex Diego Weppler",
+              "team": "Fiat 600",
+              "gap": "+5 vueltas",
+              "laps": 11
+            },
+            {
+              "pos": 12,
+              "positionText": "NC",
+              "status": "No clasificado",
+              "number": "14",
+              "driver": "Joaquín Del Pino",
+              "team": "Fiat 600",
+              "gap": "+12 vueltas",
+              "laps": 4
+            },
+            {
+              "pos": 13,
+              "positionText": "NC",
+              "status": "No clasificado",
+              "number": "71",
+              "driver": "Leonardo Arévalo",
+              "team": "Fiat 600",
+              "gap": "+12 vueltas",
+              "laps": 4
+            },
+            {
+              "pos": 14,
+              "positionText": "NC",
+              "status": "No clasificado",
+              "number": "8",
+              "driver": "Dante Dotti",
+              "team": "Fiat 600",
+              "gap": "+12 vueltas",
+              "laps": 4
+            },
+            {
+              "pos": 15,
+              "positionText": "NC",
+              "status": "No clasificado",
+              "number": "53",
+              "driver": "Matias Balestro",
+              "team": "Fiat 600",
+              "gap": "+13 vueltas",
+              "laps": 3
+            }
+          ],
+          "resultsSource": {
+            "name": "Nuevo Car Show · planillas de cronometraje",
+            "url": "https://nuevocarshow.com.ar/wp-content/uploads/2026/12/600-FINAL.pdf"
+          }
+        },
+        {
+          "id": "nuevo-car-show-2026-10-clase3-final",
+          "classId": "clase3",
+          "kind": "final",
+          "name": "Final Clase 3",
+          "start": "2026-12-06T11:25:00-03:00",
+          "timeKnown": true,
+          "timeStatus": "confirmed",
+          "timeSources": [
+            {
+              "name": "Nuevo Car Show (planilla de tiempos oficial)",
+              "url": "https://nuevocarshow.com.ar/wp-content/uploads/2026/12/C3-FINAL.pdf",
+              "start": "2026-12-06T11:25:00-03:00"
+            }
+          ],
+          "durationMin": 30,
+          "results": [
+            {
+              "pos": 1,
+              "number": "4",
+              "driver": "Franco Sanchez",
+              "team": "Renault Clio",
+              "gap": "19:58.323",
+              "laps": 15
+            },
+            {
+              "pos": 2,
+              "number": "66",
+              "driver": "Joel Borgobello",
+              "team": "Renault Clio",
+              "gap": "+0.548",
+              "laps": 15
+            },
+            {
+              "pos": 3,
+              "number": "5",
+              "driver": "Nicolás Bonello",
+              "team": "Ford Fiesta Kinetic",
+              "gap": "+1.850",
+              "laps": 15
+            },
+            {
+              "pos": 4,
+              "number": "77",
+              "driver": "Andrés Cief",
+              "team": "Renault Clio",
+              "gap": "+1.851",
+              "laps": 15
+            },
+            {
+              "pos": 5,
+              "number": "110",
+              "driver": "Emiliano Urquiza",
+              "team": "Renault Clio",
+              "gap": "+2.375",
+              "laps": 15
+            },
+            {
+              "pos": 6,
+              "number": "3",
+              "driver": "Valentin Balestrini",
+              "team": "Toyota Etios",
+              "gap": "+2.771",
+              "laps": 15
+            },
+            {
+              "pos": 7,
+              "number": "122",
+              "driver": "Joaquín Quinteros",
+              "team": "Fiat Argo",
+              "gap": "+8.531",
+              "laps": 15
+            },
+            {
+              "pos": 8,
+              "number": "13",
+              "driver": "Leandro Rubino",
+              "team": "Toyota Etios",
+              "gap": "+15.268",
+              "laps": 15
+            },
+            {
+              "pos": 9,
+              "number": "12",
+              "driver": "Marcos Bobbio",
+              "team": "Renault Clio",
+              "gap": "+26.997",
+              "laps": 15
+            },
+            {
+              "pos": 10,
+              "number": "9",
+              "driver": "Damián Torresi",
+              "team": "VW Gol AB9",
+              "gap": "+3 vueltas",
+              "laps": 12
+            },
+            {
+              "pos": 11,
+              "positionText": "NC",
+              "status": "No clasificado",
+              "number": "11",
+              "driver": "Andres Maugeri",
+              "team": "Toyota Etios",
+              "gap": "+5 vueltas",
+              "laps": 10
+            },
+            {
+              "pos": 12,
+              "positionText": "NC",
+              "status": "No clasificado",
+              "number": "14",
+              "driver": "Sergio Cheirano",
+              "team": "VW Gol AB9",
+              "gap": "+9 vueltas",
+              "laps": 6
+            }
+          ],
+          "resultsSource": {
+            "name": "Nuevo Car Show · planillas de cronometraje",
+            "url": "https://nuevocarshow.com.ar/wp-content/uploads/2026/12/C3-FINAL.pdf"
+          }
+        },
+        {
+          "id": "nuevo-car-show-2026-10-clase1-final",
+          "classId": "clase1",
+          "kind": "final",
+          "name": "Final Clase 1",
+          "start": "2026-12-06T12:15:00-03:00",
+          "timeKnown": true,
+          "timeStatus": "confirmed",
+          "timeSources": [
+            {
+              "name": "Nuevo Car Show (planilla de tiempos oficial)",
+              "url": "https://nuevocarshow.com.ar/wp-content/uploads/2026/12/C1-FINAL.pdf",
+              "start": "2026-12-06T12:15:00-03:00"
+            }
+          ],
+          "durationMin": 30,
+          "results": [
+            {
+              "pos": 1,
+              "number": "99",
+              "driver": "Franco Beatini",
+              "team": "Fiat Uno",
+              "gap": "21:02.192",
+              "laps": 15
+            },
+            {
+              "pos": 2,
+              "number": "81",
+              "driver": "Esteban Flores",
+              "team": "Fiat Uno",
+              "gap": "+0.181",
+              "laps": 15
+            },
+            {
+              "pos": 3,
+              "number": "3",
+              "driver": "Matías Scaglia",
+              "team": "Fiat Uno",
+              "gap": "+0.482",
+              "laps": 15
+            },
+            {
+              "pos": 4,
+              "number": "18",
+              "driver": "Nicolás Posebón",
+              "team": "Fiat Uno",
+              "gap": "+1.578",
+              "laps": 15
+            },
+            {
+              "pos": 5,
+              "number": "68",
+              "driver": "Nicolás Benito",
+              "team": "Fiat Uno",
+              "gap": "+4.176",
+              "laps": 15
+            },
+            {
+              "pos": 6,
+              "number": "25",
+              "driver": "Rodrigo Juarez",
+              "team": "Fiat Uno",
+              "gap": "+7.757",
+              "laps": 15
+            },
+            {
+              "pos": 7,
+              "number": "349",
+              "driver": "Francisco Frigeri",
+              "team": "Fiat Uno",
+              "gap": "+8.498",
+              "laps": 15
+            },
+            {
+              "pos": 8,
+              "number": "36",
+              "driver": "Alejandro Batalla",
+              "team": "Fiat Uno",
+              "gap": "+8.862",
+              "laps": 15
+            },
+            {
+              "pos": 9,
+              "number": "146",
+              "driver": "Gastón Daniele",
+              "team": "Fiat Uno",
+              "gap": "+9.960",
+              "laps": 15
+            },
+            {
+              "pos": 10,
+              "number": "22",
+              "driver": "Joaquín Volpi",
+              "team": "Fiat Uno",
+              "gap": "+14.628",
+              "laps": 15
+            },
+            {
+              "pos": 11,
+              "number": "82",
+              "driver": "Guillermo Diez",
+              "team": "Fiat Uno",
+              "gap": "+16.343",
+              "laps": 15
+            },
+            {
+              "pos": 12,
+              "number": "20",
+              "driver": "Lucas Dalmazzo",
+              "team": "Fiat Uno",
+              "gap": "+19.953",
+              "laps": 15
+            },
+            {
+              "pos": 13,
+              "number": "12",
+              "driver": "Alfredo Geronimo Esterkin",
+              "team": "Fiat Uno",
+              "gap": "+20.806",
+              "laps": 15
+            },
+            {
+              "pos": 14,
+              "number": "311",
+              "driver": "Franco Bosio",
+              "team": "Fiat Uno",
+              "gap": "+21.258",
+              "laps": 15
+            },
+            {
+              "pos": 15,
+              "number": "47",
+              "driver": "Pablo Cismondi",
+              "team": "Fiat Uno",
+              "gap": "+21.726",
+              "laps": 15
+            },
+            {
+              "pos": 16,
+              "number": "27",
+              "driver": "Ignacio Vaira",
+              "team": "Fiat Uno",
+              "gap": "+21.997",
+              "laps": 15
+            },
+            {
+              "pos": 17,
+              "number": "69",
+              "driver": "Fabricio Trotti",
+              "team": "Fiat Uno",
+              "gap": "+30.772",
+              "laps": 15
+            },
+            {
+              "pos": 18,
+              "number": "179",
+              "driver": "Alan Rademaker",
+              "team": "Fiat Uno",
+              "gap": "+30.864",
+              "laps": 15
+            },
+            {
+              "pos": 19,
+              "number": "87",
+              "driver": "Leandro Marconi",
+              "team": "Fiat Uno",
+              "gap": "+37.183",
+              "laps": 15
+            },
+            {
+              "pos": 20,
+              "number": "173",
+              "driver": "Simón Micol",
+              "team": "Fiat Uno",
+              "gap": "+37.474",
+              "laps": 15
+            },
+            {
+              "pos": 21,
+              "number": "273",
+              "driver": "Brian Massa",
+              "team": "Fiat Uno",
+              "gap": "+1 vuelta",
+              "laps": 14
+            },
+            {
+              "pos": 22,
+              "number": "111",
+              "driver": "Bruno Capriotti",
+              "team": "Fiat Uno",
+              "gap": "+3 vueltas",
+              "laps": 12
+            },
+            {
+              "pos": 23,
+              "number": "41",
+              "driver": "Facundo Garcia",
+              "team": "Fiat Uno",
+              "gap": "+4 vueltas",
+              "laps": 11
+            },
+            {
+              "pos": 24,
+              "positionText": "NC",
+              "status": "No clasificado",
+              "number": "16",
+              "driver": "Claudio Caglieris",
+              "team": "Fiat Uno",
+              "gap": ""
+            },
+            {
+              "pos": 25,
+              "positionText": "NC",
+              "status": "No clasificado",
+              "number": "49",
+              "driver": "Valentin Larrosa",
+              "team": "Fiat Uno",
+              "gap": ""
+            },
+            {
+              "pos": 26,
+              "positionText": "NC",
+              "status": "No clasificado",
+              "number": "98",
+              "driver": "Nereo Cipollat",
+              "team": "Fiat Uno",
+              "gap": ""
+            },
+            {
+              "pos": 27,
+              "positionText": "NC",
+              "status": "No clasificado",
+              "number": "93",
+              "driver": "Daniel Lapalma",
+              "team": "Fiat Uno",
+              "gap": ""
+            },
+            {
+              "pos": 28,
+              "positionText": "NC",
+              "status": "No clasificado",
+              "number": "8",
+              "driver": "Fernando Sanchez",
+              "team": "Fiat Uno",
+              "gap": ""
+            },
+            {
+              "pos": 29,
+              "positionText": "EX",
+              "status": "Excluido",
+              "number": "51",
+              "driver": "Valentín Vallarino",
+              "team": "Fiat Uno",
+              "gap": ""
+            }
+          ],
+          "resultsSource": {
+            "name": "Nuevo Car Show · planillas de cronometraje",
+            "url": "https://nuevocarshow.com.ar/wp-content/uploads/2026/12/C1-FINAL.pdf"
+          }
+        },
+        {
+          "id": "nuevo-car-show-2026-10-tc4000-final",
+          "classId": "tc4000",
+          "kind": "final",
+          "name": "Final TC 4000",
+          "start": "2026-12-06T13:05:00-03:00",
+          "timeKnown": true,
+          "timeStatus": "confirmed",
+          "timeSources": [
+            {
+              "name": "Nuevo Car Show (planilla de tiempos oficial)",
+              "url": "https://nuevocarshow.com.ar/wp-content/uploads/2026/12/4000-FINAL.pdf",
+              "start": "2026-12-06T13:05:00-03:00"
+            }
+          ],
+          "durationMin": 30,
+          "results": [
+            {
+              "pos": 1,
+              "number": "1",
+              "driver": "Brian Yacob",
+              "team": "Ford Falcon",
+              "gap": "19:27.919",
+              "laps": 15
+            },
+            {
+              "pos": 2,
+              "number": "79",
+              "driver": "Fabio Canciani",
+              "team": "Chevrolet Chevy",
+              "gap": "+0.256",
+              "laps": 15
+            },
+            {
+              "pos": 3,
+              "number": "91",
+              "driver": "Mauro Perassi",
+              "team": "Ford Fairlane",
+              "gap": "+0.373",
+              "laps": 15
+            },
+            {
+              "pos": 4,
+              "number": "55",
+              "driver": "Marcos Karlen",
+              "team": "Ford Falcon",
+              "gap": "+0.850",
+              "laps": 15
+            },
+            {
+              "pos": 5,
+              "number": "98",
+              "driver": "Juan Cruz Federici Di Palma",
+              "team": "Ford Falcon",
+              "gap": "+1.574",
+              "laps": 15
+            },
+            {
+              "pos": 6,
+              "number": "9",
+              "driver": "Juan Pablo Main",
+              "team": "Ford Falcon",
+              "gap": "+2.615",
+              "laps": 15
+            },
+            {
+              "pos": 7,
+              "number": "151",
+              "driver": "Agustín Arinci",
+              "team": "Chevrolet Chevy",
+              "gap": "+12.434",
+              "laps": 15
+            },
+            {
+              "pos": 8,
+              "number": "40",
+              "driver": "Marcelo Belich",
+              "team": "Chevrolet Chevy",
+              "gap": "+13.877",
+              "laps": 15
+            },
+            {
+              "pos": 9,
+              "number": "74",
+              "driver": "Valentin Toldo",
+              "team": "Chevrolet Chevy",
+              "gap": "+14.610",
+              "laps": 15
+            },
+            {
+              "pos": 10,
+              "number": "3",
+              "driver": "Mauricio Chiaverano",
+              "team": "Chevrolet Chevy",
+              "gap": "+23.738",
+              "laps": 15
+            },
+            {
+              "pos": 11,
+              "number": "33",
+              "driver": "Nahuel Pizzi",
+              "team": "Ford Falcon",
+              "gap": "+33.137",
+              "laps": 15
+            },
+            {
+              "pos": 12,
+              "number": "115",
+              "driver": "Eduardo Segorich",
+              "team": "Chevrolet Chevy",
+              "gap": "+36.736",
+              "laps": 15
+            },
+            {
+              "pos": 13,
+              "number": "177",
+              "driver": "Sandro Ferretti",
+              "team": "Ford Falcon",
+              "gap": "+46.140",
+              "laps": 15
+            },
+            {
+              "pos": 14,
+              "number": "12",
+              "driver": "Walter Belich",
+              "team": "Chevrolet Chevy",
+              "gap": "+2 vueltas",
+              "laps": 13
+            },
+            {
+              "pos": 15,
+              "number": "7",
+              "driver": "Mario Massonnat",
+              "team": "Torino",
+              "gap": "+2 vueltas",
+              "laps": 13
+            },
+            {
+              "pos": 16,
+              "number": "5",
+              "driver": "Roberto Carlos Main",
+              "team": "Chevrolet Chevy",
+              "gap": "+4 vueltas",
+              "laps": 11
+            },
+            {
+              "pos": 17,
+              "number": "34",
+              "driver": "Nelson Frontalini",
+              "team": "Ford Falcon",
+              "gap": "+4 vueltas",
+              "laps": 11
+            },
+            {
+              "pos": 18,
+              "number": "15",
+              "driver": "Adrian Canavesio",
+              "team": "Torino",
+              "gap": "+4 vueltas",
+              "laps": 11
+            },
+            {
+              "pos": 19,
+              "positionText": "NC",
+              "status": "No clasificado",
+              "number": "30",
+              "driver": "Iván Pellegrini",
+              "team": "Ford Falcon",
+              "gap": "+13 vueltas",
+              "laps": 2
+            },
+            {
+              "pos": 20,
+              "positionText": "NC",
+              "status": "No clasificado",
+              "number": "31",
+              "driver": "Ezequiel Amori",
+              "team": "Ford Falcon",
+              "gap": "+13 vueltas",
+              "laps": 2
+            },
+            {
+              "pos": 21,
+              "positionText": "NC",
+              "status": "No clasificado",
+              "number": "311",
+              "driver": "Franco Bosio",
+              "team": "Chevrolet Chevy",
+              "gap": ""
+            },
+            {
+              "pos": 22,
+              "positionText": "NE",
+              "status": "No largó",
+              "number": "10",
+              "driver": "Mariano Moine",
+              "team": "Dodge",
+              "gap": ""
+            }
+          ],
+          "resultsSource": {
+            "name": "Nuevo Car Show · planillas de cronometraje",
+            "url": "https://nuevocarshow.com.ar/wp-content/uploads/2026/12/4000-FINAL.pdf"
+          }
+        }
+      ],
+      "source": "nuevocarshow.com.ar (calendario y planillas de cronometraje)"
+    },
+    {
       "id": "tcp-2026-15",
       "seriesId": "tc-pista",
       "round": 15,
@@ -243239,67 +248434,6 @@
         }
       ],
       "source": "Fórmula 2 Argentina (formula2.com.ar)"
-    },
-    {
-      "id": "nuevo-car-show-2026-10",
-      "seriesId": "nuevo-car-show",
-      "round": 10,
-      "name": "Fecha 10 · Rafaela",
-      "circuit": {
-        "name": "Autódromo Ciudad de Rafaela",
-        "city": "Rafaela",
-        "country": "Argentina",
-        "flag": "AR",
-        "province": "Santa Fe"
-      },
-      "sessions": [
-        {
-          "id": "nuevo-car-show-2026-10-clase1-final",
-          "classId": "clase1",
-          "kind": "final",
-          "name": "Final Clase 1",
-          "start": "2026-12-06T12:00:00-03:00",
-          "timeKnown": false,
-          "durationMin": 30
-        },
-        {
-          "id": "nuevo-car-show-2026-10-clase2-final",
-          "classId": "clase2",
-          "kind": "final",
-          "name": "Final Clase 2",
-          "start": "2026-12-06T12:00:00-03:00",
-          "timeKnown": false,
-          "durationMin": 30
-        },
-        {
-          "id": "nuevo-car-show-2026-10-clase3-final",
-          "classId": "clase3",
-          "kind": "final",
-          "name": "Final Clase 3",
-          "start": "2026-12-06T12:00:00-03:00",
-          "timeKnown": false,
-          "durationMin": 30
-        },
-        {
-          "id": "nuevo-car-show-2026-10-tc4000-final",
-          "classId": "tc4000",
-          "kind": "final",
-          "name": "Final TC 4000",
-          "start": "2026-12-06T12:00:00-03:00",
-          "timeKnown": false,
-          "durationMin": 30
-        },
-        {
-          "id": "nuevo-car-show-2026-10-fiat600-final",
-          "classId": "fiat600",
-          "kind": "final",
-          "name": "Final Fiat 600",
-          "start": "2026-12-06T12:00:00-03:00",
-          "timeKnown": false,
-          "durationMin": 30
-        }
-      ],
-      "source": "nuevocarshow.com.ar (calendario y planillas de cronometraje)"
     },
     {
       "id": "cordoba-pista-2026-7",
@@ -251893,7 +257027,7 @@
         "pos": 3,
         "driver": "Benjamin Ochoa",
         "team": "",
-        "points": 491.25,
+        "points": 491.75,
         "wins": 0
       },
       {
@@ -251914,7 +257048,7 @@
         "pos": 6,
         "driver": "Nicanor Santilli Pazos",
         "team": "",
-        "points": 476,
+        "points": 476.5,
         "wins": 1
       },
       {
@@ -251970,7 +257104,7 @@
         "pos": 14,
         "driver": "Juan Ignacio Maceira",
         "team": "",
-        "points": 298,
+        "points": 298.5,
         "wins": 0
       },
       {
@@ -251998,7 +257132,7 @@
         "pos": 18,
         "driver": "Juan Antonio Sandin",
         "team": "",
-        "points": 165,
+        "points": 165.5,
         "wins": 0
       },
       {
@@ -257231,25 +262365,45 @@
       "clases": {
         "clase1": {
           "status": "sin-campeonato",
-          "reason": "Faltan los resultados de la final de la fecha 10 (se corrió el 06/12): el sitio oficial todavía no los publicó y sin ellos la tabla estaría atrasada."
+          "reason": "Nuestro cálculo con el reglamento no coincide con la tabla oficial en 8 de las 8 fechas que ésta cubre (por ejemplo, el auto 172 de la fecha 1: 6 contra 0 puntos). La tabla oficial incluye ajustes que no figuran en las planillas, como invitados que no suman o exclusiones anunciadas aparte."
         },
         "clase2": {
           "status": "sin-campeonato",
-          "reason": "Faltan los resultados de la final de la fecha 10 (se corrió el 06/12): el sitio oficial todavía no los publicó y sin ellos la tabla estaría atrasada."
+          "reason": "Nuestro cálculo con el reglamento no coincide con la tabla oficial en 8 de las 8 fechas que ésta cubre (por ejemplo, el auto 28 de la fecha 1: 9 contra 1,5 puntos). La tabla oficial incluye ajustes que no figuran en las planillas, como invitados que no suman o exclusiones anunciadas aparte."
         },
         "clase3": {
           "status": "sin-campeonato",
-          "reason": "Faltan los resultados de la final de la fecha 10 (se corrió el 06/12): el sitio oficial todavía no los publicó y sin ellos la tabla estaría atrasada."
+          "reason": "Nuestro cálculo con el reglamento no coincide con la tabla oficial en 5 de las 8 fechas que ésta cubre (por ejemplo, el auto 69 de la fecha 2: 0 contra 2 puntos). La tabla oficial incluye ajustes que no figuran en las planillas, como invitados que no suman o exclusiones anunciadas aparte."
         },
         "tc4000": {
           "status": "sin-campeonato",
-          "reason": "Faltan los resultados de la final de la fecha 10 (se corrió el 06/12): el sitio oficial todavía no los publicó y sin ellos la tabla estaría atrasada."
+          "reason": "Nuestro cálculo con el reglamento no coincide con la tabla oficial en 7 de las 8 fechas que ésta cubre (por ejemplo, el auto 6 de la fecha 2: 0 contra 1 puntos). La tabla oficial incluye ajustes que no figuran en las planillas, como invitados que no suman o exclusiones anunciadas aparte."
         },
         "fiat600": {
           "status": "sin-campeonato",
-          "reason": "Faltan los resultados de la final de la fecha 10 (se corrió el 06/12): el sitio oficial todavía no los publicó y sin ellos la tabla estaría atrasada."
+          "reason": "Nuestro cálculo con el reglamento no coincide con la tabla oficial en 6 de las 8 fechas que ésta cubre (por ejemplo, el auto 8 de la fecha 1: 1,5 contra 1,13 puntos). La tabla oficial incluye ajustes que no figuran en las planillas, como invitados que no suman o exclusiones anunciadas aparte."
         }
       }
+    },
+    "nuevoCarShow": {
+      "events": 10,
+      "pdfs": 38,
+      "calendarioEstatico": false,
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "errors": [
+        "Clase 1 fecha 10 2da Clasificación: PDF sin tabla de resultados"
+      ]
     },
     "rallyArgentino": {
       "events": 9,
@@ -257830,8 +262984,7 @@
   },
   "failures": [
     "F2: Sección no encontrada: Race calendar",
-    "Fórmula 2 Argentina: No se pudo descargar https://formula2.com.ar/calendario-2026/: fetch failed",
-    "Nuevo Car Show: Unexpected token '<', \"<html><hea\"... is not valid JSON",
+    "Nuevo Car Show: Clase 1 fecha 10 2da Clasificación: PDF sin tabla de resultados",
     "Se conservaron resultados de 6 sesiones que las fuentes dejaron de traer"
   ]
 }
