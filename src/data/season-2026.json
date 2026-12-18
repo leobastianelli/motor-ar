@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T15:37:17.791Z",
+  "generatedAt": "2026-12-17T19:01:38.708Z",
   "events": [
     {
       "id": "tcm-2026-1",
@@ -262387,7 +262387,7 @@
     },
     "nuevoCarShow": {
       "events": 10,
-      "pdfs": 38,
+      "pdfs": 1,
       "calendarioEstatico": false,
       "rounds": [
         1,
