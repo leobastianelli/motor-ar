@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T19:42:11.729Z",
+  "generatedAt": "2026-12-30T16:47:28.590Z",
   "events": [
     {
       "id": "tcm-2026-1",
@@ -262383,7 +262383,7 @@
     },
     "nuevoCarShow": {
       "events": 10,
-      "pdfs": 1,
+      "pdfs": 0,
       "calendarioEstatico": false,
       "rounds": [
         1,
@@ -262397,9 +262397,7 @@
         9,
         10
       ],
-      "errors": [
-        "Clase 1 fecha 10 2da Clasificación: PDF sin tabla de resultados"
-      ]
+      "errors": []
     },
     "rallyArgentino": {
       "events": 9,
@@ -262980,7 +262978,6 @@
   },
   "failures": [
     "F2: Sección no encontrada: Race calendar",
-    "Nuevo Car Show: Clase 1 fecha 10 2da Clasificación: PDF sin tabla de resultados",
     "Se conservaron resultados de 6 sesiones que las fuentes dejaron de traer"
   ]
 }
